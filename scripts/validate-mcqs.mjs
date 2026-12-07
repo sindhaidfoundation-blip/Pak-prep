@@ -7,7 +7,7 @@ const errors = [];
 const ids = new Set();
 const questionStems = new Set();
 const reusableStems = new Set(['choose the correctly spelt word', 'choose the correct sentence', 'choose the grammatically correct sentence']);
-const allowedSubjects = new Set(['English','General Knowledge','Pakistan Studies','Islamic Studies','Everyday Science','Mathematics','Computer Science','Current Affairs','Urdu','Sindhi','Pedagogy','Analytical Reasoning','Geography']);
+const allowedSubjects = new Set(['English','General Knowledge','Pakistan Studies','Islamic Studies','Everyday Science','Mathematics','Computer Science','Current Affairs','Urdu','Sindhi','Pedagogy','Analytical Reasoning','Geography','NCCIA','World Affairs','Pakistan Affairs','Accounting','Islamiat','Computer']);
 
 function stringField(line, field) {
   const marker = new RegExp('\\b' + field + '\\s*:\\s*').exec(line);
