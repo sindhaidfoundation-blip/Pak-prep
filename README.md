@@ -7,8 +7,8 @@ Pakistan-wide government-job preparation for **BPS-5 to BPS-18** across Federal,
 - Home, nationwide job directory, subject catalogue, practice quiz, Dawn vocabulary and saved-material screens.
 - Individual post listings under job families and official recruiting-body links.
 - Original sample practice questions clearly labelled as practice, not official past papers.
-- 62 General Knowledge practice MCQs are currently present; the requested 3,000-question sourced bank is not yet complete or independently imported/verified.
-- Device-local bookmarks and quiz completion using AsyncStorage.
+- 1,730 original practice MCQs are currently present across multiple subjects; the requested 3,000-question sourced bank is not yet complete or independently imported/verified.
+- Device-local bookmarks, completed quiz sessions and score history using AsyncStorage.
 - Optional Supabase client scaffold and relational SQL migration with row-level security.
 - CSV template and validation script for authorized past-paper imports.
 - Content sourcing policy, privacy draft, store listing draft and release configuration.
