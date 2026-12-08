@@ -77,7 +77,7 @@ for (const [index, line] of rows.entries()) {
   else ids.add(id);
   if (!subject?.trim()) errors.push('Row ' + n + ': missing subject');
   else if (!allowedSubjects.has(subject)) errors.push('Row ' + n + ': unknown subject ' + subject);
-  if (sourceType !== 'original_practice') errors.push('Row ' + n + ': invalid or missing source marker');
+  if (!['original_practice','user_supplied_past_paper'].includes(sourceType)) errors.push('Row ' + n + ': invalid or missing source marker');
   if (!/\},\s*$/.test(line)) errors.push('Row ' + n + ': missing comma after question record');
   if (!question?.trim()) errors.push('Row ' + n + ': missing question');
   if (!explanation?.trim()) errors.push('Row ' + n + ': missing explanation');
