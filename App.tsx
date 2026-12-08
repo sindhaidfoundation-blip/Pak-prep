@@ -1,5 +1,5 @@
 import React, {useEffect,useMemo,useState} from 'react';
-import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert} from 'react-native';
+import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert,BackHandler} from 'react-native';
 import {regions,recruiters,jobFamilies,subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
@@ -17,6 +17,17 @@ function Header({title,sub}:{title:string;sub:string}){return <View style={s.hea
 export default function App(){
  const [tab,setTab]=useState<Tab>('Home'),[region,setRegion]=useState<string>('All Pakistan'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[],quizResults:[]}),[selectedPost,setSelectedPost]=useState<{family:string;post:string;bps:string}|null>(null),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1');
  useEffect(()=>{getProgress().then(setProgress)},[]);
+ useEffect(()=>{
+  const subscription=BackHandler.addEventListener('hardwareBackPress',()=>{
+   if(selectedPost){setSelectedPost(null);return true;}
+   if(tab==='Quiz'){setTab('MCQs');return true;}
+   if(tab==='MCQs'&&englishCategory){setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
+   if(tab==='MCQs'&&selectedMcqSubject){setSelectedMcqSubject(null);setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
+   if(tab!=='Home'){setTab('Home');return true;}
+   return false;
+  });
+  return ()=>subscription.remove();
+ },[tab,selectedPost,selectedMcqSubject,englishCategory]);
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
  const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||q.subject===selectedMcqSubject||(selectedMcqSubject==='Pakistan Affairs'&&q.subject==='Pakistan Studies')||(selectedMcqSubject==='Pakistan Studies'&&q.subject==='Pakistan Affairs')||(selectedMcqSubject==='Computer'&&q.subject==='Computer Science')||(selectedMcqSubject==='G.K'&&q.subject==='General Knowledge')||(selectedMcqSubject==='Islamiat'&&q.subject==='Islamic Studies'))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
