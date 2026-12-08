@@ -4,6 +4,7 @@ import {regions,recruiters,jobFamilies,subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {internationalRelationsQuestions} from './src/data/internationalRelationsQuestions';
 import {dawnVocabularySections} from './src/data/dawnVocabulary';
+import {dawnStudyArticles} from './src/data/dawnStudyArticles';
 const allPracticeQuestions=[...practiceQuestions,...internationalRelationsQuestions];
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
@@ -129,6 +130,9 @@ export default function App(){
   </Card>
   <Text style={s.section}>2. Dawn newspaper articles for study</Text><Text style={s.note}>Each title opens the original Dawn page. Pak-Prep provides its own short study notes and does not reproduce full copyrighted articles.</Text>
   {dawnArticles.map((a,i)=><Card key={a.title}><Text style={s.muted}>IN-APP READING PASSAGE · {String(i+1).padStart(2,'0')} / 20</Text><Text style={s.rowTitle}>{a.title}</Text><Text style={s.bodyText}>{a.body}</Text><Text style={s.section}>Vocabulary · Urdu · Synonyms · Antonyms</Text>{a.v.map(w=><View key={w[0]} style={s.word}><Text style={s.wordTitle}>{w[0]}</Text><Text style={s.bodyText}>اردو معنی: {w[1]}</Text><Text style={s.bodyText}>Synonyms: {w[2]}</Text><Text style={s.bodyText}>Antonyms: {w[3]}</Text><Text style={s.essay}>Example: {w[4]}</Text></View>)}</Card>)}
+  <Text style={s.section}>2A. Article-wise vocabulary · Urdu meanings</Text>
+  <Text style={s.note}>Nine supplied Dawn articles and letters, with English definitions, Urdu meanings, Roman Urdu and synonyms/antonyms. These are study notes, not full article reproductions.</Text>
+  {dawnStudyArticles.map((article,index)=><Card key={article.title}><Text style={s.muted}>ARTICLE {String(index+1).padStart(2,'0')} · {article.section}</Text><Text style={s.rowTitle}>{article.title}</Text><Text style={s.muted}>By {article.author}</Text><Text style={s.bodyText}>{article.summary}</Text><Text style={s.section}>Vocabulary · {article.words.length} terms</Text>{article.words.map((w,i)=><View key={article.title+'-'+i} style={s.word}><Text style={s.wordTitle}>{i+1}. {w.word}</Text><Text style={s.bodyText}>اردو معنی: {w.urdu}</Text><Text style={s.bodyText}>Roman Urdu: {w.roman}</Text><Text style={s.bodyText}>English meaning: {w.meaning}</Text><Text style={s.bodyText}>Synonyms: {w.synonyms}</Text><Text style={s.bodyText}>Antonyms: {w.antonyms}</Text></View>)}</Card>)}
   <Text style={s.section}>3. Essay preparation</Text><Text style={s.note}>Original exam-oriented outlines inspired by recurring newspaper themes; these are not Dawn article reproductions.</Text>
   {essayTopics.map((e,i)=><Card key={e.title}><Text style={s.rowTitle}>{e.title}</Text>{e.points.map((p,j)=><Text key={j} style={s.bodyText}>{j+1}. {p}</Text>)}<Btn soft label="Save essay topic" onPress={()=>toggle('dawn-essay:'+e.title)}/></Card>)}
   <Text style={s.section}>4. Dawn vocabulary bank · 125 words</Text>
