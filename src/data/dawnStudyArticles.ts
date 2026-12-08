@@ -45,7 +45,7 @@ export const dawnStudyArticles: DawnStudyArticle[] = [
 ['Criticisms','تنقید','Tanqeed','Expressions of disapproval or analysis of faults.','objections, reproach','praise, approval'],
 ['Violent','تشدد سے بھرپور','Tashaddud se bharpoor','Involving physical force intended to hurt or damage.','brutal, aggressive','peaceful, gentle'],
 ['Commit','ارتکاب کرنا','Irtikab karna','To carry out or perpetrate an act, often a crime.','perpetrate, perform','avoid, prevent'],
-['Negative impact','منفی اثر','Manfi asar','An harmful or undesirable effect.','adverse effect, damage','positive effect, benefit'],
+['Negative impact','منفی اثر','Manfi asar','A harmful or undesirable effect.','adverse effect, damage','positive effect, benefit'],
 ['Misogynistic','عورتوں سے نفرت کرنے والا','Aurton se nafrat karne wala','Showing prejudice, contempt or hatred towards women.','sexist, woman-hating','egalitarian, respectful'],
 ['Portrayed','پیش کیا جاتا ہے','Pesh kiya jata hai','Represented or described in a particular way.','depicted, represented','misrepresented, concealed'],
 ['Victims','شکار','Shikar','People harmed, injured or affected by an event or action.','casualties, sufferers','perpetrators'],
