@@ -1,5 +1,5 @@
 export type PracticeQuestion = {id:string;subject:string;category?:string;paper?:string;question:string;options:string[];answerIndex:number;explanation:string;source:'original_practice'|'user_supplied_past_paper'};
-export const practiceQuestions: PracticeQuestion[] = ([
+const practiceQuestionEntries: unknown[] = [
  {id:'eng-001',subject:'English',category:'Synonyms',question:'Choose the synonym of “abundant”.',options:['Scarce','Plentiful','Tiny','Weak'],answerIndex:1,explanation:'Abundant means existing in large quantities; plentiful is a synonym.',source:'original_practice'},
  {id:'eng-002',subject:'English',category:'Antonyms',question:'Choose the antonym of “reluctant”.',options:['Unwilling','Hesitant','Willing','Doubtful'],answerIndex:2,explanation:'Reluctant means unwilling; willing is its opposite.',source:'original_practice'},
  {id:'gk-001',subject:'General Knowledge',question:'Which is the largest ocean on Earth?',options:['Atlantic Ocean','Indian Ocean','Arctic Ocean','Pacific Ocean'],answerIndex:3,explanation:'The Pacific Ocean is the largest ocean by area.',source:'original_practice'},
@@ -1905,4 +1905,5 @@ export const practiceQuestions: PracticeQuestion[] = ([
  {"id":"asf-2025-b1-045","subject":"English","category":"Prepositions","paper":"asf-corporal-2025-b1","question":"At the banquet, the vice-president will be seated _____ the chairman.","options":["by","between","among","through"],"answerIndex":0,"explanation":"“By” can mean beside or next to in this seating context.","source":"user_supplied_past_paper"},
  {"id":"asf-2025-b1-046","subject":"English","category":"Grammar","paper":"asf-corporal-2025-b1","question":"Giving is better than _____.","options":["receive","received","receiving","to receive"],"answerIndex":2,"explanation":"The gerund “receiving” is parallel to “giving” in this comparison.","source":"user_supplied_past_paper"},
  {"id":"asf-2025-b1-047","subject":"English","category":"Grammar","paper":"asf-corporal-2025-b1","question":"In the purser’s office, a record of complaints _____ kept.","options":["are","is","have","were"],"answerIndex":1,"explanation":"The subject is the singular noun “record”, so the singular verb “is” is required.","source":"user_supplied_past_paper"},
-] as unknown as (PracticeQuestion | undefined)[]).filter((question): question is PracticeQuestion => question !== undefined);
+];
+export const practiceQuestions = practiceQuestionEntries as PracticeQuestion[];
