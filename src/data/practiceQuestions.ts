@@ -1858,4 +1858,4 @@ export const practiceQuestions: PracticeQuestion[] = [
  {id:"asf-2023-046",subject:"English",category:"Grammar",paper:'asf-asi-2023-b2',question:"Complete the sentence: “The cashier _____ the money before signing a receipt for it.”",options:["count","counting","counted","counts"],answerIndex:2,explanation:"The past-tense verb “counted” fits the completed action described in the sentence.",source:'user_supplied_past_paper'},
  {id:"asf-2023-047",subject:"English",category:"Vocabulary",paper:'asf-asi-2023-b2',question:"Complete the sentence: “My finger is still _____ after getting caught in the door yesterday.”",options:["sore","sour","soar","sure"],answerIndex:0,explanation:"Sore means painful or tender, which fits the context.",source:'user_supplied_past_paper'},
  {id:"asf-2023-048",subject:"English",category:"Synonyms",paper:'asf-asi-2023-b2',question:"Choose the synonym of “demise”.",options:["Birth","Death","Recovery","Success"],answerIndex:1,explanation:"Demise means death or the end of life.",source:'user_supplied_past_paper'},
-] .filter((question): question is PracticeQuestion => question !== undefined);
+];
