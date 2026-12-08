@@ -1999,4 +1999,3 @@ export const practiceQuestions: PracticeQuestion[] = [
 ...practiceQuestionChunk30,
 ...practiceQuestionChunk31
 ];
-export const practiceQuestions = practiceQuestionEntries as PracticeQuestion[];
