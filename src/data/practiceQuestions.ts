@@ -1,5 +1,5 @@
 export type PracticeQuestion = {id:string;subject:string;category?:string;paper?:string;question:string;options:string[];answerIndex:number;explanation:string;source:'original_practice'|'user_supplied_past_paper'};
-export const practiceQuestions: PracticeQuestion[] = [
+export const practiceQuestions: PracticeQuestion[] = ([
  {id:'eng-001',subject:'English',category:'Synonyms',question:'Choose the synonym of “abundant”.',options:['Scarce','Plentiful','Tiny','Weak'],answerIndex:1,explanation:'Abundant means existing in large quantities; plentiful is a synonym.',source:'original_practice'},
  {id:'eng-002',subject:'English',category:'Antonyms',question:'Choose the antonym of “reluctant”.',options:['Unwilling','Hesitant','Willing','Doubtful'],answerIndex:2,explanation:'Reluctant means unwilling; willing is its opposite.',source:'original_practice'},
  {id:'gk-001',subject:'General Knowledge',question:'Which is the largest ocean on Earth?',options:['Atlantic Ocean','Indian Ocean','Arctic Ocean','Pacific Ocean'],answerIndex:3,explanation:'The Pacific Ocean is the largest ocean by area.',source:'original_practice'},
@@ -1858,4 +1858,4 @@ export const practiceQuestions: PracticeQuestion[] = [
  {id:"asf-2023-046",subject:"English",category:"Grammar",paper:'asf-asi-2023-b2',question:"Complete the sentence: “The cashier _____ the money before signing a receipt for it.”",options:["count","counting","counted","counts"],answerIndex:2,explanation:"The past-tense verb “counted” fits the completed action described in the sentence.",source:'user_supplied_past_paper'},
  {id:"asf-2023-047",subject:"English",category:"Vocabulary",paper:'asf-asi-2023-b2',question:"Complete the sentence: “My finger is still _____ after getting caught in the door yesterday.”",options:["sore","sour","soar","sure"],answerIndex:0,explanation:"Sore means painful or tender, which fits the context.",source:'user_supplied_past_paper'},
  {id:"asf-2023-048",subject:"English",category:"Synonyms",paper:'asf-asi-2023-b2',question:"Choose the synonym of “demise”.",options:["Birth","Death","Recovery","Success"],answerIndex:1,explanation:"Demise means death or the end of life.",source:'user_supplied_past_paper'},
-];
+] as unknown as (PracticeQuestion | undefined)[]).filter((question): question is PracticeQuestion => question !== undefined);
