@@ -958,7 +958,7 @@ export default function App(){
   {title:'How to compare theories',body:'Compare theories using the same criteria: view of human nature; importance of biology and early childhood; role of interaction and culture; stage-based or lifelong development; individual agency; and limitations. Do not merely write separate biographies of theorists. Explain where their arguments agree, differ and complement one another.'},
   {title:'Revision and self-testing',body:'After each topic, close the notes and write a 150–200 word explanation from memory. Prepare one definition, three core arguments, two theorists or concepts, one Pakistan example, one criticism and a short conclusion. Then attempt one question in a timed outline before writing a full answer.'}
  ];
- const CSSPMS=()=> <><Header title="CSS Subjects"/><View style={s.content}><Card>
+ const CSSPMS=()=> <><Header title="CSS Subjects" sub="Compulsory and optional papers"/><View style={s.content}><Card>
   {[
     'English Essay',
     'English (Precis and Composition)',
