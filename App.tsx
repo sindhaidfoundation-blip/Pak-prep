@@ -371,7 +371,114 @@ export default function App(){
     'Anthony Giddens and Philip W. Sutton, Sociology: A widely used introductory sociology text with accessible coverage of socialisation, identity, interaction and social structure. Check the edition available to you.',
     'Study advice: Start with a current introductory sociology textbook or university library edition, then consult the original theorists for key concepts. Publication dates above refer to original works; translations and later editions may have different dates. Confirm edition details through a library catalogue before citing a specific edition.'
    ]}
-  ]
+  ],
+
+  {title:'3. Sociological Perspectives',items:[
+   {title:"3.1 The evolutionary perspective",details:[
+    "Meaning and central argument: The evolutionary perspective explains social life by examining how human behaviour, social cooperation and institutions may have developed over long periods of human evolution. It draws on evolutionary biology, anthropology and sociology to ask how inherited capacities and adaptations interact with changing environments.",
+    "Key concepts: Natural selection refers to the process through which heritable characteristics that improve reproductive success become more common across generations. Adaptation describes a characteristic that helps an organism function in a particular environment. Sexual selection concerns traits that influence mating and reproductive success. These are biological concepts; sociological analysis must avoid treating complex institutions as direct products of genes.",
+    "Human social capacities: Language, empathy, cooperation, caregiving, learning, coalition-building and social cognition are often discussed as capacities that supported human group life. Shared childcare, food cooperation and collective defence are examples used to explore why social bonds may have been advantageous.",
+    "Culture and gene–culture interaction: Human beings do not simply follow fixed biological instructions. Cultural practices can change environments and behaviour, while biological capacities make learning and cooperation possible. Gene–culture coevolution examines this two-way relationship; cultural change can occur much faster than genetic evolution.",
+    "Applications and examples: Researchers may examine kinship, cooperation, competition, gender relations, parenting or the development of social norms. In Pakistan, for example, extended-family support can be studied through both practical social conditions and the human capacity for kin cooperation, without assuming that every family follows one pattern.",
+    "Criticism and limitations: Evolutionary explanations can become speculative when present-day behaviour is assigned an untestable prehistoric origin. They may naturalise inequality, overlook institutions and power, or confuse what is biologically possible with what is socially acceptable. Biological explanations do not justify discrimination or fixed gender roles.",
+    "CSS answer focus: Define the perspective, explain natural selection and adaptation accurately, discuss human social capacities and gene–culture interaction, provide a cautious example, and evaluate reductionism. Conclude that evolutionary processes may illuminate some foundations of social behaviour but cannot alone explain social institutions."
+   ]},
+   {title:"3.2 The interactionist perspective",details:[
+    "Meaning: The interactionist perspective studies society through everyday social interaction. It focuses on how people create, interpret and negotiate meanings through language, symbols, gestures and shared expectations. Society is not only an external structure; it is continually produced and reproduced through social encounters.",
+    "Symbolic interactionism: This tradition is associated with George Herbert Mead and Herbert Blumer. People act toward things on the basis of meanings; meanings arise through social interaction; and meanings are interpreted and modified through an ongoing process. Symbols such as words, uniforms, flags, titles and gestures carry socially learned meanings.",
+    "Self and role-taking: Mead argued that the self develops through communication and the ability to take the role of others. The 'I' represents the spontaneous aspect of the self, while the 'Me' reflects internalised social expectations. Cooley's looking-glass self explains how people imagine how others see and judge them, shaping self-understanding.",
+    "Definition of the situation: People respond not simply to objective circumstances but to how they interpret them. The same classroom question may be understood as encouragement by one student and humiliation by another, producing different responses.",
+    "Labelling and identity: Labels such as 'bright', 'troublemaker', 'respectable' or 'outsider' can influence how people are treated and how they understand themselves. Labelling theory, associated especially with Howard Becker, examines how social reactions can contribute to deviance identities. A label does not automatically determine behaviour; people may resist or reinterpret it.",
+    "Applications: Interactionism helps explain classroom relationships, doctor–patient communication, workplace identities, family roles, online self-presentation and stigma. For example, teacher expectations may shape student confidence and participation, while students also interpret and respond to those expectations.",
+    "Strengths: It reveals the active role of individuals, explains how meanings and identities are formed, and provides detailed insight into face-to-face life. It is useful for studying social change at the micro level.",
+    "Limitations: It may understate large-scale structures such as class inequality, patriarchy, state power and economic institutions. Small-scale observations may not explain why some groups have much greater resources or influence than others.",
+    "CSS answer focus: Explain symbols, meaning, interaction, self and labelling; connect Mead, Cooley and Blumer; illustrate with education or everyday life; then evaluate the micro-level emphasis."
+   ]},
+   {title:"3.3 The functional perspective",details:[
+    "Meaning and core assumption: The functional perspective views society as a system of interconnected parts—institutions, norms, roles and practices—that contribute to the operation, continuity or adaptation of the whole. It asks what functions social arrangements perform and how social order is maintained.",
+    "Émile Durkheim: Durkheim examined social facts, solidarity and the ways shared beliefs and institutions bind people together. Mechanical solidarity is based largely on similarity and shared collective conscience, while organic solidarity develops through specialisation and interdependence in complex societies.",
+    "Herbert Spencer: Spencer compared society to an organism whose parts perform connected functions. The analogy highlights interdependence, although society is not literally a biological body and institutions can be contested or harmful.",
+    "Talcott Parsons: Parsons described society as a system that must address functional requirements, commonly summarised through the AGIL framework: adaptation, goal attainment, integration and latency or pattern maintenance. Economic institutions contribute to adaptation; political institutions to collective goals; legal and community systems to integration; and family and education to socialisation and value maintenance.",
+    "Robert K. Merton: Merton distinguished manifest functions (intended and recognised consequences), latent functions (unintended or less recognised consequences) and dysfunctions (consequences that disrupt a system). For example, education manifestly teaches knowledge and skills; it may latently create peer networks and social connections; unequal access can reproduce disadvantage.",
+    "Institutions and examples: Family socialises children and provides care; education transmits knowledge and norms; law regulates conduct; religion may create solidarity and meaning; the economy organises production and distribution. The same institution can perform several functions and may also produce dysfunctions.",
+    "Strengths: Functionalism highlights interdependence, institutional contributions, social cohesion and the consequences of social arrangements. Merton's distinctions make functional analysis more precise and allow unintended consequences to be examined.",
+    "Criticism: It can overemphasise consensus, stability and social needs; explain the existence of an institution merely by the function it appears to serve; and insufficiently address conflict, inequality and rapid change. A practice may persist because powerful groups benefit, not because it benefits society as a whole.",
+    "CSS answer focus: Explain society as a system, discuss Durkheim, Parsons and Merton, distinguish manifest and latent functions, give institutional examples, and evaluate the tendency to neglect power and conflict."
+   ]},
+   {title:"3.4 The conflict perspective",details:[
+    "Meaning: The conflict perspective sees society as shaped by unequal access to wealth, power, status and opportunities. Social order is not necessarily based on shared agreement; it may also be maintained through authority, ideology, coercion and the advantages enjoyed by dominant groups.",
+    "Karl Marx: Marx analysed capitalism through class relations between those who own or control the means of production (the bourgeoisie) and those who sell their labour (the proletariat). He argued that exploitation, class struggle and contradictions within capitalism drive historical change. Economic relations strongly influence political and ideological institutions, though later conflict theorists broadened the analysis beyond class.",
+    "Max Weber: Weber recognised class but also emphasised status and party or power. Class concerns economic life chances; status concerns social honour and prestige; party refers to organised efforts to influence power. This multidimensional approach helps explain inequalities that cannot be reduced to ownership alone.",
+    "Ralf Dahrendorf and later conflict approaches: Dahrendorf emphasised authority relations within organisations and institutions. Contemporary conflict perspectives examine class, gender, race, ethnicity, colonial legacies and struggles over resources and recognition.",
+    "Power and ideology: Dominant groups may influence laws, institutions, public narratives and definitions of legitimate knowledge. Ideology can make unequal arrangements appear natural or inevitable. However, subordinate groups can organise, resist and develop alternative interpretations.",
+    "Applications: Conflict analysis can examine unequal educational opportunities, labour conditions, land ownership, gender-based barriers, political representation, access to healthcare and differences between urban and rural communities. It asks who benefits, who bears the costs and how inequalities are reproduced or challenged.",
+    "Strengths: It makes power, domination, exploitation and structural inequality central to sociological explanation. It highlights social movements, resistance and the possibility of institutional transformation.",
+    "Limitations: Some versions may overemphasise economic interests and struggle, underestimate cooperation and shared values, or treat groups as more unified than they really are. Not every social relationship is reducible to conflict.",
+    "CSS answer focus: Define inequality and power, explain Marx and Weber, apply the approach to a concrete institution, and balance its insights with recognition of cooperation and social consensus."
+   ]},
+   {title:"3.5 Comparison of the perspectives",details:[
+    "Level of analysis: Interactionism mainly examines micro-level encounters and meaning-making. Functionalism and many conflict approaches focus on macro-level institutions and social structures, although conflict can also be studied in everyday interactions. Evolutionary analysis considers long-term development and the relationship between human capacities and environments.",
+    "View of social order: Functionalism explains order through interdependence, shared norms and institutional contributions. Conflict theory explains order partly through unequal power and the ability of dominant groups to protect their interests. Interactionism shows how order is negotiated in daily encounters. Evolutionary approaches explore how cooperation and group living may have developed.",
+    "View of individuals: Interactionism emphasises active interpretation and agency. Functionalism often examines how people learn and perform institutional roles. Conflict theory highlights how people's choices are constrained by unequal resources and power, while also recognising collective resistance. Evolutionary approaches consider inherited capacities alongside learning and culture.",
+    "View of social change: Functionalists often study adaptation and gradual adjustment, though they can explain institutional change. Conflict theorists emphasise struggles and contradictions. Interactionists examine changing meanings, identities and interactions. Evolutionary perspectives examine long-term biological and gene–culture processes; these should not be confused with a claim that societies inevitably progress toward one ideal form.",
+    "Typical questions: Evolutionary—what human capacities may have developed and under what conditions? Interactionist—how do people create meanings in this encounter? Functionalist—what consequences does this institution have for the wider system? Conflict—who has power, who benefits and who is disadvantaged?",
+    "Illustration: Consider education. A functionalist may examine skill development, socialisation and role allocation; a conflict theorist may examine unequal school resources and reproduction of class advantage; an interactionist may study teacher expectations, classroom labels and student identities; an evolutionary scholar may investigate the development of human learning, cooperation and teaching capacities.",
+    "How to compare critically: Do not present the perspectives as mutually exclusive answers to every question. Each highlights different dimensions and has limitations. A strong sociological explanation may combine structural analysis, everyday meaning and historical context while keeping the assumptions of each theory distinct.",
+    "CSS answer focus: Compare assumptions, level of analysis, social order, power, individual agency and social change. Use one common example across all perspectives and finish by explaining why theoretical pluralism can provide a fuller understanding."
+   ]},
+   {title:"3.6 Summary",details:[
+    "Sociological perspectives are broad theoretical lenses that guide the questions researchers ask and the explanations they develop. They do not simply offer different labels for the same argument; each makes distinctive assumptions about human behaviour, social order and change.",
+    "The evolutionary perspective considers the development of human social capacities and the interaction of biology, environment and culture. Its explanations must be evidence-based and must not be used to justify inequality.",
+    "The interactionist perspective focuses on symbols, communication, interpretation, identity and the construction of social reality in everyday life.",
+    "The functional perspective examines the interdependence of institutions and the intended and unintended consequences they produce for social systems.",
+    "The conflict perspective analyses power, unequal resources, domination, ideology, resistance and social transformation.",
+    "No single perspective explains every dimension of society. Their strengths and limitations should be assessed in relation to the question being asked."
+   ]},
+   {title:"3.7 Glossary",details:[
+    "Adaptation: A characteristic or process that helps an organism function in a particular environment; in social analysis, specify whether the term is being used biologically or metaphorically.",
+    "Conflict: A struggle between individuals or groups over interests, resources, values, authority or power.",
+    "Culture: Shared meanings, values, beliefs, norms, practices and material ways of life learned and transmitted socially.",
+    "Dysfunction: A consequence of a social arrangement that disrupts or undermines the operation of a social system.",
+    "Gene–culture coevolution: A process in which genetic and cultural changes influence one another over generations.",
+    "Ideology: A system of ideas and representations that shapes how people understand society and may legitimise particular power relations.",
+    "Interaction: A social process in which people communicate and respond to one another through words, gestures and shared symbols.",
+    "Latent function: An unintended or less recognised consequence of a social practice or institution.",
+    "Manifest function: An intended and recognised consequence of a social practice or institution.",
+    "Natural selection: A process through which heritable traits associated with reproductive success can become more common in populations over generations.",
+    "Power: The capacity to influence decisions, behaviour, resources or outcomes, including when others resist.",
+    "Social institution: An established pattern of norms, roles and relationships organised around important social needs, such as family, education, law or economy.",
+    "Social solidarity: The bonds and shared commitments that connect members of a society.",
+    "Symbolic interactionism: An approach that studies how people create and modify meanings through social interaction and symbols."
+   ]},
+   {title:"3.8 Questions and projects",details:[
+    "Long question 1: Explain the evolutionary perspective in sociology. Discuss its contribution and limitations, especially the danger of biological reductionism.",
+    "Long question 2: Discuss the interactionist perspective with reference to symbols, role-taking, self and labelling. Illustrate your answer with examples from education or family life.",
+    "Long question 3: Explain the functional perspective. Compare Durkheim's concept of solidarity with Merton's distinction between manifest and latent functions.",
+    "Long question 4: Critically evaluate the conflict perspective with reference to Marx and Weber. How does it explain inequality and social change?",
+    "Long question 5: Compare evolutionary, interactionist, functional and conflict perspectives using education as a common example.",
+    "Short questions: Define natural selection; explain gene–culture coevolution; what is symbolic interactionism?; distinguish manifest from latent functions; define dysfunction; differentiate class and status; explain ideology; what is social solidarity?",
+    "Project 1—Institutional analysis: Select a school, college or university. Describe one practice and analyse it through functionalist, conflict and interactionist perspectives. Use observation or publicly available information and protect participants' privacy.",
+    "Project 2—Interaction diary: For three days, record examples of symbols, roles, labels and interpreted meanings in ordinary interactions. Do not record names or private conversations. Explain how meanings shaped behaviour.",
+    "Project 3—Inequality mapping: Use publicly available data to compare access to an institution across income, gender or location. Identify structural causes and avoid making claims beyond the evidence.",
+    "Project 4—Theory debate: Divide a study group into four teams, each applying one perspective to the same social issue. Compare what each perspective explains well and what it overlooks.",
+    "Research ethics: Obtain consent before interviews or observation, avoid collecting identifying details, represent participants fairly and distinguish personal opinion from evidence.",
+    "Suggested answer structure: Begin with a precise definition and context; explain the central assumptions; discuss relevant theorists and concepts; apply the theory to a clear example; evaluate strengths and limitations; end with a balanced conclusion."
+   ]},
+   {title:"3.9 Suggested reading",details:[
+    "Émile Durkheim, The Rules of Sociological Method (1895): A foundational work on social facts and sociological explanation.",
+    "Émile Durkheim, The Division of Labour in Society (1893): Important for mechanical and organic solidarity and the changing basis of social cohesion.",
+    "Herbert Spencer, The Principles of Sociology (1876–1896): A historical source for organic analogies and evolutionary thinking about society; read critically in its intellectual context.",
+    "George Herbert Mead, Mind, Self, and Society (1934): A key source for the social development of the self, role-taking and the 'I' and 'Me'.",
+    "Herbert Blumer, Symbolic Interactionism: Perspective and Method (1969): A clear statement of the symbolic interactionist approach.",
+    "Talcott Parsons, The Social System (1951): A major statement of structural functionalism.",
+    "Robert K. Merton, Social Theory and Social Structure (1949; later editions): Essential reading on manifest functions, latent functions and dysfunctions.",
+    "Karl Marx and Friedrich Engels, The Communist Manifesto (1848): A concise foundational text on class struggle and historical change.",
+    "Max Weber, Economy and Society (published posthumously in 1922): A major source on authority, class, status, party and social action.",
+    "Ralf Dahrendorf, Class and Class Conflict in Industrial Society (1959): Develops a conflict approach centred on authority and social structure.",
+    "Anthony Giddens and Philip W. Sutton, Sociology: A widely used introductory text that provides accessible overviews of major sociological theories; consult the edition available through your library.",
+    "Study advice: Begin with a current introductory textbook, prepare a comparison chart for the four perspectives, and then read selected original works. Check the edition and publication details in a library catalogue before using formal references."
+   ]}
+  ]},
  ];
 
  const sociologyExamKit=[
