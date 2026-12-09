@@ -275,7 +275,7 @@ export default function App(){
     'Importance and criticism: Mead explains conscience, cooperation, role-taking and social identity. Critics note that his framework can give limited attention to unequal power and the ways different groups impose conflicting expectations. Individuals may belong to communities with competing norms and must negotiate between them.',
     'CSS comparison: Cooley focuses on imagined reflection and evaluation by others; Mead offers a fuller account of role-taking, the “I” and “Me”, and internalisation of community expectations through the generalized other.'
    ]},
-   {title:'2.3 Freud and the antisocial self',details:[
+   {title:'2.3 Freud: Psychoanalytic Theory and the Development of the Self',details:[
     'Meaning of the idea: Freud did not use “the antisocial self” as the formal name of a separate personality structure. In a sociological discussion, this heading can be understood as an examination of instinctive desires and impulses that may conflict with social rules, and of how personality and socialisation regulate those impulses.',
     'The id: The id is the instinctual part of personality and operates according to the pleasure principle. It seeks immediate satisfaction of desires and avoids discomfort. It is largely unconscious and does not independently consider law, morality or the consequences for other people.',
     'The ego: The ego develops to deal with the external world and operates according to the reality principle. It attempts to find realistic and socially workable ways to manage the id’s demands. It uses judgement, planning and defence mechanisms to manage conflict.',
@@ -300,7 +300,7 @@ export default function App(){
     'Pakistan application: Educational transitions, family responsibilities, employment pressures, marriage expectations, caregiving and community participation can shape identity and life-course experiences. Use examples sensitively and recognise differences across class, gender, region and individual circumstances.',
     'Evaluation: Erikson’s major contribution is extending development beyond childhood and connecting identity to social relationships. Critics question the universality and precise age boundaries of the stages and note that the theory may reflect assumptions from its historical context.'
    ]},
-   {title:'2.5 Piaget and development learning',details:[
+   {title:'2.5 Piaget and Cognitive Development',details:[
     'Overview: Jean Piaget studied how children construct knowledge and how thinking changes as they interact with their environment. His theory is primarily a theory of cognitive development, but it is relevant to learning and socialisation because children’s ability to understand rules, perspectives and abstract ideas develops over time.',
     'Schemas: A schema is an organised mental framework used to interpret experience. Children build and revise schemas as they encounter new objects, people and events. Learning is an active process rather than simply receiving information from adults.',
     'Assimilation and accommodation: Assimilation occurs when a child interprets a new experience using an existing schema. Accommodation occurs when the child changes an existing schema or creates a new one because the old explanation does not fit. Equilibration describes the effort to balance these processes as understanding develops.',
@@ -698,7 +698,7 @@ export default function App(){
     "Risks of careless use: Concepts can become stereotypes, conceal internal diversity or carry assumptions from one context into another. Researchers should avoid treating socially constructed categories as natural or universal without justification.",
     "CSS answer focus: Define concepts, explain their role in research and theory, discuss operationalisation and indicators, and illustrate why precise definitions matter."
    ]},
-   {title:"5.8 Concern in sociology",details:[
+   {title:"5.8 Major Concerns of Sociology",details:[
     "Central concern: Sociology is concerned with the relationship between individuals and society. It examines how social structures influence behaviour and opportunities, how people create shared meanings and how institutions and relationships change over time.",
     "Social order and integration: Sociologists investigate how norms, values, institutions and social relationships create coordination and solidarity, as well as how societies respond to disagreement and disruption.",
     "Power and inequality: Sociology examines the distribution of resources, authority, status and opportunities. It asks how inequalities based on class, gender, ethnicity, region and other social divisions are produced, maintained and challenged.",
