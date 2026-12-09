@@ -7,7 +7,7 @@ const errors = [];
 const ids = new Set();
 const questionStems = new Set();
 const reusableStems = new Set(['choose the correctly spelt word', 'choose the correct sentence', 'choose the grammatically correct sentence']);
-const allowedSubjects = new Set(['English','General Knowledge','Pakistan Studies','Islamic Studies','Everyday Science','Mathematics','Computer Science','Current Affairs','Urdu','Sindhi','Pedagogy','Analytical Reasoning','Geography','NCCIA','World Affairs','Pakistan Affairs','Accounting','Islamiat','Computer']);
+const allowedSubjects = new Set(['English','General Knowledge','Pakistan Studies','Islamic Studies','Science','Everyday Science','Mathematics','Computer Science','Current Affairs','Urdu','Sindhi','Pedagogy','Analytical Reasoning','Geography','NCCIA','World Affairs','Pakistan Affairs','Accounting','Islamiat','Computer']);
 
 function stringField(line, field) {
   const marker = new RegExp('\\b' + field + '\\s*:\\s*').exec(line);
@@ -77,7 +77,7 @@ for (const [index, line] of rows.entries()) {
   else ids.add(id);
   if (!subject?.trim()) errors.push('Row ' + n + ': missing subject');
   else if (!allowedSubjects.has(subject)) errors.push('Row ' + n + ': unknown subject ' + subject);
-  if (sourceType !== 'original_practice') errors.push('Row ' + n + ': invalid or missing source marker');
+  if (!['original_practice','user_supplied'].includes(sourceType)) errors.push('Row ' + n + ': invalid or missing source marker');
   if (!/\},\s*$/.test(line)) errors.push('Row ' + n + ': missing comma after question record');
   if (!question?.trim()) errors.push('Row ' + n + ': missing question');
   if (!explanation?.trim()) errors.push('Row ' + n + ': missing explanation');
