@@ -182,6 +182,16 @@ export default function App(){
    <Text style={s.note}>Total: 600 marks. All candidates take these six compulsory papers. Source: FPSC official CSS syllabus.</Text>
    <Btn label="Open FPSC official CSS syllabus ↗" onPress={()=>open('https://www.fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf')}/>
   </Card>
+  <Text style={s.section}>Additional Subjects (Optional)</Text>
+  <Card>
+   {[
+    'Sociology',
+    'Everyday Science',
+    'American Politics',
+    'International Relations (IR)'
+   ].map(subject=><View key={subject} style={s.postRow}><Text style={s.postText}>{subject}</Text><Text style={s.postText}>Optional</Text></View>)}
+   <Text style={s.note}>These are optional-subject selections, not compulsory papers. Check FPSC subject groups and selection rules before finalising your combination.</Text>
+  </Card>
  </View></>;
  const JWT=()=> <><Header title="JWT Magazine Study Centre" sub="Jahangir’s World Times · English & Urdu magazine · CSS/PMS and competitive exams"/><View style={s.content}>
   <View style={s.hero}><Text style={s.heroEyebrow}>CURRENT AFFAIRS & COMPETITIVE EXAMS</Text><Text style={s.heroTitle}>Read the issue. Extract the argument. Prepare for the exam.</Text><Text style={s.heroBody}>Open the official World Times Institute magazine page and use each accessible issue as your reading source. Pak-Prep will keep its study notes and practice questions original.</Text></View>
