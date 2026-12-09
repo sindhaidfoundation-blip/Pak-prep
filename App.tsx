@@ -754,6 +754,141 @@ export default function App(){
     "Howard S. Becker, Tricks of the Trade: How to Think about Your Research While You're Doing It (1998): Practical reflections on sociological research and analytical thinking.",
     "Study advice: Begin with an introductory sociology text, then read Mills for sociological imagination and Burawoy for public engagement. Check edition and publication details through a library catalogue before formal citation."
    ]}
+  ]},,
+
+  {title:'6. The Cultural Context',items:[
+   {title:"6.1 Culture and society",details:[
+    "Meaning of culture: Culture is the learned and shared way of life of a group or society. It includes beliefs, values, language, knowledge, customs, norms, symbols, skills and material objects. Culture is transmitted socially rather than inherited biologically in the same way as physical characteristics.",
+    "Meaning of society: Society refers to a network of social relationships and organised patterns of interaction among people who share institutions, territories or collective arrangements. Culture provides shared meanings and guidelines, while society provides the relationships and structures through which people live together.",
+    "Relationship between culture and society: Culture and society are closely connected but not identical. Culture shapes how people interpret relationships and institutions; society provides settings in which culture is learned, practised, maintained and changed. Neither can be fully understood in isolation.",
+    "Material and non-material culture: Material culture includes objects such as buildings, clothing, tools, technology and works of art. Non-material culture includes language, values, beliefs, norms, customs and knowledge. The two influence each other: new technologies can transform communication, work and social relationships.",
+    "Culture as learned and shared: Children learn culture through family, education, peers, religion, media and wider social interaction. Cultural patterns are shared but not necessarily followed identically by everyone; age, class, gender, region and personal experience create differences within a society.",
+    "Cultural diversity and change: Societies contain multiple cultural traditions and are influenced by migration, trade, technology, globalisation, conflict and social movements. Culture is dynamic rather than fixed, and people can reinterpret or challenge inherited practices.",
+    "Example: Language, food, dress, hospitality and family expectations may express cultural meanings in Pakistan, but practices differ among regions, generations, social groups and households. Avoid presenting any one practice as universal to the entire population.",
+    "CSS answer focus: Define culture and society, distinguish material and non-material culture, explain their mutual relationship, and discuss cultural diversity and change with balanced examples."
+   ]},
+   {title:"6.2 Social and cultural development",details:[
+    "Meaning: Social development refers to changes in social relationships, institutions, organisation and collective wellbeing. Cultural development refers to changes in knowledge, beliefs, values, norms, symbols, practices and creative expression. The two processes are connected and often influence each other.",
+    "Historical change: Social and cultural patterns change through innovation, economic transformation, migration, urbanisation, education, political movements, technological change, contact between societies and generational shifts. Change may be gradual or rapid and can produce both opportunities and disruption.",
+    "Socialisation and transmission: Families, schools, religious organisations, peer groups and media transmit cultural knowledge and expectations. Each generation also modifies what it inherits, so transmission involves both continuity and innovation.",
+    "Modernisation and industrialisation: Changes in production, transport, communication and employment can alter family structures, occupational roles, settlement patterns, education and political participation. These processes do not follow one identical path in every society.",
+    "Diffusion and cultural exchange: Cultural diffusion occurs when ideas, practices, technologies or symbols spread between groups. Exchange can enrich societies but may also involve unequal power, appropriation, resistance or the loss of local practices.",
+    "Cultural lag: William F. Ogburn used the concept of cultural lag to describe situations in which non-material culture, such as laws, norms or institutions, adjusts more slowly than material or technological change. For example, privacy laws and social expectations may take time to respond to new digital technologies.",
+    "Uneven development: Social and cultural change may benefit groups differently. Access to education, technology, healthcare and political influence can vary by class, gender, region and other social positions. Development should therefore be assessed through distribution and quality of life, not only economic growth.",
+    "CSS answer focus: Explain social and cultural development, identify drivers of change, discuss diffusion and cultural lag, and evaluate unequal effects and diverse development paths."
+   ]},
+   {title:"6.3 Biological factors",details:[
+    "Meaning and scope: Biological factors include heredity, bodily characteristics, age, sex-related biology, health and human capacities that can influence social life. Sociology considers how these factors interact with culture, institutions and social relationships rather than assuming biology alone determines behaviour.",
+    "Human capacities: Humans have biological capacities for learning, communication, emotion, cooperation and adaptation. These capacities make social life possible, but their expression is shaped by socialisation, language, norms and historical circumstances.",
+    "Biology and social interpretation: Societies attach meanings and expectations to bodily differences. For example, ideas about gender roles, disability, ageing and physical ability vary across cultures and historical periods. Biological characteristics should not be confused with social assumptions or stereotypes.",
+    "Nature and nurture: Human development results from complex interaction between genetic inheritance and environments. Family conditions, nutrition, healthcare, education, stress, social support and cultural practices can influence how biological potentials are expressed.",
+    "Health and society: Disease, disability, nutrition and life expectancy are affected not only by biology but also by income, housing, work, environment, healthcare access and discrimination. Social determinants of health demonstrate the connection between bodily wellbeing and social organisation.",
+    "Critical evaluation: Biological reductionism explains complex social behaviour through biology alone and neglects institutions, learning and power. Sociologists should avoid unsupported claims that a social hierarchy or gender expectation is natural, inevitable or justified by biology.",
+    "CSS answer focus: Explain biological influences while emphasising interaction with social and cultural environments. Distinguish biological facts from social meanings and reject deterministic explanations."
+   ]},
+   {title:"6.4 Geographic factors",details:[
+    "Meaning: Geographic factors include climate, terrain, water, soil, natural resources, location, settlement patterns and distance from markets or transport routes. These conditions can influence how communities organise economic activity, settlement, communication and social relationships.",
+    "Environment and livelihood: Climate, soil and water availability can shape agriculture, pastoralism, fishing, industry and patterns of employment. Geography creates opportunities and constraints, but technology, institutions and public policy influence how people respond.",
+    "Settlement and social organisation: Mountains, plains, rivers, coastlines and urban locations can affect mobility, trade, housing, community interaction and access to services. Infrastructure and political decisions can reduce or intensify geographic disadvantages.",
+    "Culture and adaptation: Communities may develop knowledge, skills, food practices, clothing, architecture and seasonal customs in response to local environments. Such practices are learned and historically shaped; geography does not mechanically determine a culture.",
+    "Population and migration: Environmental pressures, employment opportunities, disasters and resource distribution can influence migration and population concentration. Migration also changes cultural exchange, family networks and urban life.",
+    "Example: Pakistan's diverse landscapes—from mountain regions and river plains to arid areas and coastal settlements—create varied livelihood and settlement conditions. Differences in infrastructure, governance and resources also shape outcomes, so geography alone cannot explain regional inequalities.",
+    "Environmental change: Climate change, water scarcity, pollution and natural hazards affect social vulnerability. Their impacts depend on housing, wealth, public services, social networks and the capacity of institutions to prepare and respond.",
+    "CSS answer focus: Discuss how geography influences social life through opportunities and constraints, while avoiding environmental determinism. Use examples and include the role of technology, institutions and policy."
+   ]},
+   {title:"6.5 Nonhuman social organisation",details:[
+    "Meaning: Nonhuman social organisation refers to patterns of group living, cooperation, communication, hierarchy, caregiving and collective activity among nonhuman animals. Sociologists may study these patterns comparatively, while recognising that human societies have distinctive features such as complex symbolic language, cumulative culture and formal institutions.",
+    "Examples in the animal world: Many species show group behaviours, including cooperative hunting, collective defence, caregiving, territorial organisation, dominance hierarchies and division of tasks. Ant and bee colonies display highly organised collective activity; primates show social bonds, alliances and forms of learning.",
+    "Social learning and communication: Some nonhuman animals learn by observing others, communicate through sounds, gestures or signals, and transmit behavioural patterns within groups. These findings help researchers examine the evolutionary roots and diversity of social behaviour.",
+    "Comparison with human society: Humans also cooperate, compete, care for offspring and organise group life. However, human societies develop highly elaborated language, moral systems, laws, symbolic institutions, technologies and cumulative cultural traditions that can be debated and deliberately transformed.",
+    "Limits of comparison: Animal behaviour should not be treated as a direct model for human social arrangements. A behaviour observed in another species does not prove that a human institution is natural, inevitable or morally justified. Human institutions are shaped by history, culture and power.",
+    "Nature and nurture: Comparative research can help identify biological capacities relevant to sociality, but human social behaviour is also profoundly influenced by learning, norms, institutions and historical contexts.",
+    "CSS answer focus: Define nonhuman social organisation, provide cautious examples of animal group behaviour, compare with human sociality and explain why direct biological analogies can be misleading."
+   ]},
+   {title:"6.6 Culture as a system of norms",details:[
+    "Meaning of norms: Norms are socially shared rules and expectations that guide behaviour in particular situations. They tell members of a group what is considered appropriate, expected, permitted or prohibited.",
+    "Norms as a system: Cultural norms are connected rather than isolated. Expectations about family, education, work, authority, respect and public behaviour can reinforce one another. Together they help organise interaction and make social conduct more predictable.",
+    "Learning and enforcement: Norms are learned through socialisation and reinforced through approval, criticism, rewards, sanctions and institutional rules. People may follow norms because they accept them, fear sanctions, seek approval or judge them useful.",
+    "Variation and change: Norms differ across societies, groups, settings and historical periods. They may change through social movements, law, generational debate, migration, education and new technologies. Individuals can comply with, negotiate or challenge norms.",
+    "Formal and informal norms: Formal norms are written or officially stated, such as institutional rules and laws. Informal norms are unwritten expectations, such as conventions of greeting, turn-taking or courtesy. Both influence behaviour.",
+    "Norm conflict: People may face competing expectations, such as obligations to family, workplace rules and personal beliefs. Sociological analysis examines how individuals manage such tensions and how institutions resolve or reproduce them.",
+    "CSS answer focus: Define norms and explain their relationship to social order, socialisation, sanctions and cultural change. Distinguish formal and informal expectations."
+   ]},
+   {title:"6.7 Folkways, mores, institutions, laws and values",details:[
+    "Folkways: Folkways are everyday conventions and customary ways of behaving. Examples include greetings, table manners, forms of dress for ordinary occasions and customary expressions of politeness. Violations may attract mild disapproval but are not usually treated as major moral offences.",
+    "Mores: Mores are norms regarded as having strong moral significance for a group. They concern conduct considered important to collective values and social wellbeing. Violations may attract serious condemnation or sanctions, although what counts as a more varies across cultures and time.",
+    "Institutions: Social institutions are established systems of roles, norms and relationships organised around important areas of social life. Family, education, religion, economy, law and government are examples. Institutions provide continuity but can also change and become sites of conflict.",
+    "Laws: Laws are formal rules recognised and enforced by authorised institutions of the state. They may reflect social values and power relations, but legal rules are not identical to all moral beliefs. Laws vary across jurisdictions and can be revised through political and legal processes.",
+    "Values: Values are broad beliefs about what is desirable, important or worthy, such as justice, equality, respect, honesty, freedom and responsibility. Values influence the creation and interpretation of norms, although people may disagree about their meaning or priority.",
+    "How they relate: Values provide broad ideals; norms translate expectations into rules of conduct; folkways and mores describe different levels of customary and moral importance; laws formalise selected rules; and institutions organise recurring social relationships and practices.",
+    "Example: A society may value education, express this through norms of school attendance, organise schooling through educational institutions and establish laws concerning compulsory education. Actual practice may differ because of poverty, access, conflict or unequal resources.",
+    "CSS answer focus: Define each term accurately, compare their strength and formality, and explain how values, norms, laws and institutions interact."
+   ]},
+   {title:"6.8 The structure of culture",details:[
+    "Meaning: The structure of culture refers to the organised relationship among cultural elements, including symbols, language, values, beliefs, norms, customs, institutions, material objects and knowledge.",
+    "Symbols and language: Symbols are objects, gestures, sounds or signs that carry shared meanings. Language is a central cultural system that enables communication, classification, memory and the transmission of knowledge across generations.",
+    "Values and beliefs: Values express ideas about what is desirable, while beliefs are ideas people accept as true or meaningful. They influence decisions, norms and interpretations of events, but individuals within the same society may hold different or competing beliefs.",
+    "Norms and practices: Norms guide conduct, while customs and practices are repeated ways of doing things. Their meaning depends on context and may vary among communities and generations.",
+    "Material and non-material elements: Tools, buildings, clothing and technology are material elements; ideas, language, rules and values are non-material elements. Changes in one can affect the other, sometimes unevenly.",
+    "Patterns and institutions: Cultural elements form patterns and complexes that become embedded in institutions. For example, educational culture includes beliefs about knowledge, norms of classroom conduct, language practices, assessment systems and material resources.",
+    "Internal diversity: Culture is not perfectly unified. Contradictions may exist between values and behaviour, between generations or between subcultures. Social groups can share some cultural elements while disagreeing about others.",
+    "CSS answer focus: Explain the main elements and their interrelationships. Use a concrete example such as education or family to show culture as an organised, dynamic system."
+   ]},
+   {title:"6.9 Cultural traits and complexes",details:[
+    "Cultural trait: A cultural trait is a single identifiable element of culture, such as a particular greeting, food practice, item of dress, tool, belief or rule of etiquette.",
+    "Cultural complex: A cultural complex is a cluster of related cultural traits organised around a common activity, institution or area of life. For example, a wedding complex may include ceremonies, clothing, food, music, family roles, gifts and legal or religious procedures.",
+    "Cultural pattern: Related complexes can form broader cultural patterns that characterise a group or institution. Patterns are not necessarily shared by every member and should not be treated as timeless or uniform.",
+    "How traits spread: Traits may spread through migration, trade, media, education, tourism, religious contact and digital communication. They may be adopted, adapted, resisted or given new meanings in different settings.",
+    "Change and borrowing: When a cultural trait moves between groups, it may be modified to fit local values and practices. Cultural borrowing is therefore often selective rather than a simple copying process.",
+    "Analytical use: The concepts of trait and complex help sociologists break down broad cultural practices into observable elements and examine how those elements are connected.",
+    "CSS answer focus: Define trait, complex and pattern, explain their relationship and illustrate with a familiar cultural practice while noting internal variation."
+   ]},
+   {title:"6.10 Subcultures and counterculture",details:[
+    "Subculture: A subculture is a group within a wider society that shares distinctive values, styles, interests, practices or identities while still participating in some broader social institutions and cultural arrangements.",
+    "Examples of subcultures: Youth groups, occupational communities, music scenes, sports communities, online communities and regional or linguistic groups may develop distinctive styles and shared meanings. These examples vary internally and should not be stereotyped.",
+    "Counterculture: A counterculture is a group or movement whose values and practices deliberately challenge important norms or dominant cultural expectations in a wider society. Countercultures may question authority, consumerism, gender conventions or established political arrangements.",
+    "Difference between the terms: A subculture is distinguished by its particular patterns and identity; it need not oppose mainstream society. A counterculture is defined more specifically by its critical or oppositional relationship to dominant norms.",
+    "Identity and belonging: Subcultures can provide friendship, recognition, solidarity and a sense of belonging. They may also create boundaries between insiders and outsiders and sometimes face stigma or exclusion.",
+    "Media and globalisation: Digital platforms allow subcultural styles and ideas to circulate across borders. Online groups can build community, but their identities may also be commercialised or rapidly transformed.",
+    "Critical analysis: The boundary between mainstream, subculture and counterculture is not fixed. A practice once regarded as oppositional may become widely accepted or commercialised. Researchers should examine context, power and change.",
+    "CSS answer focus: Define and compare subculture and counterculture, discuss identity and social boundaries, and provide examples without assuming all members behave alike."
+   ]},
+   {title:"6.11 Cultural integration",details:[
+    "Meaning: Cultural integration refers to the degree to which cultural elements fit together and support a reasonably coherent pattern of meanings, norms and practices within a group or society.",
+    "Integration and consistency: Values, beliefs, norms and institutions may reinforce one another. For example, a society that values literacy may develop family expectations, school practices and public policies that support education.",
+    "Partial and uneven integration: No culture is perfectly integrated. Contradictions can exist between ideals and behaviour, between laws and informal practices, or among the values of different social groups. Cultural diversity and social conflict may produce competing expectations.",
+    "Change and cultural lag: When technology, economic life or social relationships change rapidly, other cultural elements may adjust more slowly. This can create tension between established norms and new practices.",
+    "Pluralism and cohesion: Social cohesion does not require complete cultural uniformity. Diverse groups may share civic institutions and common rules while maintaining different languages, religions, traditions and identities.",
+    "Power and integration: Dominant groups may define which cultural practices are treated as normal or legitimate. Sociologists should ask whose values are represented in institutions and whether integration is achieved through inclusion, negotiation or pressure to conform.",
+    "CSS answer focus: Define cultural integration, explain consistency and contradiction, discuss cultural change and pluralism, and avoid equating integration with total uniformity."
+   ]},
+   {title:"6.12 Cultural relativism",details:[
+    "Meaning: Cultural relativism is the principle of understanding a cultural practice or belief in its own social and historical context rather than judging it automatically by the standards of one's own culture.",
+    "Analytical importance: It encourages researchers to learn how practices are understood by the people who participate in them. This can reduce ethnocentric assumptions and improve cross-cultural comparison.",
+    "Methodological and ethical distinction: Methodological cultural relativism means trying to understand meanings within context. It does not necessarily require moral approval of every practice. Ethical debates concern how to balance cultural understanding with principles such as human dignity, safety and rights.",
+    "Context and internal diversity: A culture does not have one single voice. Members may disagree about traditions, and practices may vary by age, gender, class, region or generation. Researchers should avoid treating the most powerful or visible group as representative of everyone.",
+    "Benefits: Cultural relativism supports respectful research, reduces premature judgement and helps explain why the same behaviour may carry different meanings in different settings.",
+    "Limitations and debate: Taken to an extreme, relativism may make it difficult to criticise harmful practices or discuss shared ethical standards. Sociologists can understand cultural context while still examining coercion, inequality and harm.",
+    "CSS answer focus: Define cultural relativism, distinguish understanding from approval, discuss its value for research and critically assess its ethical limits."
+   ]},
+   {title:"6.13 Real and ideal culture",details:[
+    "Ideal culture: Ideal culture refers to the values, norms and standards that a society or group claims to uphold. It describes what people say ought to happen, such as fairness, honesty, equality, respect or hospitality.",
+    "Real culture: Real culture refers to actual patterns of behaviour and social practice. What people do may differ from what they publicly claim to value because of competing interests, social pressures, limited resources or institutional weaknesses.",
+    "Gap between ideals and practice: A society may formally support equality while unequal access to education or employment persists. The difference between ideals and actual practice can reveal social contradictions and areas for reform.",
+    "Why the gap matters: Sociologists compare stated values with observed behaviour, institutional rules and social outcomes. This helps identify hypocrisy, structural barriers, changing norms and the practical challenges of social change.",
+    "Variation and contestation: Different groups may disagree about what the ideal culture should be. Public ideals can also change through social movements, law, education and generational debate.",
+    "CSS answer focus: Define ideal and real culture, explain why they may differ and use examples to analyse the relationship between cultural values and actual social conditions."
+   ]},
+   {title:"6.14 Ethnocentrism",details:[
+    "Meaning: Ethnocentrism is the tendency to evaluate other cultures using the standards and assumptions of one's own culture, often treating one's own way of life as normal, superior or the proper standard.",
+    "How it operates: Ethnocentrism can influence everyday judgements about language, food, clothing, religion, family practices, gender roles and social customs. It may lead people to misunderstand unfamiliar practices or interpret cultural differences as evidence of inferiority.",
+    "Social consequences: Strong ethnocentrism can reinforce prejudice, discrimination, exclusion, cultural domination and conflict. It may also support policies that pressure minority groups to abandon their identities.",
+    "Ethnocentrism and group solidarity: A degree of attachment to one's own group can create belonging and shared identity, but it becomes problematic when loyalty turns into claims of superiority or hostility toward others.",
+    "Contrast with cultural relativism: Ethnocentrism judges other practices through one's own cultural standards; cultural relativism seeks to understand practices within their own context. Cultural relativism does not require uncritical acceptance of every practice.",
+    "Reducing ethnocentric bias: Cross-cultural education, careful research, dialogue, language learning, reflexivity and engagement with diverse perspectives can help people recognise assumptions and avoid stereotyping.",
+    "Critical balance: Sociologists should understand cultural meanings while remaining attentive to human rights, coercion and inequality. Respect for cultural difference does not mean ignoring harm or silencing debate within communities.",
+    "CSS answer focus: Define ethnocentrism, explain its causes and consequences, compare it with cultural relativism and discuss ways to develop a more balanced sociological outlook."
+   ]}
   ]},
  ];
 
