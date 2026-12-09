@@ -180,7 +180,6 @@ export default function App(){
     ['6. Islamic Studies / Comparative Study of Major Religions (for non-Muslims)','100 marks']
    ].map(item=><View key={item[0]} style={s.postRow}><Text style={s.postText}>{item[0]}</Text><Text style={s.postText}>{item[1]}</Text></View>)}
    <Text style={s.note}>Total: 600 marks. All candidates take these six compulsory papers. Source: FPSC official CSS syllabus.</Text>
-   <Btn label="Open FPSC official CSS syllabus ↗" onPress={()=>open('https://www.fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf')}/>
   </Card>
   <Text style={s.section}>Additional Subjects (Optional)</Text>
   <Card>
