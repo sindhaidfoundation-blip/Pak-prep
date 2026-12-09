@@ -46,7 +46,7 @@ export default function App(){
   {label:'Economics',subject:'Economics',icon:'📊',color:'#E3F7FA'},
   {label:'Pakistan Affairs',subject:'Pakistan Affairs',icon:'🇵🇰',color:'#FFF2DC'},
   {label:'Islamiat',subject:'Islamic Studies',icon:'☪️',color:'#F0E9FF'},
-  {label:'Everyday Science',subject:'Everyday Science',icon:'🔬',color:'#E3F7FA'},
+  {label:'Science',subject:'Science',icon:'🔬',color:'#E3F7FA'},
   {label:'Mathematics',subject:'Mathematics',icon:'➗',color:'#E9F2FF'},
   {label:'Computer',subject:'Computer Science',icon:'💻',color:'#FCEAF0'},
   {label:'Urdu',subject:'Urdu',icon:'ا',color:'#E7F8EC'},
