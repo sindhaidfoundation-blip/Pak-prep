@@ -478,6 +478,156 @@ export default function App(){
     "Anthony Giddens and Philip W. Sutton, Sociology: A widely used introductory text that provides accessible overviews of major sociological theories; consult the edition available through your library.",
     "Study advice: Begin with a current introductory textbook, prepare a comparison chart for the four perspectives, and then read selected original works. Check the edition and publication details in a library catalogue before using formal references."
    ]}
+  ]},,
+
+  {title:'4. Fields and Methods of Sociology',items:[
+   {title:"4.1 The field of sociology",details:[
+    "Meaning and scope: Sociology is the systematic study of social relationships, groups, institutions, cultures and processes. It examines how people organise collective life, how social patterns shape individual opportunities and how individuals reproduce or transform society.",
+    "Major areas: The field includes social theory, research methods, culture, socialisation, family, education, religion, economy, politics, law, health, crime, population, urbanisation, development, gender, social class, ethnicity, media and social change. These areas overlap because social life is interconnected.",
+    "Levels of analysis: Micro-sociology studies face-to-face interaction and small groups; meso-level analysis examines organisations and communities; macro-sociology investigates large institutions, social structures and whole societies. Global sociology explores transnational relationships and processes.",
+    "Relationship with other disciplines: Sociology overlaps with anthropology, psychology, economics, political science, history and demography. Its distinctive contribution is to connect individual experiences with wider social relationships, institutions and patterned inequalities.",
+    "Why the field matters: Sociological analysis helps explain issues such as unequal educational access, changing family patterns, unemployment, migration, public health, urban growth and social cohesion. It encourages evidence-based explanations rather than relying only on common sense.",
+    "Illustration: A student's educational outcome may be influenced by motivation, family resources, school quality, language, gender expectations, neighbourhood conditions and public policy. Sociology examines how these factors interact rather than attributing the result to individual effort alone.",
+    "CSS answer focus: Define sociology, explain its scope and levels, distinguish it from neighbouring disciplines, and demonstrate how it links personal experiences to social structures."
+   ]},
+   {title:"4.2 Methods and techniques of sociological research",details:[
+    "Research method and technique: A method is the overall strategy used to investigate a question, such as a survey, experiment, ethnography or comparative study. A technique is a specific procedure for collecting or analysing information, such as an interview schedule, questionnaire, observation checklist or coding scheme.",
+    "Research process: Researchers identify a problem, review existing literature, formulate research questions or hypotheses, define concepts, select a design and sample, collect data, analyse findings, interpret results, report limitations and consider implications. The process may be iterative rather than strictly linear.",
+    "Quantitative methods: These use numerical data to measure patterns, test relationships and compare groups. Surveys, structured observations, official statistics and experiments can generate quantitative evidence. Statistical association does not by itself prove causation.",
+    "Qualitative methods: These explore meanings, experiences, practices and social contexts through interviews, focus groups, participant observation, ethnography, case studies and document analysis. They often provide depth and context but may involve smaller, less statistically representative samples.",
+    "Mixed methods: Researchers combine quantitative and qualitative approaches when different forms of evidence can answer complementary parts of a question. For example, a survey may identify a pattern in school attendance, while interviews explore the reasons behind it.",
+    "Key research qualities: Concepts should be clearly operationalised; measures should be reliable and valid; procedures should be transparent; and interpretations should be supported by evidence. Reliability concerns consistency, while validity concerns whether a measure captures what it is intended to measure.",
+    "Ethics: Research should respect informed consent, voluntary participation, privacy, confidentiality, safety and the right to withdraw where applicable. Researchers should minimise harm, avoid deception unless rigorously justified and ethically approved, and report findings honestly.",
+    "CSS answer focus: Distinguish methods from techniques, compare quantitative and qualitative research, explain the research process and discuss reliability, validity and research ethics."
+   ]},
+   {title:"4.3 Cross-sectional and longitudinal studies",details:[
+    "Cross-sectional study: This collects information about a population or sample at one point in time, or within a relatively short period. It provides a snapshot of characteristics, attitudes or conditions and is useful for estimating prevalence and comparing groups.",
+    "Strengths of cross-sectional research: It is often quicker and less expensive than following participants over time. It can describe current patterns and generate hypotheses. A survey comparing educational access across districts in one year is an example.",
+    "Limitations of cross-sectional research: It usually cannot establish the sequence of events or show how individuals change. Associations may be influenced by confounding variables, and a single snapshot may miss seasonal or historical variation.",
+    "Longitudinal study: This collects data over an extended period to examine change, development, continuity or the order in which events occur. Researchers may follow the same individuals, households, organisations or populations through repeated observations.",
+    "Types of longitudinal design: A panel study repeatedly examines the same participants; a cohort study follows people who share a defining experience or starting period; and a trend study surveys comparable samples from the same population at different times, even if respondents change.",
+    "Strengths and limitations: Longitudinal studies can reveal trajectories and temporal patterns, but they may be costly and time-consuming. Participant attrition, changing measurement tools, repeated-testing effects and historical events can complicate interpretation.",
+    "Example and comparison: A one-time survey of employment among university graduates is cross-sectional. Following a cohort of graduates for five years is longitudinal. The second design can examine changes in employment pathways, but loss of participants may bias the results.",
+    "CSS answer focus: Define both designs, compare time dimension, cost, ability to study change and causal limitations, and use a clear example."
+   ]},
+   {title:"4.4 Laboratory and field experiments",details:[
+    "Experimental method: An experiment investigates whether a change in one factor produces a change in an outcome. Researchers manipulate an independent variable, measure a dependent variable and attempt to control alternative explanations.",
+    "Laboratory experiment: This takes place in a controlled setting where researchers can standardise conditions and manage variables. It may offer stronger control and replicability, but an artificial setting can affect behaviour and reduce ecological validity.",
+    "Field experiment: This takes place in a real-world social setting, such as a school, workplace or public service. It may capture more natural behaviour, but researchers have less control over outside influences and must carefully address consent and possible harm.",
+    "Control and comparison: Where feasible, participants or groups may be assigned to treatment and control conditions. Random assignment can reduce systematic differences between groups, but it does not automatically solve every problem of implementation, measurement or attrition.",
+    "Validity and causation: Internal validity concerns whether the observed outcome can reasonably be attributed to the intervention rather than other factors. External validity concerns how far findings may apply to other people, settings or times.",
+    "Ethical issues: Experiments must not expose participants to unreasonable risk, deny essential services unfairly or manipulate people without appropriate safeguards. Informed consent, confidentiality, fair selection and independent ethical review are important.",
+    "Example: A field experiment might test whether a reminder message improves attendance at a voluntary educational programme. Researchers should ensure that messages are respectful, participation is protected and no group is deprived of an essential opportunity.",
+    "CSS answer focus: Explain independent and dependent variables, laboratory versus field settings, control groups, random assignment, validity and ethical limits."
+   ]},
+   {title:"4.5 Observational studies",details:[
+    "Meaning: Observational research studies behaviour, events or social settings without deliberately manipulating the main conditions being investigated. It is useful when researchers want to understand practices as they occur in everyday life or when experimentation is impractical or unethical.",
+    "Participant observation: The researcher joins or takes part in a group or setting while observing its activities. It can reveal tacit rules and insider meanings, but the researcher's presence and involvement may influence behaviour and interpretation.",
+    "Non-participant observation: The researcher observes without taking an active role in the group. This can create greater distance, although access to participants' meanings and informal practices may be more limited.",
+    "Structured and unstructured observation: Structured observation uses predetermined categories or checklists to record specified behaviours. Unstructured observation is more open-ended and records events, interactions and context in detail.",
+    "Overt and covert observation: In overt observation, people know they are being studied; in covert observation, they may not. Covert approaches raise serious ethical concerns about consent, privacy and possible deception and require especially strong justification and review.",
+    "Recording and analysis: Researchers may use field notes, observation schedules, time sampling, event sampling, audio or video where consent and safeguards permit. They should document context, distinguish description from interpretation and consider observer bias.",
+    "Strengths and limitations: Observation can capture actual practices and non-verbal interaction, but it may be time-consuming, difficult to replicate and limited in generalisability. People may change behaviour when they know they are observed.",
+    "CSS answer focus: Distinguish participant and non-participant, structured and unstructured, overt and covert observation; discuss access, observer effects, ethics and the depth of contextual evidence."
+   ]},
+   {title:"4.6 The problem of sampling",details:[
+    "Meaning: A sample is a subset of a defined population selected for research. Sampling is necessary because studying every member of a large population is often impractical. The quality of a sample affects how confidently findings can be applied beyond the participants studied.",
+    "Population and sampling frame: The target population is the group to which the research question refers. A sampling frame is the operational list or source from which participants are selected. If the frame omits some groups or includes ineligible cases, coverage error can occur.",
+    "Probability sampling: Each eligible population member has a known, non-zero chance of selection. Simple random sampling selects by chance; systematic sampling selects at regular intervals from an ordered list; stratified sampling divides the population into relevant subgroups and samples within them; cluster sampling selects naturally occurring groups or locations.",
+    "Non-probability sampling: Selection probabilities are unknown. Convenience sampling recruits accessible participants; purposive sampling selects people with relevant experience; quota sampling fills specified categories; and snowball sampling uses participant referrals to reach populations that may be difficult to access.",
+    "Sample size and representativeness: A larger sample can reduce random sampling error, but size alone does not guarantee representativeness. Selection procedures, response rates, measurement quality and coverage are also important. A large biased sample may produce misleading estimates.",
+    "Sampling errors and bias: Random sampling error arises from chance differences between a sample and population. Non-response bias occurs when those who do not participate differ meaningfully from respondents. Selection bias, undercoverage and self-selection can also distort results.",
+    "Qualitative sampling: Qualitative studies often seek information-rich cases and depth rather than statistical representativeness. Purposive and theoretical sampling can be appropriate, and researchers should explain how participants were selected and why the sample suits the research question.",
+    "Example: A study of students across Pakistan should not rely only on one urban university if it intends to describe all students. It should define the target population and consider province, rural–urban location, institution type and other relevant dimensions.",
+    "CSS answer focus: Define population, frame and sample; compare probability and non-probability methods; explain representativeness, sample size, non-response and bias; match the sampling strategy to the research aim."
+   ]},
+   {title:"4.7 Disagreement in science",details:[
+    "Science as a social process: Scientific knowledge develops through observation, measurement, theory-building, criticism, replication and debate. Disagreement is a normal part of this process and can help identify weak evidence, unclear concepts or competing explanations.",
+    "Sources of disagreement: Researchers may use different theories, concepts, definitions, samples, measures or methods. They may interpret the same evidence differently, work with incomplete data or disagree about the importance of particular values and assumptions.",
+    "Theory and evidence: A theory organises concepts and proposes explanations; evidence is used to assess its claims. Findings may challenge a theory, support part of it or require refinement. One study rarely settles a complex sociological debate on its own.",
+    "Interpretivist and positivist emphases: Positivist approaches generally seek systematic observation, measurement and explanation of patterns. Interpretivist approaches stress understanding meanings and context. Their disagreement concerns not only techniques but also what counts as a convincing explanation of social life.",
+    "Values and objectivity: Sociologists should distinguish empirical claims from moral or political judgements, disclose assumptions and use transparent procedures. Complete value-freedom is debated, but reflexivity, fair representation and openness to criticism strengthen research.",
+    "Resolving and managing disagreement: Researchers evaluate quality of evidence, definitions, methods, alternative explanations, replication, peer criticism and the limits of generalisation. Meta-analysis or systematic review can help assess a body of studies where methods and measures are sufficiently comparable.",
+    "Why disagreement matters: Debate encourages methodological improvement and prevents premature certainty. However, disagreement does not mean that all claims are equally supported; conclusions should be proportionate to the strength and consistency of available evidence.",
+    "CSS answer focus: Explain why scientific disagreement occurs, distinguish theoretical and methodological disputes, discuss objectivity and values, and show how criticism and evidence improve knowledge."
+   ]},
+   {title:"4.8 Pure and applied sociology",details:[
+    "Pure sociology: Pure or basic sociology seeks to develop sociological knowledge, concepts and explanations. Its primary aim is understanding social processes and building or testing theory, rather than solving an immediate practical problem.",
+    "Applied sociology: Applied sociology uses sociological theories, methods and findings to address practical issues and inform policy, programmes or organisational decisions. It may work with governments, schools, hospitals, businesses, community organisations and non-governmental organisations.",
+    "Examples of pure research: A study examining how social class shapes friendship networks, or how institutions influence trust, may contribute to theory without being designed around an immediate intervention.",
+    "Examples of applied research: Evaluating a school attendance programme, assessing barriers to public health services or studying the impact of a housing policy can inform practical decisions and improvements.",
+    "Relationship between the two: The distinction is not absolute. Applied work relies on basic concepts and reliable evidence, while practical problems can reveal gaps in theory and generate new research questions. Both require sound methods and ethical standards.",
+    "Challenges in applied work: Researchers may face pressure from funders, political priorities, deadlines or organisational interests. They should report limitations honestly, protect participants and avoid presenting findings as stronger than the evidence allows.",
+    "CSS answer focus: Define pure and applied sociology, compare aims and examples, explain their interdependence and discuss ethical responsibility in policy-oriented research."
+   ]},
+   {title:"4.9 Popular sociology",details:[
+    "Meaning: Popular sociology refers to sociological ideas and findings communicated to a broad public outside specialist academic settings. It may appear in newspapers, books for general readers, podcasts, documentaries, television, public lectures and online platforms.",
+    "Purpose and contribution: Public sociology makes research accessible, connects sociological knowledge with public debate and helps people understand the social roots of everyday issues. It can encourage informed discussion about inequality, education, family change, work, crime, media and community life.",
+    "Forms of public communication: Sociologists may explain research through accessible articles, interviews, community workshops, policy briefings, visualisations and collaboration with civic organisations. The language and format should suit the audience without distorting the evidence.",
+    "Difference from academic sociology: Academic work usually engages specialist literature, detailed methods and peer review. Popular sociology prioritises accessibility and public relevance. The two can complement one another, but popular accounts may simplify complex findings.",
+    "Risks and limitations: Oversimplification, sensational headlines, selective statistics, ideological framing and unsupported generalisations can misrepresent research. A popular claim should be checked against the original study, its sample, methods and stated limitations.",
+    "Public sociology: Michael Burawoy popularised a distinction between professional, policy, critical and public sociology. Public sociology specifically concerns dialogue between sociologists and wider publics; it is related to, but not identical with, every form of popular writing.",
+    "CSS answer focus: Define popular sociology, explain its forms and public value, distinguish it from specialist academic research and evaluate the risks of simplification and misuse."
+   ]},
+   {title:"4.10 Summary",details:[
+    "Sociology studies social relationships, institutions, groups, culture and social processes at micro, meso, macro and global levels. Its field is broad and overlaps with neighbouring social sciences.",
+    "Research methods are systematic strategies for answering questions; techniques are the specific tools used to collect and analyse evidence. Quantitative, qualitative and mixed-method approaches serve different purposes.",
+    "Cross-sectional studies provide a snapshot, whereas longitudinal studies examine change over time. Laboratory and field experiments investigate causal effects under different levels of control.",
+    "Observational studies examine behaviour without deliberately manipulating the main conditions. Their forms include participant and non-participant, structured and unstructured, and overt and covert observation.",
+    "Sampling determines which cases are studied. Researchers must consider the target population, sampling frame, selection method, representativeness, sample size and possible bias.",
+    "Disagreement is part of scientific inquiry. Transparent methods, evidence, criticism, replication and careful interpretation help researchers assess competing claims.",
+    "Pure sociology develops knowledge and theory; applied sociology uses sociological insight to address practical problems. Popular sociology communicates ideas to wider audiences and should preserve accuracy while remaining accessible."
+   ]},
+   {title:"4.11 Glossary",details:[
+    "Applied sociology: The use of sociological knowledge and methods to address practical problems or inform decisions.",
+    "Bias: A systematic influence that distorts selection, measurement, interpretation or reporting.",
+    "Cross-sectional study: Research that collects data about a population or sample at one point or period in time.",
+    "Dependent variable: The outcome a researcher seeks to explain or measure in a study.",
+    "Ethnography: In-depth study of a group or social setting, often involving sustained observation and fieldwork.",
+    "Field experiment: An experiment conducted in a real-world setting rather than a controlled laboratory.",
+    "Hypothesis: A testable proposition about a relationship between variables.",
+    "Independent variable: A factor manipulated or treated as a possible cause in an experiment.",
+    "Longitudinal study: Research that collects data over time to examine change or continuity.",
+    "Mixed methods: A research design combining quantitative and qualitative evidence.",
+    "Non-response bias: Distortion that may occur when people who do not participate differ from those who respond.",
+    "Operationalisation: The process of specifying how an abstract concept will be observed or measured.",
+    "Population: The full group of people, cases or units to which a research question refers.",
+    "Qualitative research: Research focused on meanings, experiences, processes and context, often using non-numerical data.",
+    "Quantitative research: Research that uses numerical measurement and analysis to examine patterns or relationships.",
+    "Reliability: The consistency of a measure or research procedure.",
+    "Sample: The subset of a population selected for a study.",
+    "Sampling frame: The list or source used to identify eligible units for selection.",
+    "Validity: The extent to which a measure or inference accurately captures what it is intended to capture.",
+    "Pure sociology: Sociological research primarily aimed at developing knowledge and theory."
+   ]},
+   {title:"4.12 Questions and projects",details:[
+    "Long question 1: Discuss the scope and major fields of sociology. How does sociology differ from other social sciences?",
+    "Long question 2: Explain the main methods and techniques of sociological research. Compare quantitative, qualitative and mixed-method approaches.",
+    "Long question 3: Differentiate between cross-sectional and longitudinal studies. Discuss the strengths and limitations of each.",
+    "Long question 4: Compare laboratory and field experiments as methods of sociological research. Explain the importance of control and validity.",
+    "Long question 5: Discuss observational studies, their types, advantages, limitations and ethical issues.",
+    "Long question 6: What is sampling? Explain probability and non-probability sampling techniques and discuss common sources of sampling bias.",
+    "Long question 7: Why do scientists disagree? Discuss the role of theory, evidence, values and methodology in sociological debates.",
+    "Long question 8: Differentiate pure, applied and popular sociology, using relevant examples.",
+    "Short questions: Define a sampling frame; what is a cohort study?; distinguish reliability from validity; define participant observation; what is random assignment?; explain non-response bias; define public sociology.",
+    "Project 1—Mini research proposal: Choose a question about student experiences. State the research aim, population, sampling strategy, method, ethical safeguards and one limitation. Do not collect personal data without consent and appropriate approval.",
+    "Project 2—Compare designs: Plan a cross-sectional survey and a longitudinal study on the same issue, such as study habits. Explain what each design could and could not establish.",
+    "Project 3—Observation exercise: Observe a public setting where observation is permitted. Record general patterns without identifying individuals, then distinguish descriptive notes from your interpretation.",
+    "Project 4—Sampling exercise: Create a hypothetical sampling frame for a school or neighbourhood study. Identify who might be missed and how stratified or cluster sampling could improve coverage.",
+    "Project 5—Popular sociology review: Select a newspaper or online claim about a social issue. Trace it to the original research if possible and assess whether the headline accurately represents the sample, method and findings.",
+    "Research ethics: Participation should be voluntary and informed; protect confidentiality; avoid unnecessary identifying information; minimise harm; and follow institutional rules for research with people.",
+    "Suggested answer structure: Define the concept, explain its purpose and procedure, compare relevant types, provide a practical example, evaluate strengths and limitations, address ethics where relevant, and conclude directly."
+   ]},
+   {title:"4.13 Suggested reading",details:[
+    "John W. Creswell and J. David Creswell, Research Design: Qualitative, Quantitative, and Mixed Methods Approaches: A widely used guide to research design and methodological choices; consult the latest library edition.",
+    "Earl Babbie, The Practice of Social Research: A comprehensive introduction to research questions, measurement, sampling, surveys, experiments and analysis.",
+    "Alan Bryman, Social Research Methods: A detailed overview of quantitative, qualitative and mixed-method research.",
+    "Martyn Hammersley and Paul Atkinson, Ethnography: Principles in Practice: An important guide to ethnographic fieldwork, observation and interpretation.",
+    "Robert K. Yin, Case Study Research and Applications: Useful for understanding case-study design and evidence.",
+    "Michael Burawoy, 'For Public Sociology' (2005): A key discussion of sociology's relationship with wider publics and the distinction between professional, policy, critical and public sociology.",
+    "Émile Durkheim, The Rules of Sociological Method (1895): A classic statement on the nature of sociological inquiry and the study of social facts.",
+    "Study advice: Begin with a current introductory research-methods textbook. For each method, prepare notes under purpose, procedure, strengths, limitations, sampling and ethics. Verify publication details and edition information through a library catalogue before formal citation."
+   ]}
   ]},
  ];
 
