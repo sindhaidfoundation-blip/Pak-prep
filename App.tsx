@@ -168,6 +168,19 @@ export default function App(){
   <Card><Text style={s.rowTitle}>Vocabulary revision cycle</Text><Text style={s.bodyText}>Review each new word on the same day, the next day, after three days, after one week and after two weeks. Hide the meaning and test yourself before checking it. Keep a separate list of words you repeatedly miss.</Text><Text style={s.rowTitle}>Weekly targets</Text><Text style={s.bodyText}>5–7 Dawn editorials read · 35–50 words revised · 2 essay outlines · 1 timed paragraph or précis · 1 weekly self-test.</Text><Text style={s.note}>This is a suggested study plan, not an official commission syllabus. Match subject coverage to the advertisement and syllabus for your target post.</Text></Card>
   <Text style={s.note}>Article links are from Dawn. Urdu meanings, synonyms, antonyms, examples, essay outlines and quiz questions are independently authored study aids. Check the original article for context and date.</Text>
  </View></>;
+ const sociologyTopics=[
+  {title:'1. Personality and Socialization',items:[
+   {title:'The meaning of personality',details:['Meaning and sociological understanding of personality','Personality as an organised pattern of thoughts, feelings and behaviour','Difference between personality, character, temperament and identity','Personality as both an individual and socially shaped phenomenon']},
+   {title:'Factors in the development of personality',details:['Heredity and biological factors','Family, peer groups and neighbourhood','School, education and social institutions','Culture, social class, gender and mass media','Interaction between nature and nurture']},
+   {title:'Biological inheritance and personality',details:['Genes, heredity and inherited traits','Physical constitution, temperament and innate capacities','Role of genetics in behaviour and individual differences','Limits of biological explanations: social environment also shapes personality']},
+   {title:'Physical environment and personality',details:['Climate, geography and natural surroundings','Housing, neighbourhood and urban or rural settings','Nutrition, health and physical development','Environmental stress, disasters and living conditions','How physical surroundings influence opportunities and behaviour']},
+   {title:'Culture and personality',details:['Meaning of culture: values, norms, beliefs, customs and language','Cultural transmission and learning of social expectations','Cultural variations in personality and behaviour','Culture, identity, gender roles and social conformity','Culture-and-personality approach and its limitations']},
+   {title:'Socialization and the self',details:['Meaning, stages and importance of socialization','Primary, secondary, anticipatory and resocialization','Agents: family, school, peer group, religion, workplace and media','Development of self, role-taking and social identity','Charles Horton Cooley: looking-glass self','George Herbert Mead: I, Me, significant others and generalized other']},
+   {title:'Group experience and personality',details:['Influence of primary and secondary groups','Peer groups, reference groups and membership groups','Group norms, roles, status, conformity and cooperation','Leadership, competition, group pressure and belonging','How group interaction shapes attitudes, values and self-image']},
+   {title:'Unique experience and personality',details:['Individual life experiences and personal development','Birth order, family circumstances and relationships','Education, occupation, success, failure and turning points','Trauma, migration, major life events and personal resilience','Individual agency and differences within the same culture']},
+   {title:'Theories of personality development',details:['Sigmund Freud: id, ego, superego and psychosexual stages','Erik Erikson: psychosocial stages and identity development','Charles Horton Cooley: looking-glass self','George Herbert Mead: social self and role-taking','Jean Piaget: cognitive development and learning','Albert Bandura: social learning, modelling and self-efficacy','Nature versus nurture: comparison and critical evaluation']}
+  ]}
+ ];
  const CSSPMS=()=> <><Header title="CSS Subjects"/><View style={s.content}><Card>
   {[
     'English Essay',
@@ -181,7 +194,18 @@ export default function App(){
     'American Politics',
     'International Relations (IR)'
   ].map((subject,i)=><View key={subject} style={s.postRow}><Text style={s.postText}>{subject}</Text></View>)}
- </Card></View></>;
+ </Card>
+ <Text style={s.section}>Sociology · Detailed CSS Topics</Text>
+ <Text style={s.muted}>Topic-wise outline for systematic preparation. Each heading includes key concepts and areas to cover in notes and answers.</Text>
+ {sociologyTopics.map(group=><Card key={group.title}>
+  <Text style={s.rowTitle}>{group.title}</Text>
+  {group.items.map(topic=><View key={topic.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
+   <Text style={s.postText}>{topic.title}</Text>
+   {topic.details.map(detail=><Text key={detail} style={s.bodyText}>• {detail}</Text>)}
+  </View>)}
+ </Card>)}
+ <Text style={s.note}>Study tip: prepare each subtopic with a clear definition, relevant sociological thinker or theory, Pakistan-based example, critical analysis and a concise conclusion. This is a study outline, not a verbatim reproduction of an official syllabus.</Text>
+ </View></>;
  const JWT=()=> <><Header title="JWT Magazine Study Centre" sub="Jahangir’s World Times · English & Urdu magazine · CSS/PMS and competitive exams"/><View style={s.content}>
   <View style={s.hero}><Text style={s.heroEyebrow}>CURRENT AFFAIRS & COMPETITIVE EXAMS</Text><Text style={s.heroTitle}>Read the issue. Extract the argument. Prepare for the exam.</Text><Text style={s.heroBody}>Open the official World Times Institute magazine page and use each accessible issue as your reading source. Pak-Prep will keep its study notes and practice questions original.</Text></View>
   <Text style={s.section}>Official JWT / WTI magazine access</Text>
