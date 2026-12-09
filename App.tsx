@@ -168,30 +168,20 @@ export default function App(){
   <Card><Text style={s.rowTitle}>Vocabulary revision cycle</Text><Text style={s.bodyText}>Review each new word on the same day, the next day, after three days, after one week and after two weeks. Hide the meaning and test yourself before checking it. Keep a separate list of words you repeatedly miss.</Text><Text style={s.rowTitle}>Weekly targets</Text><Text style={s.bodyText}>5–7 Dawn editorials read · 35–50 words revised · 2 essay outlines · 1 timed paragraph or précis · 1 weekly self-test.</Text><Text style={s.note}>This is a suggested study plan, not an official commission syllabus. Match subject coverage to the advertisement and syllabus for your target post.</Text></Card>
   <Text style={s.note}>Article links are from Dawn. Urdu meanings, synonyms, antonyms, examples, essay outlines and quiz questions are independently authored study aids. Check the original article for context and date.</Text>
  </View></>;
- const CSSPMS=()=> <><Header title="CSS Compulsory Subjects" sub="FPSC CSS written examination · 600 marks"/><View style={s.content}>
-  <Text style={s.section}>Compulsory Subjects · 600 Marks</Text>
-  <Card>
-   {[
-    ['1. English Essay','100 marks'],
-    ['2. English (Precis and Composition)','100 marks'],
-    ['3. General Science & Ability','100 marks'],
-    ['4. Current Affairs','100 marks'],
-    ['5. Pakistan Affairs','100 marks'],
-    ['6. Islamic Studies / Comparative Study of Major Religions (for non-Muslims)','100 marks']
-   ].map(item=><View key={item[0]} style={s.postRow}><Text style={s.postText}>{item[0]}</Text><Text style={s.postText}>{item[1]}</Text></View>)}
-   <Text style={s.note}>Total: 600 marks. All candidates take these six compulsory papers. Source: FPSC official CSS syllabus.</Text>
-  </Card>
-  <Text style={s.section}>Additional Subjects (Optional)</Text>
-  <Card>
-   {[
+ const CSSPMS=()=> <><Header title="CSS Subjects"/><View style={s.content}><Card>
+  {[
+    'English Essay',
+    'English (Precis and Composition)',
+    'General Science & Ability',
+    'Current Affairs',
+    'Pakistan Affairs',
+    'Islamic Studies / Comparative Study of Major Religions',
     'Sociology',
     'Everyday Science',
     'American Politics',
     'International Relations (IR)'
-   ].map(subject=><View key={subject} style={s.postRow}><Text style={s.postText}>{subject}</Text><Text style={s.postText}>Optional</Text></View>)}
-   <Text style={s.note}>These are optional-subject selections, not compulsory papers. Check FPSC subject groups and selection rules before finalising your combination.</Text>
-  </Card>
- </View></>;
+  ].map((subject,i)=><View key={subject} style={s.postRow}><Text style={s.postText}>{subject}</Text></View>)}
+ </Card></View></>;
  const JWT=()=> <><Header title="JWT Magazine Study Centre" sub="Jahangir’s World Times · English & Urdu magazine · CSS/PMS and competitive exams"/><View style={s.content}>
   <View style={s.hero}><Text style={s.heroEyebrow}>CURRENT AFFAIRS & COMPETITIVE EXAMS</Text><Text style={s.heroTitle}>Read the issue. Extract the argument. Prepare for the exam.</Text><Text style={s.heroBody}>Open the official World Times Institute magazine page and use each accessible issue as your reading source. Pak-Prep will keep its study notes and practice questions original.</Text></View>
   <Text style={s.section}>Official JWT / WTI magazine access</Text>
