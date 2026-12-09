@@ -628,6 +628,132 @@ export default function App(){
     "Émile Durkheim, The Rules of Sociological Method (1895): A classic statement on the nature of sociological inquiry and the study of social facts.",
     "Study advice: Begin with a current introductory research-methods textbook. For each method, prepare notes under purpose, procedure, strengths, limitations, sampling and ethics. Verify publication details and edition information through a library catalogue before formal citation."
    ]}
+  ]},,
+
+  {title:'5. The Role and Study of Sociology',items:[
+   {title:"5.1 The sociologist as research scientist",details:[
+    "Role and purpose: As a research scientist, the sociologist investigates social life systematically, develops research questions, gathers evidence and evaluates explanations. The aim is to produce well-supported knowledge about relationships, groups, institutions and social processes rather than rely on personal impressions or stereotypes.",
+    "Research responsibilities: A sociologist reviews existing scholarship, defines concepts, selects suitable methods and samples, collects and analyses data, considers alternative explanations, reports limitations and makes findings available for scrutiny. Research should be transparent enough for others to assess its quality.",
+    "Objectivity and reflexivity: Sociologists seek disciplined, fair and evidence-based inquiry. Complete freedom from values is debated because research topics, categories and interpretations may reflect social contexts. Reflexivity means examining how the researcher's background, assumptions, position and relationship with participants may influence the research.",
+    "Scientific standards: Claims should be proportionate to evidence. Researchers distinguish correlation from causation, avoid overgeneralisation, use valid and reliable measures, disclose uncertainty and remain open to criticism and replication. Qualitative research also requires careful documentation and credible interpretation.",
+    "Ethical duties: Informed consent, voluntary participation, confidentiality, privacy, minimising harm and honest reporting are essential. Researchers should not fabricate, falsify or selectively manipulate findings, and should disclose conflicts of interest.",
+    "Example: In studying school dropout, the sociologist may combine administrative statistics with interviews to examine household income, school access, language, gender expectations and institutional conditions. The findings should not blame students or families without examining structural factors.",
+    "CSS answer focus: Explain systematic inquiry, methods, objectivity, reflexivity, scientific standards and ethics. Conclude that sociologists contribute reliable evidence while recognising the complexity of social life."
+   ]},
+   {title:"5.2 The sociologist as policy consultant",details:[
+    "Meaning: As a policy consultant, the sociologist applies research and sociological theory to help public bodies, organisations or communities understand social problems and assess possible policy responses. The role connects evidence with practical decision-making.",
+    "Policy cycle: Sociologists may contribute to identifying a problem, diagnosing its causes, consulting affected groups, designing options, assessing likely impacts, monitoring implementation and evaluating outcomes. They can help distinguish symptoms from underlying social conditions.",
+    "Evidence and impact: Policy advice may draw on surveys, interviews, administrative records, demographic data, programme evaluations and comparative research. Sociologists assess who benefits, who may be excluded, unintended consequences, implementation barriers and distributional effects.",
+    "Examples: A sociologist may advise on school attendance, public health communication, housing, urban planning, employment programmes, gender inclusion, youth services or community development. In Pakistan, policy analysis may need to consider provincial variation, rural–urban differences, language, income and local institutions.",
+    "Consultation and participation: Effective policy work should include the experiences of people affected by a policy, not only the views of officials or funders. Community consultation can reveal local knowledge and improve the relevance and legitimacy of recommendations.",
+    "Independence and ethics: Consultants may face pressure to support a predetermined policy or present favourable results. They should disclose limitations and conflicts, protect confidential information, communicate uncertainty and avoid promising that research alone can settle political choices.",
+    "Strengths and limitations: Sociologists can improve policy through contextual understanding and evidence. However, decisions also involve budgets, law, political priorities, administrative capacity and competing values. The consultant informs decisions but does not replace accountable decision-makers.",
+    "CSS answer focus: Define policy consultancy, explain the policy cycle, discuss evidence and stakeholder participation, give examples and evaluate political and ethical constraints."
+   ]},
+   {title:"5.3 The sociologist as technician",details:[
+    "Meaning: The sociologist as technician provides specialised methodological and analytical skills to support research, planning, monitoring and evaluation. This role focuses on the practical execution of research and the accurate handling of social data.",
+    "Technical tasks: These may include designing questionnaires, preparing interview schedules, constructing sampling frames, training fieldworkers, conducting interviews, coding responses, managing datasets, performing statistical analysis and preparing reports or visualisations.",
+    "Research quality: Technical competence helps improve measurement, data accuracy, consistency, documentation and reproducibility. Sociologists should check for missing data, measurement error, sampling problems, coding inconsistencies and inappropriate statistical conclusions.",
+    "Monitoring and evaluation: Technicians may help establish indicators, collect baseline and follow-up information, monitor programme delivery and assess outcomes. They should distinguish outputs (activities or services delivered) from outcomes (changes experienced by participants) and longer-term impacts.",
+    "Technology and responsibility: Digital surveys, statistical software, qualitative coding tools and geographic information systems can support research. Technology does not guarantee good evidence; tools must be selected appropriately, data secured and automated outputs critically checked.",
+    "Ethical and professional limits: Technical work must respect consent, privacy, confidentiality and data minimisation. A technician should not alter data to satisfy a client, conceal inconvenient findings or claim expertise beyond their training.",
+    "Example: In an evaluation of a vocational training programme, a sociologist may design participant surveys, train enumerators, check records, analyse completion rates and compare employment outcomes while documenting limitations such as non-response or lack of a comparison group.",
+    "CSS answer focus: Explain the technical role, list core research and evaluation skills, show how they protect data quality and discuss ethical responsibility."
+   ]},
+   {title:"5.4 The sociologist as teacher",details:[
+    "Role in education: As a teacher, the sociologist introduces students to sociological concepts, theories, methods and evidence. Teaching develops the ability to analyse social issues critically and understand the relationship between personal experience and wider social structures.",
+    "Teaching responsibilities: A sociology teacher plans lessons, explains concepts clearly, selects relevant examples, guides discussion, designs assessments, gives feedback and supports students with different learning needs. The teacher should distinguish established findings from contested interpretations.",
+    "Critical thinking: Students learn to question assumptions, compare theoretical perspectives, evaluate evidence, identify bias and consider alternative explanations. Sociology teaching should encourage reasoned debate rather than require agreement with the teacher's personal views.",
+    "Connecting theory with society: Examples from family, education, media, work, urban life, inequality and public policy make abstract ideas understandable. Local and international examples can help students see both shared social processes and contextual differences.",
+    "Inclusive and ethical teaching: Teachers should create respectful classrooms, avoid stereotyping groups, handle sensitive topics carefully and protect students' privacy. Different experiences should be discussed without humiliating or marginalising learners.",
+    "Beyond formal classrooms: Sociologists may teach through public lectures, community workshops, professional training, media contributions and online learning. Public education can improve sociological literacy and informed citizenship.",
+    "CSS answer focus: Discuss knowledge transmission, critical thinking, applied examples, inclusive teaching and the responsibility to represent evidence fairly."
+   ]},
+   {title:"5.5 The sociologist and social action",details:[
+    "Meaning: Social action refers to purposeful efforts to address social conditions, influence institutions or promote change. Sociologists may contribute by researching problems, explaining inequalities, informing public debate, evaluating interventions or working alongside communities.",
+    "Research and action: Sociological evidence can identify patterns of exclusion, assess the causes of social problems and show whether interventions achieve their aims. Action may include community development, advocacy, public education, organisational reform or policy engagement.",
+    "Public and engaged sociology: Sociologists can communicate research to wider audiences and enter dialogue with communities, practitioners and decision-makers. Michael Burawoy's idea of public sociology highlights engagement with publics beyond academic specialists.",
+    "Community participation: Ethical social action should recognise the knowledge, agency and priorities of affected people. Participatory research and consultation can help communities define problems and shape solutions rather than treating them merely as research subjects.",
+    "Examples: Sociologists may support campaigns for accessible education, safer workplaces, improved public health, anti-discrimination measures, better housing or environmental justice. Their contribution should be based on evidence and should consider unintended consequences.",
+    "Neutrality, values and advocacy: Sociologists debate whether and how researchers should advocate for change. Researchers should distinguish empirical findings from normative commitments, disclose their position and avoid presenting political preferences as proven scientific conclusions.",
+    "Risks and limitations: Social action may expose researchers or participants to political pressure, conflicts of interest or safety risks. Change is rarely produced by research alone; it also depends on resources, institutions, collective organisation and political decisions.",
+    "CSS answer focus: Explain how sociological knowledge can inform social action, discuss public engagement and participation, and evaluate the balance between evidence, values, independence and advocacy."
+   ]},
+   {title:"5.6 The study of sociology",details:[
+    "Why study sociology: Sociology helps people understand how social relationships, institutions, culture and inequalities shape everyday life. It develops the ability to move beyond individual explanations and examine wider patterns and conditions.",
+    "Sociological imagination: C. Wright Mills used this idea to connect personal troubles with public issues. For example, unemployment may be experienced by an individual but can also reflect economic restructuring, education systems, labour-market conditions and public policy.",
+    "Knowledge and skills: Studying sociology develops research literacy, critical thinking, communication, interpretation of data, comparative analysis, ethical awareness and the ability to assess competing explanations.",
+    "Practical relevance: Sociological knowledge can inform education, social services, public health, policy, community work, journalism, human resources, development, market research and organisational planning. It is also valuable for informed citizenship.",
+    "Understanding diversity: Sociology examines how class, gender, age, ethnicity, religion, region, disability and other social positions shape experiences. It encourages analysis of differences without assuming that every member of a group is the same.",
+    "Limits and responsible use: Sociology does not provide a single answer to every social problem. Findings depend on context, methods and available evidence. Students should avoid treating theories as unquestionable facts or using statistics without understanding how they were produced.",
+    "CSS answer focus: Explain sociological imagination, knowledge and skills, practical applications and the value of evidence-based understanding of social issues."
+   ]},
+   {title:"5.7 The use of concepts in sociology",details:[
+    "Meaning of a concept: A concept is an abstract idea used to identify, describe and analyse an aspect of social life. Examples include social class, status, role, norm, institution, power, culture, socialisation and identity.",
+    "Why concepts matter: Concepts give researchers a shared vocabulary, help organise observations, make comparisons possible and connect empirical evidence with theory. Without clear concepts, sociological arguments can become vague or inconsistent.",
+    "Concepts and operationalisation: Researchers must explain what a concept means in a particular study and how it will be observed or measured. For example, 'educational achievement' might be operationalised through examination results, attendance, progression or a combination of indicators.",
+    "Concepts are not always fixed: Meanings may vary across theoretical traditions, societies and historical periods. 'Family', 'class' or 'deviance' can be defined differently by researchers, institutions and communities. Sociologists should state their definitions and explain their choices.",
+    "Concepts and indicators: An abstract concept may be studied through one or more indicators. No single indicator necessarily captures the whole concept. For example, poverty may involve income, consumption, housing, education, health and access to services.",
+    "Concepts and theory: Concepts are building blocks of theories. A theory proposes relationships among concepts and offers an explanation. Evidence may support, challenge or refine those relationships.",
+    "Risks of careless use: Concepts can become stereotypes, conceal internal diversity or carry assumptions from one context into another. Researchers should avoid treating socially constructed categories as natural or universal without justification.",
+    "CSS answer focus: Define concepts, explain their role in research and theory, discuss operationalisation and indicators, and illustrate why precise definitions matter."
+   ]},
+   {title:"5.8 Concern in sociology",details:[
+    "Central concern: Sociology is concerned with the relationship between individuals and society. It examines how social structures influence behaviour and opportunities, how people create shared meanings and how institutions and relationships change over time.",
+    "Social order and integration: Sociologists investigate how norms, values, institutions and social relationships create coordination and solidarity, as well as how societies respond to disagreement and disruption.",
+    "Power and inequality: Sociology examines the distribution of resources, authority, status and opportunities. It asks how inequalities based on class, gender, ethnicity, region and other social divisions are produced, maintained and challenged.",
+    "Culture and meaning: Sociologists study beliefs, values, symbols, language, identities and everyday practices. They examine how culture is learned, shared, contested and transformed.",
+    "Institutions and social change: Family, education, religion, economy, politics, law and media organise important parts of social life. Sociology considers their functions, conflicts, unintended consequences and transformations.",
+    "Agency and structure: A central concern is how individual choices and actions interact with social constraints and opportunities. People are shaped by institutions but can also reproduce, negotiate and change them.",
+    "Global and local processes: Migration, technology, trade, climate change, urbanisation and global media connect local communities with wider processes. Sociologists examine how these forces affect groups differently.",
+    "CSS answer focus: Organise the answer around individual–society relations, order, inequality, culture, institutions, agency and change. Use examples to show the breadth of sociology's concerns."
+   ]},
+   {title:"5.9 Summary",details:[
+    "Sociologists perform several connected roles: they conduct systematic research, advise policy-makers, provide technical research skills, teach sociological knowledge and contribute to informed social action.",
+    "As research scientists, sociologists develop questions, collect and evaluate evidence, practise reflexivity and follow ethical standards. As policy consultants, they help diagnose problems and assess possible interventions.",
+    "As technicians, sociologists support high-quality data collection, analysis, monitoring and evaluation. As teachers, they develop sociological literacy, critical thinking and respectful discussion.",
+    "Sociologists may engage in social action through public communication, community partnerships, advocacy or policy work. Such engagement requires transparency about evidence, values and limitations.",
+    "The study of sociology develops the sociological imagination and skills for understanding how personal experiences connect with public issues. Concepts provide precise tools for research, comparison and theory.",
+    "The central concerns of sociology include social order, inequality, culture, institutions, power, agency, social change and the relationship between individuals and society."
+   ]},
+   {title:"5.10 Glossary",details:[
+    "Agency: The capacity of individuals or groups to act, make choices and influence social conditions.",
+    "Concept: An abstract idea used to describe, organise or analyse an aspect of social life.",
+    "Indicator: An observable measure used to provide evidence about an abstract concept.",
+    "Operationalisation: Specifying how a concept will be observed or measured in a particular study.",
+    "Policy consultant: A specialist who uses research and analysis to inform policy design, implementation or evaluation.",
+    "Public sociology: Engagement between sociologists and wider publics through accessible communication and dialogue.",
+    "Reflexivity: Critical examination of how a researcher's assumptions, position and actions may shape research.",
+    "Social action: Purposeful activity intended to address social conditions or influence social change.",
+    "Social structure: Relatively enduring patterns of relationships and institutions that shape social life.",
+    "Sociological imagination: The ability to connect personal experiences with wider historical and social conditions.",
+    "Technician: A person who provides specialised practical skills for research, data handling, analysis or evaluation.",
+    "Theory: A connected set of concepts and propositions used to explain social patterns or processes."
+   ]},
+   {title:"5.11 Questions and projects",details:[
+    "Long question 1: Discuss the different roles of a sociologist in contemporary society. Explain the sociologist as researcher, consultant, technician and teacher.",
+    "Long question 2: Examine the role of sociologists in social action. Can sociologists combine scientific independence with public engagement? Discuss.",
+    "Long question 3: Why is the study of sociology important? Explain the sociological imagination with suitable examples.",
+    "Long question 4: Define sociological concepts and discuss their importance in research, theory-building and measurement.",
+    "Long question 5: What are the central concerns of sociology? Discuss social order, inequality, culture, institutions and social change.",
+    "Short questions: What is reflexivity?; define policy consultancy; explain public sociology; what is an indicator?; distinguish a concept from a theory; define sociological imagination.",
+    "Project 1—Role profile: Choose a sociologist or social researcher and identify examples of research, teaching, policy advice or public engagement in their work. Use reliable published sources.",
+    "Project 2—Personal trouble and public issue: Select a social issue such as unemployment or educational access. Explain how an individual experience may connect with wider institutions and historical conditions.",
+    "Project 3—Concept analysis: Select one concept such as poverty, social class or social mobility. Define it, identify possible indicators and explain why no single indicator may fully capture it.",
+    "Project 4—Policy brief: Prepare a short evidence-based brief on a local social issue. State the problem, available evidence, affected groups, possible responses and limitations. Do not claim that your brief represents all community views.",
+    "Project 5—Public sociology: Turn a sociological finding into a short plain-language explanation for a general audience. Preserve the original study's qualifications and avoid sensational claims.",
+    "Ethics: Protect participants' identities, obtain consent for interviews, represent communities fairly and distinguish evidence from personal opinion.",
+    "Suggested answer structure: Introduce the role or concept, explain its meaning and responsibilities, connect it to sociological theory or methods, provide a relevant example, assess opportunities and limitations, and conclude with a balanced judgement."
+   ]},
+   {title:"5.12 Suggested reading",details:[
+    "C. Wright Mills, The Sociological Imagination (1959): A classic work on connecting personal experiences with wider social structures and historical processes.",
+    "Michael Burawoy, 'For Public Sociology' (2005): A key article on sociology's engagement with publics and the relationship between professional, policy, critical and public sociology.",
+    "Peter L. Berger, Invitation to Sociology: A Humanistic Perspective (1963): An accessible discussion of the sociological outlook and the study of social life.",
+    "Anthony Giddens and Philip W. Sutton, Sociology: A widely used introductory text covering sociological theory, research, institutions and social change; consult the edition available through your library.",
+    "John W. Creswell and J. David Creswell, Research Design: Qualitative, Quantitative, and Mixed Methods Approaches: Useful for understanding the research responsibilities and methodological choices of sociologists.",
+    "Howard S. Becker, Tricks of the Trade: How to Think about Your Research While You're Doing It (1998): Practical reflections on sociological research and analytical thinking.",
+    "Study advice: Begin with an introductory sociology text, then read Mills for sociological imagination and Burawoy for public engagement. Check edition and publication details through a library catalogue before formal citation."
+   ]}
   ]},
  ];
 
