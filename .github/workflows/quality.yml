@@ -18,6 +18,10 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
+      - name: Dependency audit report
+        run: |
+          npm audit --json > npm-audit.json || true
+          node -e "const a=require('./npm-audit.json'); for (const [name,v] of Object.entries(a.vulnerabilities || {})) console.log(name + ' | ' + v.severity + ' | direct=' + v.isDirect + ' | fix=' + JSON.stringify(v.fixAvailable) + ' | via=' + v.via.map(x => typeof x === 'string' ? x : x.name + ': ' + x.title).join('; '))"
       - name: TypeScript check
         run: npm run typecheck
       - name: Past-paper import validation
