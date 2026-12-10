@@ -1,0 +1,183 @@
+# CSS Master Syllabus Matrix
+**Repository:** sindhaidfoundation-blip/Pak-prep  
+**Working branch:** css-textbook-expansion  
+**Authority:** FPSC, *Revised Scheme and Syllabus for CSS Competitive Examination (CE-2016 and onwards)*  
+**Official syllabus page:** https://www.fpsc.gov.pk/Syllabuses?section=CSS+Syllabi  
+**Official PDF:** https://www.fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf
+
+## Purpose and completion standard
+This is the master control register for converting Pak-Prep from short notes into a comprehensive CSS digital textbook library. It records the complete official subject inventory and provides a controlled topic-by-topic audit workflow.
+
+**Important:** This first version establishes the authoritative subject inventory, marks, groups, and audit fields. It does NOT claim that every syllabus bullet has already been transcribed or that any textbook is complete. The next audit pass must extract every heading, bullet, sub-bullet, named thinker, theory, period, case, and technical item from the official PDF into individual checklist rows.
+
+### Status definitions
+- **Missing:** No reliable textbook-level treatment found.
+- **Partial:** Some relevant notes exist, but one or more official syllabus points are absent or insufficiently explained.
+- **Covered:** Every mapped syllabus point has a detailed explanation, examples/applications, exam-oriented treatment, and review evidence.
+- **Not audited:** Topic-by-topic comparison has not yet been completed. This is the default until evidence is recorded.
+
+A subject may be marked **Complete** only when:
+1. Every official syllabus bullet and sub-bullet has an individual checklist entry.
+2. Every entry is covered in sufficient depth (not merely named or summarized).
+3. 200-mark subjects include both Paper-I and Paper-II.
+4. The content includes relevant concepts, context, theories/scholars, examples, Pakistan/international applications, critical analysis, and references.
+5. CSS practice material (past-paper linkage, model answers, MCQs where applicable, and exercises) is present.
+6. A reviewer has checked syllabus alignment, factual accuracy, and completeness.
+
+## Examination structure
+- Written examination: 1,200 marks.
+- Compulsory: 600 marks.
+- Optional: 600 marks, selected under FPSC group rules.
+- Each paper: 3 hours.
+- A 200-mark subject has two 100-mark papers.
+- Islamic Studies OR Comparative Study of Major Religions (for non-Muslim candidates) is one compulsory-paper choice, not two separate compulsory papers.
+
+## A. Compulsory subjects (600 marks)
+
+| # | Official subject | Marks | Existing Pak-Prep evidence (initial audit) | Syllabus mapping | Overall status |
+|---|---|---:|---|---|---|
+| C1 | English Essay | 100 | Essay resources handled separately in app (31 essay entries noted in prior audit); not yet validated against all FPSC essay requirements | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C2 | English (Precis and Composition) | 100 | Short module and English practice bank exist; bank distribution does not prove full syllabus coverage | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C3 | General Science & Ability | 100 | Short module exists; practice bank has only limited science/ability-specific coverage | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C4 | Current Affairs | 100 | Short module exists; requires dated, regularly refreshed coverage and syllabus mapping | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C5 | Pakistan Affairs | 100 | Short module and substantial Pakistan Studies question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C6A | Islamic Studies | 100 | Short module and question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial / not audited |
+| C6B | Comparative Study of Major Religions (for non-Muslim candidates) | 100 | Separate syllabus alternative; dedicated full textbook coverage not yet verified | Not yet transcribed bullet-by-bullet | Missing / not audited |
+
+## B. Optional subjects (600 marks)
+
+### Group I — choose one subject (200 marks)
+
+| Code | Subject | Marks | Paper structure | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|---|
+| 11 | Accountancy & Auditing | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
+| 12 | Economics | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
+| 13 | Computer Science | 200 | Paper-I + Paper-II | Outline-level module; question bank very limited | Not yet transcribed | Partial |
+| 14 | Political Science | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
+| 15 | International Relations | 200 | Paper-I + Paper-II | Related notes exist (brief module); not a complete textbook | Not yet transcribed | Partial |
+
+### Group II — choose 200 marks only
+
+| Code | Subject | Marks | Paper structure | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|---|
+| 16 | Physics | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
+| 17 | Chemistry | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
+| 18 | Applied Mathematics | 100 | One paper | Outline-level module | Not yet transcribed | Partial |
+| 19 | Pure Mathematics | 100 | One paper | Outline-level module | Not yet transcribed | Partial |
+| 20 | Statistics | 100 | One paper | Outline-level module | Not yet transcribed | Partial |
+| 21 | Geology | 100 | One paper | Outline-level module | Not yet transcribed | Partial |
+
+### Group III — choose one subject (100 marks)
+
+| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|
+| 22 | Business Administration | 100 | Outline-level module | Not yet transcribed | Partial |
+| 23 | Public Administration | 100 | Outline-level module | Not yet transcribed | Partial |
+| 24 | Governance & Public Policies | 100 | Outline-level module | Not yet transcribed | Partial |
+| 25 | Town Planning & Urban Management | 100 | Outline-level module | Not yet transcribed | Partial |
+
+### Group IV — choose one subject (100 marks)
+
+| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|
+| 26 | History of Pakistan & India | 100 | Outline-level module | Not yet transcribed | Partial |
+| 27 | Islamic History & Culture | 100 | Outline-level module | Not yet transcribed | Partial |
+| 28 | British History | 100 | Outline-level module | Not yet transcribed | Partial |
+| 29 | European History | 100 | Outline-level module | Not yet transcribed | Partial |
+| 30 | History of USA | 100 | Related notes exist; not yet validated against all official syllabus points | Not yet transcribed | Partial |
+
+### Group V — choose one subject (100 marks)
+
+| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|
+| 31 | Gender Studies | 100 | Outline-level module | Not yet transcribed | Partial |
+| 32 | Environmental Sciences | 100 | Outline-level module | Not yet transcribed | Partial |
+| 33 | Agriculture & Forestry | 100 | Outline-level module | Not yet transcribed | Partial |
+| 34 | Botany | 100 | Outline-level module | Not yet transcribed | Partial |
+| 35 | Zoology | 100 | Outline-level module | Not yet transcribed | Partial |
+| 36 | English Literature | 100 | Outline-level module | Not yet transcribed | Partial |
+| 37 | Urdu Literature | 100 | Outline-level module | Not yet transcribed | Partial |
+
+### Group VI — choose one subject (100 marks)
+
+| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|
+| 38 | Law | 100 | Outline-level module | Not yet transcribed | Partial |
+| 39 | Constitutional Law | 100 | Outline-level module | Not yet transcribed | Partial |
+| 40 | International Law | 100 | Outline-level module | Not yet transcribed | Partial |
+| 41 | Muslim Law & Jurisprudence | 100 | Outline-level module | Not yet transcribed | Partial |
+| 42 | Mercantile Law | 100 | Outline-level module | Not yet transcribed | Partial |
+| 43 | Criminology | 100 | Outline-level module | Not yet transcribed | Partial |
+| 44 | Philosophy | 100 | Outline-level module | Not yet transcribed | Partial |
+
+### Group VII — choose one subject (100 marks)
+
+| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+|---|---|---:|---|---|---|
+| 45 | Journalism & Mass Communication | 100 | Outline-level module | Not yet transcribed | Partial |
+| 46 | Psychology | 100 | Outline-level module | Not yet transcribed | Partial |
+| 47 | Geography | 100 | Outline-level module | Not yet transcribed | Partial |
+| 48 | Sociology | 100 | Related notes exist; not yet validated against all official syllabus points | Not yet transcribed | Partial |
+| 49 | Anthropology | 100 | Outline-level module | Not yet transcribed | Partial |
+| 50 | Punjabi | 100 | Outline-level module | Not yet transcribed | Partial |
+| 51 | Sindhi | 100 | Outline-level module | Not yet transcribed | Partial |
+| 52 | Pashto | 100 | Outline-level module | Not yet transcribed | Partial |
+| 53 | Balochi | 100 | Outline-level module | Not yet transcribed | Partial |
+| 54 | Persian | 100 | Outline-level module | Not yet transcribed | Partial |
+| 55 | Arabic | 100 | Outline-level module | Not yet transcribed | Partial |
+
+## C. Required topic-level checklist schema
+
+Create one row per official syllabus bullet/sub-bullet. Do not combine several official syllabus points into a single vague row.
+
+| Field | Required content |
+|---|---|
+| Subject ID | Stable identifier, e.g. C3, O15-P1 |
+| Subject / paper | Exact FPSC subject and Paper-I/Paper-II where relevant |
+| Official syllabus page | PDF page number |
+| Official heading | Exact heading or faithful concise label |
+| Official topic | Individual topic/bullet |
+| Subtopic | Individual sub-bullet, named theory, thinker, event, method, or technical concept |
+| Textbook chapter | Pak-Prep chapter/section that teaches it |
+| Coverage status | Missing / Partial / Covered / Not audited |
+| Depth check | Definition, explanation, context, mechanism, examples, critique, applications |
+| CSS practice | Past-paper questions, model answer, MCQs/exercises as relevant |
+| Sources | Credible references and official data |
+| Reviewer / date | Human review evidence |
+
+### Topic-level completion checklist (apply to every mapped topic)
+- [ ] Definition and conceptual foundation
+- [ ] Background / historical development (where relevant)
+- [ ] Full explanation, mechanisms, components, and classifications
+- [ ] Theories, schools of thought, and named scholars (where relevant)
+- [ ] Examples and case studies
+- [ ] Pakistan-specific context and application (where relevant)
+- [ ] International/comparative perspective (where relevant)
+- [ ] Critical analysis, debates, limitations, and counterarguments
+- [ ] Diagrams, tables, timelines, formulas, or worked examples (where useful)
+- [ ] CSS past-paper linkage and answer approach
+- [ ] MCQs / short questions / long-answer exercises (where appropriate)
+- [ ] References and fact-check
+- [ ] Reviewer sign-off
+
+## D. Initial content audit snapshot (from existing repository review)
+- All 45 optional subject names are represented in the subject catalogue.
+- 42 optional textbook objects were found to be outline-level (four chapters / twelve subsections each, roughly 783–1,270 words per subject).
+- Three optional areas have separate related notes: International Relations, History of USA, and Sociology. These notes still require full official syllabus validation.
+- The compulsory subject modules are not yet proven to cover every official syllabus bullet in textbook depth.
+- English Essay is handled separately in the app; the earlier audit identified 31 essay entries, which is not proof of complete essay-syllabus coverage.
+- The practice bank contains 1,325 records but is unevenly distributed; counts alone do not demonstrate complete subject coverage.
+- The previous audit explicitly had not completed a semantic, topic-by-topic comparison against the entire official FPSC PDF.
+
+## E. Recommended execution order
+1. Transcribe the official PDF into a complete topic-level checklist for all compulsory papers.
+2. Complete the topic-level checklist for all optional subjects, preserving FPSC paper and group boundaries.
+3. Cross-reference every checklist row against existing Pak-Prep chapters and practice questions.
+4. Rewrite or add textbook chapters for missing/partial topics.
+5. Add exam practice and references.
+6. Run a subject-level editorial and syllabus-completeness review.
+7. Only then mark the subject complete in the app.
+
+## F. Change log
+- **Initial master matrix:** subject inventory, marks, groups, known existing-content evidence, status definitions, completion criteria, and topic-level checklist schema.
+- **Not yet done in this version:** full transcription of every official syllabus bullet into individual rows; this remains the next required audit milestone.
