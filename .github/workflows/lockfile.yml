@@ -26,8 +26,10 @@ jobs:
         run: npm install --package-lock-only --legacy-peer-deps
       - name: Apply non-breaking npm security fixes
         run: npm audit fix --package-lock-only --legacy-peer-deps || true
+      - name: Verify clean dependency install
+        run: npm ci --legacy-peer-deps
       - name: Verify resolved dependency versions
-        run: npm ci --legacy-peer-deps && npm ls glob minimatch image-size tar postcss --all || true
+        run: npm ls glob minimatch image-size tar postcss --all
       - name: Enforce high-severity security gate
         run: npm audit --audit-level=high
       - name: Commit lockfile
