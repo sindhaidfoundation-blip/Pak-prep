@@ -15,7 +15,7 @@
     "fix:dependencies": "npm audit fix --legacy-peer-deps",
     "audit:full": "npm audit --audit-level=low",
     "audit:resolved": "npm ls glob minimatch image-size tar postcss --all && npm audit --audit-level=low",
-    "verify:deps": "npx expo config --type public && npm audit --audit-level=high",
+    "verify:deps": "npx expo config --type public && npm audit --audit-level=low",
     "refresh:lock": "npm install --package-lock-only --legacy-peer-deps",
     "security:check": "npm audit --audit-level=high"
   },
@@ -38,8 +38,6 @@
     "tar": "8.0.2",
     "image-size": "2.0.4",
     "glob": "14.0.6",
-    "@expo/fingerprint": {
-      "minimatch": "11.0.10"
-    }
+    "minimatch": "11.0.12"
   }
 }
