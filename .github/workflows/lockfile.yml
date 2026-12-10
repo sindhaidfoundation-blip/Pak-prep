@@ -33,7 +33,9 @@ jobs:
       - name: Inspect resolved dependency versions
         run: npm ls glob minimatch image-size tar postcss --all || true
       - name: Verify Expo CLI compatibility
-        run: npx expo config --type public
+        run: |
+          npx expo config --type public
+          CI=1 npx expo prebuild --platform android
       - name: Verify TypeScript and content
         run: |
           npm run typecheck
