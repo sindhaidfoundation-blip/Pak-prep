@@ -2,6 +2,8 @@ import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert,BackHandler} from 'react-native';
 import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
+import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
+import {cssSubjectBooks} from './src/data/cssSubjectBooks';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1403,16 +1405,16 @@ export default function App(){
 const CSSPMS=()=>{
   const cssSubjects=[
    {title:'English Essay',group:'Compulsory papers',icon:'✍️',description:'31 detailed CSS essays with outlines, arguments, analysis and conclusions.',count:englishEssayTopics.length+' complete essays'},
-   {title:'English (Precis and Composition)',group:'Compulsory papers',icon:'📘',description:'Precis, comprehension, grammar and composition practice.'},
-   {title:'General Science & Ability',group:'Compulsory papers',icon:'🔬',description:'General science, quantitative reasoning and analytical ability.'},
-   {title:'Current Affairs',group:'Compulsory papers',icon:'📰',description:'National, regional and international issues with analysis.'},
-   {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan movement, constitutional development and national issues.'},
-   {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Core concepts, history, ethics and comparative perspectives.'},
+   {title:'English (Precis and Composition)',group:'Compulsory papers',icon:'📘',description:'Precis, comprehension, grammar, sentence correction and composition.',count:cssSubjectBooks['English (Precis and Composition)'].chapters.length+' textbook chapters'},
+   {title:'General Science & Ability',group:'Compulsory papers',icon:'🔬',description:'Scientific method, physical and life sciences, environment, technology and quantitative reasoning.',count:cssSubjectBooks['General Science & Ability'].chapters.length+' textbook chapters'},
+   {title:'Current Affairs',group:'Compulsory papers',icon:'📰',description:'Pakistan governance and economy, regional diplomacy, climate and emerging global issues.',count:cssSubjectBooks['Current Affairs'].chapters.length+' textbook chapters'},
+   {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan Movement, constitutional history, federalism, economy, society and security.',count:cssSubjectBooks['Pakistan Affairs'].chapters.length+' textbook chapters'},
+   {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Foundations, Seerah, worship, ethics, social justice and comparative religion.',count:cssSubjectBooks['Islamic Studies / Comparative Study of Major Religions'].chapters.length+' textbook chapters'},
    {title:'Sociology',group:'Detailed subject notes',icon:'👥',description:'Personality, socialization, social structure, institutions and social change.',count:sociologyTopics.length+' topic units'},
    {title:'History of USA',group:'Detailed subject notes',icon:'🇺🇸',description:'From colonial foundations and independence to the Constitution, Civil War and modern global role.',count:historyUsaTopics.length+' study chapters'},
-   {title:'Everyday Science',group:'Detailed subject notes',icon:'🌱',description:'Everyday scientific concepts, environment, health and technology.'},
-   {title:'American Politics',group:'Detailed subject notes',icon:'🏛️',description:'Political institutions, federalism, elections and public policy.'},
-   {title:'International Relations (IR)',group:'Detailed subject notes',icon:'🌐',description:'IR theories, foreign policy, diplomacy and global institutions.'},
+   {title:'Everyday Science',group:'Detailed subject notes',icon:'🌱',description:'Physics, chemistry, biology, nutrition, environment and everyday technology.',count:cssSubjectBooks['Everyday Science'].chapters.length+' textbook chapters'},
+   {title:'American Politics',group:'Detailed subject notes',icon:'🏛️',description:'US Constitution, federalism, branches, elections, civil rights and foreign policy.',count:cssSubjectBooks['American Politics'].chapters.length+' textbook chapters'},
+   {title:'International Relations (IR)',group:'Detailed subject notes',icon:'🌐',description:'IR theories, power and security, diplomacy, political economy and global governance.',count:cssSubjectBooks['International Relations (IR)'].chapters.length+' textbook chapters'},
    {title:'Pakistan\'s Foreign Policy 1947–2026',group:'Detailed subject notes',icon:'🇵🇰',description:'Historical evolution, strategic alignments, bilateral relations and contemporary challenges.',count:pakistanForeignPolicyChapters.length+' study chapters'}
   ];
   const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
@@ -1499,13 +1501,30 @@ const CSSPMS=()=>{
         <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF4EE',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:G}}>{index+1}</Text></View>
         <View style={{flex:1}}><Text style={s.rowTitle}>{chapter.title}</Text><Text style={{fontSize:10,color:'#77837B',marginTop:3}}>{chapter.items.length} subtopics</Text></View>
        </View>
+       {pakistanForeignPolicyBook[chapter.title]&&<View style={{marginTop:12}}>
+        <Text style={{fontSize:12,fontWeight:'900',color:G}}>TEXTBOOK CHAPTER</Text>
+        <Text style={{fontSize:13,fontWeight:'800',color:'#42584A',marginTop:5}}>{pakistanForeignPolicyBook[chapter.title].subtitle}</Text>
+        <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].introduction}</Text>
+        {pakistanForeignPolicyBook[chapter.title].sections.map((section,sectionIndex)=><View key={section.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
+         <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{section.title}</Text>
+         <Text style={s.bodyText}>{section.body}</Text>
+        </View>)}
+        <View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:12}}>
+         <Text style={{fontSize:12,fontWeight:'900',color:'#23466F'}}>Critical analysis</Text>
+         <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].analysis}</Text>
+        </View>
+        <Text style={{fontSize:14,fontWeight:'900',color:G,marginTop:13}}>Chapter conclusion</Text>
+        <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].conclusion}</Text>
+        <Text style={{fontSize:13,fontWeight:'900',color:D,marginTop:13}}>Further reading and primary sources</Text>
+        {pakistanForeignPolicyBook[chapter.title].furtherReading.map((source,sourceIndex)=><Text key={sourceIndex} style={s.bodyText}>{sourceIndex+1}. {source}</Text>)}
+       </View>}
        {chapter.items.length>0&&<View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:10}}>
         {chapter.items.map((item,itemIndex)=><Text key={itemIndex} style={s.bodyText}>{itemIndex+1}. {item}</Text>)}
        </View>}
        <Text style={{fontSize:12,fontWeight:'900',color:G,marginTop:12}}>CSS answer framework</Text>
        <Text style={s.bodyText}>Explain the historical background and national interests involved; identify Pakistan’s policy choices and the positions of relevant states; assess diplomatic, security, political and economic consequences; present competing interpretations where relevant; and conclude with evidence-based lessons for Pakistan’s foreign policy.</Text>
       </Card>)}
-      <Text style={s.note}>Source boundary: only the table of contents was provided in the chat. Detailed original book text is not present here, so this screen preserves the supplied chapter and subtopic titles and adds an original CSS answer framework rather than claiming to reproduce the source book.</Text>
+      <Text style={s.note}>All 28 chapters now include original explanatory sections, critical analysis, conclusions and further-reading guidance. The supplied chapter and subtopic sequence is retained as a study structure. Verify historical claims against primary documents and the latest FPSC syllabus. This is original study material, not a verbatim reproduction of a copyrighted book.</Text>
      </>:selectedCssSubject==='Sociology'?<>
       <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
@@ -1596,9 +1615,37 @@ const CSSPMS=()=>{
        <Text style={s.bodyText}>When adding statistics, quotations or interpretations, verify them against reliable historical books, primary documents and academic sources. Separate established facts from historians’ differing interpretations.</Text>
       </Card>
       <Text style={s.note}>These are original CSS-oriented introductory study notes, not official FPSC material or a complete substitute for the prescribed syllabus. Check the latest FPSC syllabus and recommended readings, and expand each theme with primary-source evidence and scholarly interpretations.</Text>
-     </>:<Card>
+     </>:cssSubjectBooks[selectedCssSubject]?<>
+       <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
+        <Text style={{fontSize:15,fontWeight:'900',color:G}}>Textbook-style subject guide</Text>
+        <Text style={s.bodyText}>{cssSubjectBooks[selectedCssSubject].introduction}</Text>
+        <Text style={s.bodyText}>Read chapters in sequence. Each chapter includes core explanations, critical analysis, a conclusion and a CSS answer focus. Add current examples and verified evidence during revision.</Text>
+       </View>
+       <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed chapters · {cssSubjectBooks[selectedCssSubject].chapters.length}</Text>
+       {cssSubjectBooks[selectedCssSubject].chapters.map((chapter,index)=><Card key={chapter.title}>
+        <View style={{flexDirection:'row',alignItems:'center'}}>
+         <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF4EE',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:G}}>{index+1}</Text></View>
+         <View style={{flex:1}}><Text style={s.rowTitle}>{chapter.title}</Text></View>
+        </View>
+        <Text style={{fontSize:14,fontWeight:'900',color:G,marginTop:13}}>Chapter introduction</Text>
+        <Text style={s.bodyText}>{chapter.introduction}</Text>
+        {chapter.sections.map((section,sectionIndex)=><View key={section.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
+         <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{sectionIndex+1}. {section.title}</Text>
+         <Text style={s.bodyText}>{section.body}</Text>
+        </View>)}
+        <View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:12}}>
+         <Text style={{fontSize:12,fontWeight:'900',color:'#23466F'}}>Critical analysis</Text>
+         <Text style={s.bodyText}>{chapter.analysis}</Text>
+        </View>
+        <Text style={{fontSize:14,fontWeight:'900',color:G,marginTop:13}}>Chapter conclusion</Text>
+        <Text style={s.bodyText}>{chapter.conclusion}</Text>
+        <Text style={{fontSize:13,fontWeight:'900',color:D,marginTop:13}}>CSS answer focus</Text>
+        <Text style={s.bodyText}>{chapter.answerFocus}</Text>
+       </Card>)}
+       <Text style={s.note}>{cssSubjectBooks[selectedCssSubject].studyNote} These are original study notes, not official FPSC model answers. Check the latest FPSC syllabus and prescribed readings.</Text>
+      </>:<Card>
       <Text style={s.rowTitle}>{selectedCssSubject}</Text>
-      <Text style={s.bodyText}>This subject is listed in the CSS catalogue, but its complete topic-wise notes and practice questions have not yet been added. Current modules include detailed notes for English Essay, Sociology and History of USA, plus a chapter outline and answer framework for Pakistan’s Foreign Policy. The remaining subjects still need full topic-wise material.</Text>
+      <Text style={s.bodyText}>This subject does not yet have a dedicated textbook module in the app.</Text>
       <Btn soft label="Back to all CSS subjects" onPress={()=>setSelectedCssSubject(null)}/>
      </Card>}
     </>}
