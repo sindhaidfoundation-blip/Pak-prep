@@ -1437,7 +1437,7 @@ const CSSPMS=()=>{
      </View>
      <View style={{backgroundColor:'#FFF7E8',borderRadius:15,padding:15,marginBottom:17,borderWidth:1,borderColor:'#F0DFB8'}}>
       <Text style={{fontSize:15,fontWeight:'900',color:'#76551D'}}>CSS-PMS content audit · Current library status</Text>
-      <Text style={s.bodyText}>The material below is an original study foundation, not yet a verified, complete textbook set for every CSS or provincial PMS syllabus. Use this inventory to see what is already available and where full syllabus mapping is still required.</Text>
+      <Text style={s.bodyText}>The compulsory library has now been expanded: all 8 structured subject guides contain 6 chapters each, with 3 explanatory sections per chapter. This is a stronger study foundation, but it is not yet a verified, complete textbook set for every CSS or provincial PMS syllabus. Use this inventory to see what is available and where full syllabus mapping is still required.</Text>
       <View style={{flexDirection:'row',flexWrap:'wrap',gap:8,marginTop:8}}>
        <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.keys(cssSubjectBooks).length}</Text><Text style={s.muted}>Structured books</Text></View>
        <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.values(cssSubjectBooks).reduce((n,book)=>n+book.chapters.length,0)}</Text><Text style={s.muted}>Book chapters</Text></View>
@@ -1489,7 +1489,7 @@ const CSSPMS=()=>{
         {subject.topics.map((topic,topicIndex)=><Text key={topicIndex} style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:5}}>• {topic}</Text>)}
        </Pressable>)}
       </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects now open connected study material. 42 have dedicated four-chapter textbook modules; International Relations, History of USA and Sociology open their separate dedicated notes sections. The modules are original preparation material and should be supplemented with the latest official syllabus, prescribed readings, current examples and timed past-paper practice.</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects open connected study material. 42 have dedicated four-chapter textbook modules; International Relations, History of USA and Sociology open their separate dedicated notes sections. The compulsory guides have separately been expanded to six chapters each. Optional modules still need deeper chapter-by-chapter expansion and all modules should be checked against the latest official syllabus, prescribed readings, current examples and timed past-paper practice.</Text>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
