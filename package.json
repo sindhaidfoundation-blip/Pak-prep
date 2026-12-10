@@ -37,6 +37,9 @@
     "glob": "14.0.6",
     "@expo/fingerprint": {
       "minimatch": "11.0.10"
+    },
+    "@expo/cli": {
+      "minimatch": "11.0.10"
     }
   }
 }
