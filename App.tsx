@@ -993,10 +993,10 @@ export default function App(){
      <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
       <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
       <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:9}}>Choose a paper. Study with a clear plan.</Text>
-      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology has a complete detailed study section.</Text>
+      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology and History of USA have detailed study sections.</Text>
       <View style={{flexDirection:'row',marginTop:16,gap:8}}>
        <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 compulsory papers</Text></View>
-       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>4 subject sections</Text></View>
+       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>5 subject sections</Text></View>
       </View>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
