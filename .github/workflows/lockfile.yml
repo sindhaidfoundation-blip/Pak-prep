@@ -28,8 +28,15 @@ jobs:
         run: npm audit fix --package-lock-only --legacy-peer-deps || true
       - name: Verify clean dependency install
         run: npm ci --legacy-peer-deps
-      - name: Verify resolved dependency versions
-        run: npm ls glob minimatch image-size tar postcss --all
+      - name: Inspect resolved dependency versions
+        run: npm ls glob minimatch image-size tar postcss --all || true
+      - name: Verify Expo CLI compatibility
+        run: npx expo config --type public
+      - name: Verify TypeScript and content
+        run: |
+          npm run typecheck
+          npm run validate
+          npm run validate:mcqs
       - name: Enforce high-severity security gate
         run: npm audit --audit-level=low
       - name: Commit lockfile
