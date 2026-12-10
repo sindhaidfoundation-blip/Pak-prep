@@ -19,14 +19,14 @@ export default function App(){
  useEffect(()=>{getProgress().then(setProgress)},[]);
  useEffect(()=>{
   const subscription=BackHandler.addEventListener('hardwareBackPress',()=>{
-   if(tab==='Quiz'){setTab('MCQs');return true;}
+   if(tab==='Quiz'){setTab('MCQs');return true;}\n   if(tab==='CSS-PMS'&&selectedCssSubject){setSelectedCssSubject(null);return true;}
    if(tab==='MCQs'&&englishCategory){setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
    if(tab==='MCQs'&&selectedMcqSubject){setSelectedMcqSubject(null);setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
    if(tab!=='Home'){setTab('Home');return true;}
    return false;
   });
   return ()=>subscription.remove();
- },[tab,selectedMcqSubject,englishCategory]);
+ },[tab,selectedMcqSubject,englishCategory,selectedCssSubject]);
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
  const subjectAliases:Record<string,string[]>={'Pakistan Affairs':['Pakistan Affairs','Pakistan Studies'],'Pakistan Studies':['Pakistan Studies','Pakistan Affairs'],'Computer':['Computer','Computer Science'],'Computer Science':['Computer Science','Computer'],'Islamiat':['Islamiat','Islamic Studies'],'Islamic Studies':['Islamic Studies','Islamiat'],'G.K':['G.K','General Knowledge'],'General Knowledge':['General Knowledge','G.K']};
