@@ -1432,6 +1432,23 @@ const CSSPMS=()=>{
        <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 subject sections</Text></View>
       </View>
      </View>
+     <View style={{backgroundColor:'#FFF7E8',borderRadius:15,padding:15,marginBottom:17,borderWidth:1,borderColor:'#F0DFB8'}}>
+      <Text style={{fontSize:15,fontWeight:'900',color:'#76551D'}}>CSS-PMS content audit · Current library status</Text>
+      <Text style={s.bodyText}>The material below is an original study foundation, not yet a verified, complete textbook set for every CSS or provincial PMS syllabus. Use this inventory to see what is already available and where full syllabus mapping is still required.</Text>
+      <View style={{flexDirection:'row',flexWrap:'wrap',gap:8,marginTop:8}}>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.keys(cssSubjectBooks).length}</Text><Text style={s.muted}>Structured books</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.values(cssSubjectBooks).reduce((n,book)=>n+book.chapters.length,0)}</Text><Text style={s.muted}>Book chapters</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.values(cssSubjectBooks).reduce((n,book)=>n+book.chapters.reduce((m,chapter)=>m+chapter.sections.length,0),0)}</Text><Text style={s.muted}>Core sections</Text></View>
+      </View>
+      <Text style={{fontSize:12,fontWeight:'900',color:'#76551D',marginTop:13,marginBottom:5}}>Structured textbook-style modules</Text>
+      {Object.entries(cssSubjectBooks).map(([name,book])=><View key={name} style={{paddingVertical:6,borderTopWidth:1,borderTopColor:'#F0E5CD',flexDirection:'row',alignItems:'center'}}>
+       <View style={{flex:1}}><Text style={{fontSize:12,fontWeight:'800',color:D}}>{name}</Text><Text style={{fontSize:10,color:'#68756D'}}>{book.chapters.length} chapters · {book.chapters.reduce((n,chapter)=>n+chapter.sections.length,0)} explanatory sections</Text></View>
+       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A'}}>Foundation</Text>
+      </View>)}
+      <Text style={{fontSize:12,fontWeight:'900',color:'#76551D',marginTop:12}}>Additional dedicated material</Text>
+      <Text style={s.bodyText}>English Essay: {englishEssayTopics.length} essays · Sociology: {sociologyTopics.length} topic groups · History of USA: {historyUsaTopics.length} chapters · Pakistan Foreign Policy: {pakistanForeignPolicyChapters.length} chapters.</Text>
+      <Text style={s.bodyText}>Next standard: map every CSS and relevant provincial PMS subject against its syllabus, identify missing topics, then expand each topic with full explanations, examples, critical analysis, revision notes and original practice questions. Do not treat a chapter count as proof of complete syllabus coverage.</Text>
+     </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
      <View style={{gap:9,marginTop:10}}>
