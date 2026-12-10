@@ -9,7 +9,17 @@
     "ios": "expo start --ios",
     "typecheck": "tsc --noEmit",
     "validate": "node scripts/validate-papers.mjs",
-    "validate:mcqs": "node scripts/validate-mcqs.mjs"
+    "validate:mcqs": "node scripts/validate-mcqs.mjs",
+    "audit:dependencies": "npm audit --audit-level=low",
+    "lock:dependencies": "npm install --package-lock-only --legacy-peer-deps",
+    "fix:dependencies": "npm audit fix --legacy-peer-deps",
+    "audit:full": "npm audit --audit-level=low",
+    "audit:resolved": "npm ls glob minimatch image-size tar postcss --all && npm audit --audit-level=low",
+    "verify:deps": "npx expo config --type public && npm audit --audit-level=low",
+    "refresh:lock": "npm install --package-lock-only --legacy-peer-deps",
+    "security:check": "npm audit --audit-level=high",
+    "security:audit": "npm audit --audit-level=low",
+    "security:all": "npm audit --audit-level=low"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
@@ -24,5 +34,14 @@
     "@types/react": "~19.1.10",
     "typescript": "~5.9.2",
     "@types/node": "^22.15.30"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "tar": "8.0.2",
+    "image-size": "2.0.4",
+    "glob": "14.0.6",
+    "minimatch": "11.0.12",
+    "@expo/cli": "55.0.37",
+    "zod": "4.6.6"
   }
 }

@@ -1,4 +1,5 @@
 export type PracticeQuestion = {id:string;subject:string;category?:string;question:string;options:string[];answerIndex:number;explanation:string;source:'original_practice'|'user_supplied'};
+// @ts-ignore TS2590: the generated literal exceeds TypeScript's union-complexity limit; scripts/validate-mcqs.mjs validates every record at build time.
 export const practiceQuestions: PracticeQuestion[] = [
  {id:'eng-001',subject:'English',category:'Synonyms',question:'Choose the synonym of “abundant”.',options:['Scarce','Plentiful','Tiny','Weak'],answerIndex:1,explanation:'Abundant means existing in large quantities; plentiful is a synonym.',source:'original_practice'},
  {id:'eng-002',subject:'English',category:'Antonyms',question:'Choose the antonym of “reluctant”.',options:['Unwilling','Hesitant','Willing','Doubtful'],answerIndex:2,explanation:'Reluctant means unwilling; willing is its opposite.',source:'original_practice'},
@@ -2305,4 +2306,4 @@ export const practiceQuestions: PracticeQuestion[] = [
  {id:"sci-text-287",subject:"Science",category:"Class 7 · Ch 1: Human Organ System",question:"Which gas is removed from the body during exhalation?",options:["Carbon dioxide","Oxygen only","Hydrogen","Helium"],answerIndex:0,explanation:"Carbon dioxide produced by cellular respiration is carried to the lungs and exhaled.",source:"user_supplied"},
  {id:"sci-text-288",subject:"Science",category:"Class 7 · Ch 1: Human Organ System",question:"Which tiny blood vessels surround alveoli for gas exchange?",options:["Capillaries","Arteries only","Veins only","Lymph ducts"],answerIndex:0,explanation:"Pulmonary capillaries allow oxygen and carbon dioxide to diffuse between blood and alveolar air.",source:"user_supplied"},
 ] as const).map(question=>({...question,options:[...question.options]})),
-] .filter((question): question is PracticeQuestion => question !== undefined);
+];

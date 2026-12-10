@@ -12,6 +12,16 @@ on:
       - "App.tsx"
       - ".github/workflows/android-apk.yml"
 
+  pull_request:
+    branches: [main]
+    paths:
+      - "app.json"
+      - "package.json"
+      - "package-lock.json"
+      - "src/**"
+      - "App.tsx"
+      - ".github/workflows/android-apk.yml"
+
 jobs:
   build-apk:
     name: Build standalone Android APK
