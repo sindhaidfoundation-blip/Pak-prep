@@ -24,3 +24,5 @@ jobs:
         run: npm run validate
       - name: MCQ data validation
         run: npm run validate:mcqs
+      - name: CSS syllabus validation
+        run: npm run validate:css
