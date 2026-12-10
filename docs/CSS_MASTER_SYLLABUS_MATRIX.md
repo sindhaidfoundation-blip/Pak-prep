@@ -8,7 +8,9 @@
 ## Purpose and completion standard
 This is the master control register for converting Pak-Prep from short notes into a comprehensive CSS digital textbook library. It records the complete official subject inventory and provides a controlled topic-by-topic audit workflow.
 
-**Important:** This first version establishes the authoritative subject inventory, marks, groups, and audit fields. It does NOT claim that every syllabus bullet has already been transcribed or that any textbook is complete. The next audit pass must extract every heading, bullet, sub-bullet, named thinker, theory, period, case, and technical item from the official PDF into individual checklist rows.
+**Important:** This first version establishes the subject inventory, marks, groups, and audit fields. It does NOT claim that every syllabus bullet has already been transcribed or that any textbook is complete. The next audit pass must extract every heading, bullet, sub-bullet, named thinker, theory, period, case, and technical item from the official PDF into individual checklist rows.
+
+**Status interpretation:** `Partial` describes the known limited content in the repository; `Not audited` describes the syllabus-to-content comparison. These are separate dimensions. A short module can be Partial while its detailed syllabus mapping remains Not audited.
 
 ### Status definitions
 - **Missing:** No reliable textbook-level treatment found.
@@ -34,21 +36,21 @@ A subject may be marked **Complete** only when:
 
 ## A. Compulsory subjects (600 marks)
 
-| # | Official subject | Marks | Existing Pak-Prep evidence (initial audit) | Syllabus mapping | Overall status |
+| FPSC code / route | Official subject | Marks | Existing Pak-Prep evidence (initial audit) | Syllabus mapping | Content status |
 |---|---|---:|---|---|---|
-| C1 | English Essay | 100 | Essay resources handled separately in app (31 essay entries noted in prior audit); not yet validated against all FPSC essay requirements | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C2 | English (Precis and Composition) | 100 | Short module and English practice bank exist; bank distribution does not prove full syllabus coverage | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C3 | General Science & Ability | 100 | Short module exists; practice bank has only limited science/ability-specific coverage | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C4 | Current Affairs | 100 | Short module exists; requires dated, regularly refreshed coverage and syllabus mapping | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C5 | Pakistan Affairs | 100 | Short module and substantial Pakistan Studies question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C6A | Islamic Studies | 100 | Short module and question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial / not audited |
-| C6B | Comparative Study of Major Religions (for non-Muslim candidates) | 100 | Separate syllabus alternative; dedicated full textbook coverage not yet verified | Not yet transcribed bullet-by-bullet | Missing / not audited |
+| 1 | English Essay | 100 | Essay resources handled separately in app (31 essay entries noted in prior audit); not yet validated against all FPSC essay requirements | Not yet transcribed bullet-by-bullet | Partial — existing resources; syllabus audit pending |
+| 2 | English (Precis and Composition) | 100 | Short module and English practice bank exist; bank distribution does not prove full syllabus coverage | Not yet transcribed bullet-by-bullet | Partial — short module; syllabus audit pending |
+| 3 | General Science & Ability | 100 | Short module exists; practice bank has only limited science/ability-specific coverage | Not yet transcribed bullet-by-bullet | Partial — short module; syllabus audit pending |
+| 4 | Current Affairs | 100 | Short module exists; requires dated, regularly refreshed coverage and syllabus mapping | Not yet transcribed bullet-by-bullet | Partial — short module; syllabus audit pending |
+| 5 | Pakistan Affairs | 100 | Short module and substantial Pakistan Studies question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial — short module; syllabus audit pending |
+| 6A (route) | Islamic Studies | 100 | Short module and question bank exist; detail and syllabus alignment still need audit | Not yet transcribed bullet-by-bullet | Partial — short module; syllabus audit pending |
+| 6B (alternative route) | Comparative Study of Major Religions (for non-Muslim candidates) | 100 | Dedicated full textbook coverage not verified in the initial repository audit | Not yet transcribed bullet-by-bullet | Not audited — dedicated route needs verification |
 
 ## B. Optional subjects (600 marks)
 
 ### Group I — choose one subject (200 marks)
 
-| Code | Subject | Marks | Paper structure | Existing evidence | Syllabus mapping | Status |
+| FPSC code | Subject | Marks | Paper structure | Existing evidence | Syllabus mapping | Content status |
 |---|---|---:|---|---|---|---|
 | 11 | Accountancy & Auditing | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
 | 12 | Economics | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
@@ -56,7 +58,9 @@ A subject may be marked **Complete** only when:
 | 14 | Political Science | 200 | Paper-I + Paper-II | Outline-level module | Not yet transcribed | Partial |
 | 15 | International Relations | 200 | Paper-I + Paper-II | Related notes exist (brief module); not a complete textbook | Not yet transcribed | Partial |
 
-### Group II — choose 200 marks only
+### Group II — choose either one 200-mark subject OR two 100-mark subjects
+
+**FPSC selection rule:** Select ONE subject carrying 200 marks from codes 16–17 (Physics or Chemistry), OR select TWO subjects carrying 100 marks each from codes 18–21 (Applied Mathematics, Pure Mathematics, Statistics, Geology). Do not select a 200-mark subject plus an additional 100-mark subject from this group.
 
 | Code | Subject | Marks | Paper structure | Existing evidence | Syllabus mapping | Status |
 |---|---|---:|---|---|---|---|
@@ -69,7 +73,7 @@ A subject may be marked **Complete** only when:
 
 ### Group III — choose one subject (100 marks)
 
-| Code | Subject | Marks | Existing evidence | Syllabus mapping | Status |
+| FPSC code | Subject | Marks | Existing evidence | Syllabus mapping | Content status |
 |---|---|---:|---|---|---|
 | 22 | Business Administration | 100 | Outline-level module | Not yet transcribed | Partial |
 | 23 | Public Administration | 100 | Outline-level module | Not yet transcribed | Partial |
@@ -180,4 +184,5 @@ Create one row per official syllabus bullet/sub-bullet. Do not combine several o
 
 ## F. Change log
 - **Initial master matrix:** subject inventory, marks, groups, known existing-content evidence, status definitions, completion criteria, and topic-level checklist schema.
+- **Correction pass:** clarified the Group-II optional selection rule; aligned compulsory subject codes with FPSC; distinguished content status from syllabus-audit status; and removed the unsupported implication that the Comparative Study route was confirmed missing rather than awaiting verification.
 - **Not yet done in this version:** full transcription of every official syllabus bullet into individual rows; this remains the next required audit milestone.
