@@ -8,6 +8,7 @@ import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
 import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
 import {CSS_OFFICIAL_SYLLABUS_URL,CSS_COMPULSORY_PAPERS,CSS_SELECTION_RULES} from './src/data/cssSyllabusReference';
 import {CSS_COMPULSORY_SYLLABUS_MAP} from './src/data/cssCompulsorySyllabusMap';
+import {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES} from './src/data/cssOptionalSyllabusSources';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1553,6 +1554,12 @@ const CSSPMS=()=>{
       </View>)}
       {selectedCssSubject==='Islamic Studies / Comparative Study of Major Religions'&&<Text style={{fontSize:10,lineHeight:15,color:'#76551D',marginTop:8}}>The official scheme offers Comparative Study of Major Religions as an alternative for non-Muslim candidates. Check the current FPSC rules and your eligibility before choosing the paper.</Text>}
       <Btn label="View official syllabus source" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+     </View>}
+     {selectedOptionalSubject&&CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']&&<View style={{backgroundColor:'#F3F0FA',borderRadius:14,padding:14,marginBottom:15,borderWidth:1,borderColor:'#E2D9F0'}}>
+      <Text style={{fontSize:14,fontWeight:'900',color:'#49336F'}}>Official FPSC optional-paper reference</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:4}}>Official syllabus PDF pages {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']}. Detailed point-by-point mapping and lesson QA for this optional paper are still pending.</Text>
+      <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · TOPIC AUDIT PENDING</Text>
+      <Btn label="Open official optional syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
      </View>}
      {selectedCssSubject==='English Essay'?<>
       <View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#D9E3F2'}}>
