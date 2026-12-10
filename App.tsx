@@ -4,8 +4,6 @@ import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
-import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
-import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1418,35 +1416,11 @@ const CSSPMS=()=>{
    {title:'Pakistan\'s Foreign Policy 1947–2026',group:'Detailed subject notes',icon:'🇵🇰',description:'Historical evolution, strategic alignments, bilateral relations and contemporary challenges.',count:pakistanForeignPolicyChapters.length+' study chapters'}
   ];
   const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
-  const selectedOptionalSubject=cssOptionalGroups.flatMap(group=>group.subjects.map(subject=>({...subject,group:group.group,marks:group.marks,selection:group.selection}))).find(subject=>subject.name===selectedCssSubject);
   const openSubject=(name:string)=>setSelectedCssSubject(name);
   return <>
    <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
    <View style={s.content}>
     {selectedCssSubject===null?<>
-     <View style={{backgroundColor:'#F3F0FA',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#E2D9F0'}}>
-      <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>CSS optional papers · Complete subject outline</Text>
-      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>All 45 CSS optional subjects are connected to preparation material: 42 have dedicated textbook modules and International Relations, History of USA and Sociology have separate dedicated notes sections. These are original study resources, not official FPSC textbooks or verbatim syllabus text. Check current FPSC rules before selecting papers; provincial PMS combinations can differ.</Text>
-      <View style={{flexDirection:'row',flexWrap:'wrap',gap:7,marginTop:10}}>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.length}</Text><Text style={{fontSize:10,color:'#5E536D'}}>CSS groups</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.length,0)}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Optional subjects</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{Object.keys(cssOptionalSubjectBooks).length}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Textbook modules</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>3</Text><Text style={{fontSize:10,color:'#5E536D'}}>Separate notes</Text></View>
-      </View>
-      {cssOptionalGroups.map((group,index)=><View key={group.group} style={{paddingTop:12,marginTop:12,borderTopWidth:1,borderTopColor:'#E2D9F0'}}>
-       <Text style={{fontSize:13,fontWeight:'900',color:'#49336F'}}>{group.group} · {group.marks}</Text>
-       <Text style={{fontSize:10,fontWeight:'800',color:'#76638E',marginTop:3}}>{group.selection}</Text>
-       {group.subjects.map((subject,subjectIndex)=><Pressable key={subject.name} accessibilityRole="button" accessibilityLabel={'Open '+subject.name+' topic guide'} onPress={()=>openSubject(subject.name)} style={{backgroundColor:'#FFFFFF',borderRadius:11,padding:11,marginTop:8}}>
-        <View style={{flexDirection:'row',alignItems:'center'}}>
-         <Text style={{flex:1,fontSize:12,fontWeight:'900',color:D}}>{subject.name}</Text>
-         <Text style={{fontSize:9,fontWeight:'900',color:cssOptionalSubjectBooks[subject.name]?'#075B32':'#8A651E'}}>{cssOptionalSubjectBooks[subject.name]?'TEXTBOOK':(['International Relations','History of USA','Sociology'].includes(subject.name)?'DEDICATED NOTES':'OPEN OUTLINE')}</Text>
-         <Text style={{fontSize:18,color:G,marginLeft:6}}>›</Text>
-        </View>
-        {subject.topics.map((topic,topicIndex)=><Text key={topicIndex} style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:5}}>• {topic}</Text>)}
-       </Pressable>)}
-      </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects open connected study material. 42 have dedicated eight-chapter textbook modules (336 chapters total); International Relations, History of USA and Sociology open their separate dedicated notes sections. The eight structured compulsory guides have six chapters each (48 chapters). Each optional chapter includes three focused study sections, analysis, conclusion and an answer-writing focus. These are expanded original study guides, not a guarantee of complete official syllabus coverage; every module still needs point-by-point checking against the latest FPSC syllabus, recommended readings, current examples and timed past-paper practice.</Text>
-     </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
      <View style={{gap:9,marginTop:10}}>
@@ -1630,41 +1604,6 @@ const CSSPMS=()=>{
        <Text style={s.bodyText}>When adding statistics, quotations or interpretations, verify them against reliable historical books, primary documents and academic sources. Separate established facts from historians’ differing interpretations.</Text>
       </Card>
       <Text style={s.note}>These are original CSS-oriented introductory study notes, not official FPSC material or a complete substitute for the prescribed syllabus. Check the latest FPSC syllabus and recommended readings, and expand each theme with primary-source evidence and scholarly interpretations.</Text>
-     </>:selectedOptionalSubject?<>
-      <View style={{backgroundColor:'#F3F0FA',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#E2D9F0'}}>
-       <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>{selectedOptionalSubject.name} · {selectedOptionalSubject.marks}</Text>
-       <Text style={s.bodyText}>Selection rule: {selectedOptionalSubject.selection}. The outline below is a study roadmap, not a claim that the full official syllabus or a complete textbook is reproduced here.</Text>
-       <Text style={s.bodyText}>For every topic, prepare: definition and context, key concepts or thinkers, a structured explanation, a relevant example, critical evaluation and a concise conclusion. Add verified evidence and practise timed answers.</Text>
-      </View>
-      {cssOptionalSubjectBooks[selectedCssSubject]?<>
-       <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed textbook chapters</Text>
-       {cssOptionalSubjectBooks[selectedCssSubject].chapters.map((chapter,index)=><Card key={chapter.title}>
-        <Text style={s.rowTitle}>{index+1}. {chapter.title}</Text>
-        <Text style={s.bodyText}>{chapter.introduction}</Text>
-        {chapter.sections.map((section,sectionIndex)=><View key={section.title} style={{paddingTop:11,marginTop:9,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
-         <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{sectionIndex+1}. {section.title}</Text>
-         <Text style={s.bodyText}>{section.body}</Text>
-        </View>)}
-        <View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:11}}>
-         <Text style={{fontSize:12,fontWeight:'900',color:'#23466F'}}>Critical analysis</Text>
-         <Text style={s.bodyText}>{chapter.analysis}</Text>
-        </View>
-        <Text style={{fontSize:14,fontWeight:'900',color:G,marginTop:12}}>Conclusion</Text>
-        <Text style={s.bodyText}>{chapter.conclusion}</Text>
-        <Text style={{fontSize:13,fontWeight:'900',color:D,marginTop:12}}>CSS answer focus</Text>
-        <Text style={s.bodyText}>{chapter.answerFocus}</Text>
-       </Card>)}
-       <Text style={s.note}>{cssOptionalSubjectBooks[selectedCssSubject].studyNote} Original study material; check the current FPSC syllabus and recommended readings.</Text>
-      </>:<>
-       <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Subject topic outline</Text>
-       {selectedOptionalSubject.topics.map((topic,index)=><Card key={topic}>
-        <Text style={s.rowTitle}>{index+1}. {topic}</Text>
-        <Text style={s.bodyText}>Study this area through its core definitions, major concepts and relevant theories. Organise the explanation into logical themes, compare important viewpoints, and support the argument with a reliable example. Evaluate limitations and practical implications before writing a balanced conclusion.</Text>
-        <Text style={{fontSize:12,fontWeight:'900',color:G,marginTop:8}}>Practice prompt</Text>
-        <Text style={s.bodyText}>Critically examine {topic.toLowerCase()}. Discuss its major dimensions, relevance, challenges and possible reforms with suitable examples.</Text>
-       </Card>)}
-       <Text style={s.note}>This subject currently has a topic outline and guided answer prompts, not a completed dedicated textbook. The outline should be checked against the latest official syllabus.</Text>
-      </>}
      </>:cssSubjectBooks[selectedCssSubject]?<>
        <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
         <Text style={{fontSize:15,fontWeight:'900',color:G}}>Textbook-style subject guide</Text>
