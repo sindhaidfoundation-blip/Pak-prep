@@ -24,12 +24,18 @@ jobs:
           node-version: 22
       - name: Resolve dependencies and write lockfile
         run: npm install --package-lock-only --legacy-peer-deps
+      - name: Apply non-breaking npm security fixes
+        run: npm audit fix --package-lock-only --legacy-peer-deps
+      - name: Verify resolved dependency versions
+        run: npm ci --legacy-peer-deps && npm ls glob minimatch image-size tar postcss --all || true
+      - name: Enforce high-severity security gate
+        run: npm audit --audit-level=high
       - name: Commit lockfile
         run: |
-          if [ -f package-lock.json ] && [ -n "$(git status --porcelain package-lock.json)" ]; then
+          git add -f package-lock.json
+          if ! git diff --cached --quiet -- package-lock.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add package-lock.json
             git commit -m "Lock patched npm dependency tree"
             git push
           fi
