@@ -1758,6 +1758,13 @@ const CSSPMS=()=>{
         <Text style={s.bodyText}>{chapter.answerFocus}</Text>
        </Card>)}
        <Text style={s.note}>{cssOptionalSubjectBooks[selectedCssSubject].studyNote} Original study material; check the current FPSC syllabus and recommended readings.</Text>
+       <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Written-answer practice · original prompts</Text>
+       {selectedOptionalSubject.topics.slice(0,2).map((topic,index)=><Card key={topic}>
+        <Text style={s.muted}>PRACTICE PROMPT {index+1} · NOT AN OFFICIAL PAST-PAPER QUESTION</Text>
+        <Text style={s.rowTitle}>Critically examine {topic.toLowerCase()}.</Text>
+        <Text style={s.bodyText}>Develop a clear thesis, explain the major concepts and debates, support your argument with reliable evidence and a relevant example, evaluate limitations or counterarguments, and conclude with a direct judgement.</Text>
+        <Text style={s.note}>Self-review rubric (indicative, not FPSC-issued): relevance and coverage 25% · conceptual accuracy 25% · analysis 25% · evidence and examples 15% · structure and conclusion 10%.</Text>
+       </Card>)}
       </>:<>
        <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Subject topic outline</Text>
        {selectedOptionalSubject.topics.map((topic,index)=><Card key={topic}>
