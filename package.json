@@ -16,7 +16,8 @@
     "audit:full": "npm audit --audit-level=low",
     "audit:resolved": "npm ls glob minimatch image-size tar postcss --all && npm audit --audit-level=low",
     "verify:deps": "npx expo config --type public && npm audit --audit-level=high",
-    "refresh:lock": "npm install --package-lock-only --legacy-peer-deps"
+    "refresh:lock": "npm install --package-lock-only --legacy-peer-deps",
+    "security:check": "npm audit --audit-level=high"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
