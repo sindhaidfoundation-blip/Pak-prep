@@ -23,7 +23,9 @@ jobs:
         with:
           node-version: 22
       - name: Resolve dependencies and write lockfile
-        run: npm install --package-lock-only --legacy-peer-deps
+        run: |
+          rm -f package-lock.json
+          npm install --package-lock-only --legacy-peer-deps
       - name: Apply non-breaking npm security fixes
         run: npm audit fix --package-lock-only --legacy-peer-deps || true
       - name: Verify clean dependency install
