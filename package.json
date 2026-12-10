@@ -39,7 +39,7 @@
     "@expo/fingerprint": {
       "minimatch": "11.0.10"
     },
-    "@expo/cli": {
+    "@expo/cli@54.0.28": {
       "minimatch": "11.0.10"
     }
   }
