@@ -21,7 +21,6 @@ This audit inspected the current repository content and its structure. It measur
 | Current Affairs | 4 chapters, 12 subsections, about 1,167 words | Partial: short study module, not a complete textbook |
 | Pakistan Affairs | 4 chapters, 12 subsections, about 1,270 words | Partial: short study module, not a complete textbook |
 | Islamic Studies / Comparative Study of Major Religions | 4 chapters, 12 subsections, about 1,261 words | Partial: short study module, not a complete textbook |
-| Current Affairs | 4 chapters, 12 subsections, about 1,167 words | Partial: too short and needs dated, regularly refreshed evidence and issue-wise analysis |
 
 **Important:** the combined `Islamic Studies / Comparative Study of Major Religions` entry does not demonstrate two complete, independently syllabus-mapped routes. These should be separated in the interface/content map.
 
