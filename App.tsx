@@ -2,6 +2,7 @@ import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert,BackHandler} from 'react-native';
 import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
+import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1499,13 +1500,30 @@ const CSSPMS=()=>{
         <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF4EE',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:G}}>{index+1}</Text></View>
         <View style={{flex:1}}><Text style={s.rowTitle}>{chapter.title}</Text><Text style={{fontSize:10,color:'#77837B',marginTop:3}}>{chapter.items.length} subtopics</Text></View>
        </View>
+       {pakistanForeignPolicyBook[chapter.title]&&<View style={{marginTop:12}}>
+        <Text style={{fontSize:12,fontWeight:'900',color:G}}>TEXTBOOK CHAPTER</Text>
+        <Text style={{fontSize:13,fontWeight:'800',color:'#42584A',marginTop:5}}>{pakistanForeignPolicyBook[chapter.title].subtitle}</Text>
+        <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].introduction}</Text>
+        {pakistanForeignPolicyBook[chapter.title].sections.map((section,sectionIndex)=><View key={section.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
+         <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{section.title}</Text>
+         <Text style={s.bodyText}>{section.body}</Text>
+        </View>)}
+        <View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:12}}>
+         <Text style={{fontSize:12,fontWeight:'900',color:'#23466F'}}>Critical analysis</Text>
+         <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].analysis}</Text>
+        </View>
+        <Text style={{fontSize:14,fontWeight:'900',color:G,marginTop:13}}>Chapter conclusion</Text>
+        <Text style={s.bodyText}>{pakistanForeignPolicyBook[chapter.title].conclusion}</Text>
+        <Text style={{fontSize:13,fontWeight:'900',color:D,marginTop:13}}>Further reading and primary sources</Text>
+        {pakistanForeignPolicyBook[chapter.title].furtherReading.map((source,sourceIndex)=><Text key={sourceIndex} style={s.bodyText}>{sourceIndex+1}. {source}</Text>)}
+       </View>}
        {chapter.items.length>0&&<View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:10}}>
         {chapter.items.map((item,itemIndex)=><Text key={itemIndex} style={s.bodyText}>{itemIndex+1}. {item}</Text>)}
        </View>}
        <Text style={{fontSize:12,fontWeight:'900',color:G,marginTop:12}}>CSS answer framework</Text>
        <Text style={s.bodyText}>Explain the historical background and national interests involved; identify Pakistan’s policy choices and the positions of relevant states; assess diplomatic, security, political and economic consequences; present competing interpretations where relevant; and conclude with evidence-based lessons for Pakistan’s foreign policy.</Text>
       </Card>)}
-      <Text style={s.note}>Source boundary: only the table of contents was provided in the chat. Detailed original book text is not present here, so this screen preserves the supplied chapter and subtopic titles and adds an original CSS answer framework rather than claiming to reproduce the source book.</Text>
+      <Text style={s.note}>The first two chapters now contain original textbook-style explanations, critical analysis, conclusions and further-reading references. The remaining chapters retain their contents headings and will be expanded to the same depth in subsequent updates. This is original study material, not a verbatim reproduction of a copyrighted book.</Text>
      </>:selectedCssSubject==='Sociology'?<>
       <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
