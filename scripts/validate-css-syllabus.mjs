@@ -48,6 +48,16 @@ for (const name of ['International Relations', 'History of USA', 'Sociology']) {
   if (!optionalBooks.includes("cssOptionalSubjectBooks['" + name + "'] = {")) errors.push('Missing newly added optional study module: ' + name);
 }
 
+const optionalMcqSource = fs.readFileSync('src/data/cssOptionalPracticeQuestions.ts', 'utf8');
+const optionalMcqIds = [...optionalMcqSource.matchAll(/\{id:'([^']+)'/g)].map(match => match[1]);
+const optionalMcqSubjects = [...optionalMcqSource.matchAll(/subject:'([^']+)'/g)].map(match => match[1]);
+if (optionalMcqIds.length !== 90) errors.push('Expected 90 optional-subject starter MCQs (two per subject), found ' + optionalMcqIds.length);
+if (new Set(optionalMcqIds).size !== optionalMcqIds.length) errors.push('Optional-subject MCQ IDs must be unique');
+for (const name of expectedSubjects) {
+  if (!optionalMcqSubjects.includes(name)) errors.push('Missing starter MCQs for optional subject: ' + name);
+}
+if (optionalMcqSubjects.length !== expectedSubjects.length * 2) errors.push('Expected exactly two starter MCQs per optional subject, found ' + optionalMcqSubjects.length);
+
 const groupI = fs.readFileSync('src/data/cssOptionalGroupIMap.ts', 'utf8');
 const groupISubjects = ['Accountancy & Auditing', 'Economics', 'Computer Science', 'Political Science', 'International Relations'];
 for (const name of groupISubjects) {
@@ -62,4 +72,4 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
 }
-console.log('CSS syllabus validation passed: ' + blocks.length + ' compulsory/alternative paper maps, ' + optionalEntries.length + ' optional source-page references and ' + bookNames.size + ' optional study modules.');
+console.log('CSS syllabus validation passed: ' + blocks.length + ' compulsory/alternative paper maps, ' + optionalEntries.length + ' optional source-page references, ' + bookNames.size + ' optional study modules and ' + optionalMcqIds.length + ' optional starter MCQs.');
