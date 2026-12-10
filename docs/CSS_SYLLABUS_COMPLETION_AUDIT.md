@@ -17,6 +17,15 @@ The published scheme is a 1,200-mark written examination: 600 compulsory marks a
 - The eight compulsory subject-guide entries are not eight separate FPSC compulsory papers; the inventory includes overlapping/alternate and supplementary guide material.
 - Existing outlines and chapter counts do not prove exact official syllabus-point coverage.
 
+## Work completed in the current implementation branch
+
+- Added a machine-readable compulsory-paper map in `src/data/cssCompulsorySyllabusMap.ts` for English Essay, Precis & Composition, General Science & Ability, Current Affairs, Pakistan Affairs, Islamic Studies and the eligible-candidate Comparative Religions alternative.
+- The map is based on the official PDF page ranges shown in the app and paraphrases the syllabus headings into auditable checklist points.
+- The CSS-PMS subject detail screen now displays the relevant official checklist when a compulsory paper is opened.
+- Every displayed checklist point is explicitly labelled **MAPPED — LESSON / PRACTICE QA PENDING**. No point is falsely marked complete merely because it appears in this map.
+
+This completes the first mapping pass for compulsory papers only. It does **not** complete the optional-subject mapping or the content, practice, current-affairs, mock-exam and human-QA gates below.
+
 ## Required completion gates
 
 A paper must not be labelled **100% syllabus covered** until all of these gates pass:
