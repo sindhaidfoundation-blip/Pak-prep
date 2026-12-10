@@ -1524,7 +1524,7 @@ const CSSPMS=()=>{
        <Text style={{fontSize:12,fontWeight:'900',color:G,marginTop:12}}>CSS answer framework</Text>
        <Text style={s.bodyText}>Explain the historical background and national interests involved; identify Pakistan’s policy choices and the positions of relevant states; assess diplomatic, security, political and economic consequences; present competing interpretations where relevant; and conclude with evidence-based lessons for Pakistan’s foreign policy.</Text>
       </Card>)}
-      <Text style={s.note}>The first two chapters now contain original textbook-style explanations, critical analysis, conclusions and further-reading references. The remaining chapters retain their contents headings and will be expanded to the same depth in subsequent updates. This is original study material, not a verbatim reproduction of a copyrighted book.</Text>
+      <Text style={s.note}>All 28 chapters now include original explanatory sections, critical analysis, conclusions and further-reading guidance. The supplied chapter and subtopic sequence is retained as a study structure. Verify historical claims against primary documents and the latest FPSC syllabus. This is original study material, not a verbatim reproduction of a copyrighted book.</Text>
      </>:selectedCssSubject==='Sociology'?<>
       <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
