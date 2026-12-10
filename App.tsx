@@ -19,7 +19,8 @@ export default function App(){
  useEffect(()=>{getProgress().then(setProgress)},[]);
  useEffect(()=>{
   const subscription=BackHandler.addEventListener('hardwareBackPress',()=>{
-   if(tab==='Quiz'){setTab('MCQs');return true;}\n   if(tab==='CSS-PMS'&&selectedCssSubject){setSelectedCssSubject(null);return true;}
+   if(tab==='Quiz'){setTab('MCQs');return true;}
+   if(tab==='CSS-PMS'&&selectedCssSubject){setSelectedCssSubject(null);return true;}
    if(tab==='MCQs'&&englishCategory){setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
    if(tab==='MCQs'&&selectedMcqSubject){setSelectedMcqSubject(null);setEnglishCategory(null);setMcqPage(0);setGotoPage('1');return true;}
    if(tab!=='Home'){setTab('Home');return true;}
@@ -1423,10 +1424,10 @@ const CSSPMS=()=>{
      <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
       <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
       <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:9}}>Choose a paper. Study with a clear plan.</Text>
-      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology and History of USA have detailed study sections.</Text>
+      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology, History of USA and Pakistan’s Foreign Policy have dedicated study sections.</Text>
       <View style={{flexDirection:'row',marginTop:16,gap:8}}>
        <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 compulsory papers</Text></View>
-       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>5 subject sections</Text></View>
+       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 subject sections</Text></View>
       </View>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
@@ -1505,7 +1506,7 @@ const CSSPMS=()=>{
        <Text style={s.bodyText}>Explain the historical background and national interests involved; identify Pakistan’s policy choices and the positions of relevant states; assess diplomatic, security, political and economic consequences; present competing interpretations where relevant; and conclude with evidence-based lessons for Pakistan’s foreign policy.</Text>
       </Card>)}
       <Text style={s.note}>Source boundary: only the table of contents was provided in the chat. Detailed original book text is not present here, so this screen preserves the supplied chapter and subtopic titles and adds an original CSS answer framework rather than claiming to reproduce the source book.</Text>
-     </>selectedCssSubject==='Sociology'?<>
+     </>:selectedCssSubject==='Sociology'?<>
       <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
        <Text style={s.bodyText}>Start with the basic concepts, understand each theory and thinker, then connect the topic with institutions and social realities in Pakistan. Each topic below includes definitions, explanation, examples and an exam-focused point.</Text>
