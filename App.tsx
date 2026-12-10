@@ -7,6 +7,7 @@ import {cssSubjectBooks} from './src/data/cssSubjectBooks';
 import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
 import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
 import {CSS_OFFICIAL_SYLLABUS_URL,CSS_COMPULSORY_PAPERS,CSS_SELECTION_RULES} from './src/data/cssSyllabusReference';
+import {CSS_COMPULSORY_SYLLABUS_MAP} from './src/data/cssCompulsorySyllabusMap';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1423,6 +1424,7 @@ const CSSPMS=()=>{
   const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
   const selectedOptionalSubject=cssOptionalGroups.flatMap(group=>group.subjects.map(subject=>({...subject,group:group.group,marks:group.marks,selection:group.selection}))).find(subject=>subject.name===selectedCssSubject);
   const openSubject=(name:string)=>setSelectedCssSubject(name);
+  const activeCompulsoryMaps=CSS_COMPULSORY_SYLLABUS_MAP.filter(paper=>paper.aliases.includes(selectedCssSubject||''));
   return <>
    <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
    <View style={s.content}>
@@ -1536,6 +1538,22 @@ const CSSPMS=()=>{
       <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:7}}>{selected?.description||selectedOptionalSubject?.topics.join(' · ')}</Text>
       {selectedCssSubject==='Sociology'&&<Text style={{fontSize:11,fontWeight:'900',color:'#FFFFFF',marginTop:12}}>{sociologyTopics.length} topic units · Detailed notes · CSS practice</Text>}
      </View>
+     {activeCompulsoryMaps.length>0&&<View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:16,borderWidth:1,borderColor:'#D9E3F2'}}>
+      <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>Official FPSC syllabus checklist</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:4}}>Mapped from FPSC CE-2016-and-onwards syllabus · {activeCompulsoryMaps.map(p=>p.sourcePages).join(' / ')}. These points are now visible for audit; this does not mean every lesson has passed content review.</Text>
+      {activeCompulsoryMaps.map(paper=><View key={paper.name} style={{marginTop:12}}>
+       <Text style={{fontSize:12,fontWeight:'900',color:D}}>{paper.name} · {paper.topics.length} syllabus points</Text>
+       {paper.topics.map((topic,index)=><View key={paper.name+'-'+index} style={{flexDirection:'row',alignItems:'flex-start',paddingVertical:5,borderTopWidth:index===0?0:1,borderTopColor:'#DCE5F0'}}>
+        <Text style={{fontSize:10,fontWeight:'900',color:'#23466F',width:22}}>{index+1}.</Text>
+        <View style={{flex:1}}>
+         <Text style={{fontSize:10,lineHeight:15,color:D}}>{topic}</Text>
+         <Text style={{fontSize:9,fontWeight:'800',color:'#94651A',marginTop:2}}>MAPPED · LESSON / PRACTICE QA PENDING</Text>
+        </View>
+       </View>)}
+      </View>)}
+      {selectedCssSubject==='Islamic Studies / Comparative Study of Major Religions'&&<Text style={{fontSize:10,lineHeight:15,color:'#76551D',marginTop:8}}>The official scheme offers Comparative Study of Major Religions as an alternative for non-Muslim candidates. Check the current FPSC rules and your eligibility before choosing the paper.</Text>}
+      <Btn label="View official syllabus source" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+     </View>}
      {selectedCssSubject==='English Essay'?<>
       <View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#D9E3F2'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>CSS English Essay Writing Guide</Text>
