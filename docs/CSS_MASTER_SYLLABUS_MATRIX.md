@@ -185,4 +185,16 @@ Create one row per official syllabus bullet/sub-bullet. Do not combine several o
 ## F. Change log
 - **Initial master matrix:** subject inventory, marks, groups, known existing-content evidence, status definitions, completion criteria, and topic-level checklist schema.
 - **Correction pass:** clarified the Group-II optional selection rule; aligned compulsory subject codes with FPSC; distinguished content status from syllabus-audit status; and removed the unsupported implication that the Comparative Study route was confirmed missing rather than awaiting verification.
-- **Not yet done in this version:** full transcription of every official syllabus bullet into individual rows; this remains the next required audit milestone.
+- **Remaining work:** full transcription of every official syllabus bullet into individual rows, topic-to-app mapping, textbook writing, practice material and editorial review.
+
+
+## G. Syllabus source register — added 10 December 2026
+
+A separate register now lists all **52 compulsory/alternative/optional syllabus routes**, their FPSC marks and groups, and the subject-by-subject source page. The reference index reports **1,348 syllabus points** across the 47 pages with explicit point counts. English Essay, Urdu Literature, Punjabi, Sindhi and Balochi do not have point counts displayed in that index and require direct extraction from the official FPSC PDF.
+
+- [CSS syllabus source register](CSS_SYLLABUS_SOURCE_REGISTER.md)
+- Official FPSC syllabus page: https://www.fpsc.gov.pk/Syllabuses?section=CSS+Syllabi
+- Official FPSC PDF: https://www.fpsc.gov.pk/uploads/syllabus/1767002683737_Syllabus-for-CE-2016-and-onwards.pdf
+- Subject transcription index (secondary locator, not controlling authority): https://cssrahbar.pk/css-syllabus
+
+**Current milestone:** subject source register completed. Full official-PDF bullet-by-bullet transcription, topic-to-app mapping, textbook expansion, practice banks and editorial sign-off remain outstanding. Do not mark any subject complete on the basis of the register alone.
