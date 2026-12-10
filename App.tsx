@@ -4,6 +4,11 @@ import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
+import {cssSubjectBookExpansion} from './src/data/cssSubjectBookExpansion';
+
+Object.entries(cssSubjectBookExpansion).forEach(([subject, chapters])=>{
+ if(cssSubjectBooks[subject]) cssSubjectBooks[subject].chapters.push(...chapters);
+});
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1641,6 +1646,16 @@ const CSSPMS=()=>{
         <Text style={s.bodyText}>{chapter.conclusion}</Text>
         <Text style={{fontSize:13,fontWeight:'900',color:D,marginTop:13}}>CSS answer focus</Text>
         <Text style={s.bodyText}>{chapter.answerFocus}</Text>
+        <View style={{backgroundColor:'#FFF7E8',padding:12,borderRadius:11,marginTop:13}}>
+         <Text style={{fontSize:12,fontWeight:'900',color:'#76551D'}}>Chapter revision checklist</Text>
+         {chapter.sections.map((section,sectionIndex)=><Text key={section.title} style={s.bodyText}>□ Explain {section.title.toLowerCase()} in your own words.</Text>)}
+         <Text style={s.bodyText}>□ Define the key concepts and support them with relevant examples.</Text>
+         <Text style={s.bodyText}>□ Add one current or Pakistan-specific example where relevant.</Text>
+        </View>
+        <Text style={{fontSize:13,fontWeight:'900',color:G,marginTop:13}}>Self-assessment · CSS practice</Text>
+        <Text style={s.bodyText}>1. Explain the central arguments of “{chapter.title}” with relevant examples.</Text>
+        <Text style={s.bodyText}>2. Critically analyse its significance, limitations and implications for policy or society.</Text>
+        <Text style={s.bodyText}>3. Develop a balanced CSS answer using an introduction, organised arguments, evidence and a conclusion.</Text>
        </Card>)}
        <Text style={s.note}>{cssSubjectBooks[selectedCssSubject].studyNote} These are original study notes, not official FPSC model answers. Check the latest FPSC syllabus and prescribed readings.</Text>
       </>:<Card>
