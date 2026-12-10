@@ -6,6 +6,7 @@ import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
 import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
 import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
+import {CSS_OFFICIAL_SYLLABUS_URL,CSS_COMPULSORY_PAPERS,CSS_SELECTION_RULES} from './src/data/cssSyllabusReference';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1425,6 +1426,21 @@ const CSSPMS=()=>{
   return <>
    <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
    <View style={s.content}>
+    {selectedCssSubject===null&&<View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:16,borderWidth:1,borderColor:'#CFE2D5'}}>
+     <Text style={{fontSize:15,fontWeight:'900',color:'#075B32'}}>Official FPSC CSS syllabus · 1,200 marks</Text>
+     <Text style={{fontSize:11,lineHeight:17,color:'#43564A',marginTop:5}}>Use the FPSC PDF as the final authority. This reference panel records the exam scheme; it does not mark study content as fully audited.</Text>
+     <View style={{flexDirection:'row',flexWrap:'wrap',gap:7,marginTop:9}}>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>600</Text><Text style={s.muted}>Compulsory marks</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>600</Text><Text style={s.muted}>Optional marks</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>{CSS_COMPULSORY_PAPERS.length}</Text><Text style={s.muted}>Compulsory slots</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.length,0)}</Text><Text style={s.muted}>Optional subjects</Text></View>
+     </View>
+     <Text style={{fontSize:12,fontWeight:'900',color:D,marginTop:12}}>Compulsory papers</Text>
+     {CSS_COMPULSORY_PAPERS.map(paper=><Text key={paper.name} style={{fontSize:11,lineHeight:17,color:'#43564A',marginTop:3}}>• {paper.name} — {paper.marks} marks</Text>)}
+     <Text style={{fontSize:12,fontWeight:'900',color:D,marginTop:11}}>Optional selection rules</Text>
+     {CSS_SELECTION_RULES.slice(3).map((rule,index)=><Text key={index} style={{fontSize:10,lineHeight:15,color:'#43564A',marginTop:3}}>• {rule}</Text>)}
+     <Btn label="Open official FPSC syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+    </View>}
     {selectedCssSubject===null?<>
      <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
       <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
