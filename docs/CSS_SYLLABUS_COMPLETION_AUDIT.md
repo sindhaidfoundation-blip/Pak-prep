@@ -26,6 +26,7 @@ The published scheme is a 1,200-mark written examination: 600 compulsory marks a
 - Added Group I detailed topic maps for all five 200-mark subjects.
 - Added an optional-subject chapter index to the app for Groups II–VII, using the existing original textbook chapters and section headings. This index helps navigate learning material but is explicitly not represented as a line-by-line official FPSC syllabus audit.
 - Added dedicated textbook-style modules for International Relations, History of USA and Sociology so every optional subject has a study module entry.
+- Added 90 original starter MCQs (two per optional subject) and connected them to the CSS optional-subject screen. These are practice questions, not official past-paper questions; this is a starter bank, not full topic-by-topic MCQ coverage.
 - Every displayed checklist point is explicitly labelled **MAPPED — LESSON / PRACTICE QA PENDING**. No point is falsely marked complete merely because it appears in this map.
 
 The compulsory mapping pass and Group I optional mapping are present. The new three optional modules improve subject availability, but Groups II–VII still need a point-by-point audit against every official FPSC subheading. The content, practice, current-affairs, mock-exam and human-QA gates below also remain open.
@@ -37,7 +38,7 @@ A paper must not be labelled **100% syllabus covered** until all of these gates 
 1. **Point-by-point mapping:** transcribe and map every applicable official syllabus heading/subheading to a lesson identifier. Preserve the official wording in the internal audit map and link each item to its source page/section.
 2. **Content depth:** every point has accurate explanations, key terms, relevant theories/concepts, examples and critical analysis appropriate to the paper.
 3. **Current affairs integrity:** time-sensitive facts carry dates and reliable primary/authoritative sources; old examples are not presented as current.
-4. **Practice:** each topic is linked to original MCQs and written questions; answers/explanations are checked. Do not label generated questions as official past-paper questions.
+4. **Practice:** each topic is linked to an adequate bank of original MCQs and written questions; answers/explanations are checked. The current 90 optional starter MCQs are only a baseline (two per subject), not a complete practice bank. Do not label generated questions as official past-paper questions.
 5. **Past papers:** import only lawfully reusable material or link to the original source. Record year, paper, question, source URL and syllabus mapping.
 6. **Exam simulation:** provide timed full-paper practice, word/time guidance, answer review rubrics and progress analytics.
 7. **Revision:** provide topic summaries, spaced revision prompts and a visible learner completion record.
