@@ -9,6 +9,7 @@ import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
 import {CSS_OFFICIAL_SYLLABUS_URL,CSS_COMPULSORY_PAPERS,CSS_SELECTION_RULES} from './src/data/cssSyllabusReference';
 import {CSS_COMPULSORY_SYLLABUS_MAP} from './src/data/cssCompulsorySyllabusMap';
 import {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES} from './src/data/cssOptionalSyllabusSources';
+import {CSS_OPTIONAL_GROUP_I_MAP} from './src/data/cssOptionalGroupIMap';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1557,8 +1558,15 @@ const CSSPMS=()=>{
      </View>}
      {selectedOptionalSubject&&CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']&&<View style={{backgroundColor:'#F3F0FA',borderRadius:14,padding:14,marginBottom:15,borderWidth:1,borderColor:'#E2D9F0'}}>
       <Text style={{fontSize:14,fontWeight:'900',color:'#49336F'}}>Official FPSC optional-paper reference</Text>
-      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:4}}>Official syllabus PDF pages {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']}. Detailed point-by-point mapping and lesson QA for this optional paper are still pending.</Text>
-      <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · TOPIC AUDIT PENDING</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:4}}>Official syllabus PDF pages {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']}.</Text>
+      {CSS_OPTIONAL_GROUP_I_MAP[selectedCssSubject||''] ? <>
+       <Text style={{fontSize:10,fontWeight:'900',color:'#17633F',marginTop:7}}>GROUP I · TOPIC-BY-TOPIC MAP ADDED</Text>
+       {CSS_OPTIONAL_GROUP_I_MAP[selectedCssSubject||''].papers.map((paper,paperIndex)=><View key={paper.name} style={{marginTop:12}}>
+        <Text style={{fontSize:12,fontWeight:'900',color:'#49336F'}}>{paper.name}</Text>
+        {paper.topics.map((topic,topicIndex)=><Text key={topic} style={{fontSize:11,lineHeight:17,color:'#4F4A58',marginTop:4}}>{topicIndex+1}. {topic}</Text>)}
+       </View>)}
+       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:10}}>SYLLABUS MAPPED · LESSON / MCQ / WRITTEN-PRACTICE QA PENDING</Text>
+      </> : <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · TOPIC AUDIT PENDING</Text>}
       <Btn label="Open official optional syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
      </View>}
      {selectedCssSubject==='English Essay'?<>
