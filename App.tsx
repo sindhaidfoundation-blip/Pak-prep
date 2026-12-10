@@ -1449,6 +1449,22 @@ const CSSPMS=()=>{
       <Text style={s.bodyText}>English Essay: {englishEssayTopics.length} essays · Sociology: {sociologyTopics.length} topic groups · History of USA: {historyUsaTopics.length} chapters · Pakistan Foreign Policy: {pakistanForeignPolicyChapters.length} chapters.</Text>
       <Text style={s.bodyText}>Next standard: map every CSS and relevant provincial PMS subject against its syllabus, identify missing topics, then expand each topic with full explanations, examples, critical analysis, revision notes and original practice questions. Do not treat a chapter count as proof of complete syllabus coverage.</Text>
      </View>
+     <View style={{backgroundColor:'#EEF4FB',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#D9E4F1'}}>
+      <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>CSS compulsory-paper coverage checklist</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#536477',marginTop:5}}>A working topic map to guide study and identify gaps. It is not a substitute for the latest official syllabus, and provincial PMS papers may use different subject combinations and topic boundaries.</Text>
+      {[
+       {name:'English Essay',topics:'Essay planning and thesis · argument and counterargument · paragraph unity and transitions · evidence and examples · introductions and conclusions · timed essay practice and editing'},
+       {name:'English (Precis and Composition)',topics:'Precis and title · reading comprehension · grammar and sentence correction · vocabulary in context · pair of words and idioms · expansion and translation practice where prescribed'},
+       {name:'General Science & Ability',topics:'Physical sciences · biological sciences and human health · environment and climate · information technology · quantitative reasoning · logical and analytical problem-solving'},
+       {name:'Current Affairs',topics:'Pakistan governance and economy · regional security and diplomacy · major-power relations · international organisations · climate, energy and water · global political and economic developments'},
+       {name:'Pakistan Affairs',topics:'Ideology and Pakistan Movement · constitutional and political development · geography and natural resources · society and culture · economy and development · foreign policy, security and contemporary challenges'},
+       {name:'Islamic Studies / Comparative Study of Major Religions',topics:'Core beliefs and sources · Seerah and the Madinah model · worship and moral development · social justice and human rights · governance and economic principles · contemporary issues and comparative understanding'}
+      ].map((paper,index)=><View key={paper.name} style={{paddingTop:10,marginTop:10,borderTopWidth:1,borderTopColor:'#D9E4F1'}}>
+       <Text style={{fontSize:12,fontWeight:'900',color:D}}>{index+1}. {paper.name}</Text>
+       <Text style={{fontSize:11,lineHeight:17,color:'#536477',marginTop:4}}>{paper.topics}</Text>
+      </View>)}
+      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage rule: a topic should only be marked complete after its notes, examples, revision summary and original practice questions have been reviewed. This checklist does not claim every item is already fully covered.</Text>
+     </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
      <View style={{gap:9,marginTop:10}}>
