@@ -36,7 +36,7 @@ export const CSS_OPTIONAL_GROUP_I_MAP: Record<string, CSSOptionalTopicMap> = {
         'Break-even analysis for planning and decision-making',
         'Standard costing and material, labour and factory-overhead variances'
       ]},
-      { name: 'Paper II · Auditing, Taxation and Business Finance', topics: [
+      { name: 'Paper II · Auditing (40), Business Taxation (30), Business Studies & Finance (30)', topics: [
         'Audit concepts: true and fair view, assertions, reasonable assurance and audit evidence',
         'Audit documentation, audit programmes, audit risks, materiality and misstatement',
         'Computer information systems and computer-assisted audit techniques',
@@ -52,6 +52,14 @@ export const CSS_OPTIONAL_GROUP_I_MAP: Record<string, CSSOptionalTopicMap> = {
         'Tax payment deadlines, withholding and advance tax; relevant Income Tax Rules 2002',
         'Sales-tax scope, exemptions, goods, input tax, registered persons and taxable supplies',
         'Sales-tax time of supply, tax periods, retail concepts and tax-liability determination',
+        'Business entities: nature, scope and contemporary business challenges',
+        'Sole proprietorship, partnership and joint-stock company: features, formation and management',
+        'Business combinations: forms, scope and implications',
+        'Business cycle and its implications for organisations',
+        'Role of information technology in business operations and management',
+        'Finance: meaning, nature, scope and financial management',
+        'Short-, medium- and long-term modes of business finance',
+        'Financial markets and institutions: scope, features and classification',
         'Business finance: financial management objectives and financial decision-making',
         'Time value of money, risk-return and cost of capital',
         'Capital budgeting and evaluation of investment proposals',
