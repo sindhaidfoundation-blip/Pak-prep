@@ -1598,7 +1598,7 @@ const CSSPMS=()=>{
       <Text style={s.note}>These are original CSS-oriented introductory study notes, not official FPSC material or a complete substitute for the prescribed syllabus. Check the latest FPSC syllabus and recommended readings, and expand each theme with primary-source evidence and scholarly interpretations.</Text>
      </>:<Card>
       <Text style={s.rowTitle}>{selectedCssSubject}</Text>
-      <Text style={s.bodyText}>This subject section is ready. Its topic-wise notes, explanations and practice questions are being organised. Sociology and History of USA currently have detailed study modules.</Text>
+      <Text style={s.bodyText}>This subject is listed in the CSS catalogue, but its complete topic-wise notes and practice questions have not yet been added. Available detailed modules currently include English Essay, Sociology, History of USA and Pakistan’s Foreign Policy. This page will not label an outline as a complete subject.</Text>
       <Btn soft label="Back to all CSS subjects" onPress={()=>setSelectedCssSubject(null)}/>
      </Card>}
     </>}
