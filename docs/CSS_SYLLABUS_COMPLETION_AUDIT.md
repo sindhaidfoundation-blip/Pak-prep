@@ -13,7 +13,7 @@ The published scheme is a 1,200-mark written examination: 600 compulsory marks a
 
 - Six compulsory paper slots are represented in the CSS library, with an additional comparative-religions alternative for eligible non-Muslim candidates.
 - The app currently reports 45 optional subjects across seven groups.
-- The app has 42 eight-chapter optional textbook modules; International Relations, History of USA and Sociology have separate dedicated notes sections.
+- The app now has dedicated textbook-style study modules for all 45 optional subjects. Forty-two modules existed before this update; International Relations, History of USA and Sociology were added as eight-chapter original study modules in the current branch.
 - The eight compulsory subject-guide entries are not eight separate FPSC compulsory papers; the inventory includes overlapping/alternate and supplementary guide material.
 - Existing outlines and chapter counts do not prove exact official syllabus-point coverage.
 
@@ -23,9 +23,12 @@ The published scheme is a 1,200-mark written examination: 600 compulsory marks a
 - The map is based on the official PDF page ranges shown in the app and paraphrases the syllabus headings into auditable checklist points.
 - The CSS-PMS subject detail screen now displays the relevant official checklist when a compulsory paper is opened.
 - Added official FPSC PDF page references for all 45 optional subjects and display each reference on its subject screen. These are source-navigation references only; optional topic-by-topic mapping is still pending.
+- Added Group I detailed topic maps for all five 200-mark subjects.
+- Added an optional-subject chapter index to the app for Groups II–VII, using the existing original textbook chapters and section headings. This index helps navigate learning material but is explicitly not represented as a line-by-line official FPSC syllabus audit.
+- Added dedicated textbook-style modules for International Relations, History of USA and Sociology so every optional subject has a study module entry.
 - Every displayed checklist point is explicitly labelled **MAPPED — LESSON / PRACTICE QA PENDING**. No point is falsely marked complete merely because it appears in this map.
 
-This completes the first mapping pass for compulsory papers only. It does **not** complete the optional-subject mapping or the content, practice, current-affairs, mock-exam and human-QA gates below.
+The compulsory mapping pass and Group I optional mapping are present. The new three optional modules improve subject availability, but Groups II–VII still need a point-by-point audit against every official FPSC subheading. The content, practice, current-affairs, mock-exam and human-QA gates below also remain open.
 
 ## Required completion gates
 
