@@ -15,7 +15,7 @@ function Btn({label,onPress,soft=false}:{label:string;onPress:()=>void;soft?:boo
 function Card({children}:{children:React.ReactNode}){return <View style={s.card}>{children}</View>}
 function Header({title,sub}:{title:string;sub:string}){return <View style={s.header}><Text style={s.brand}>PAK-PREP</Text><Text style={s.h1}>{title}</Text><Text style={s.sub}>{sub}</Text></View>}
 export default function App(){
- const [tab,setTab]=useState<Tab>('Home'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[],quizResults:[]}),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1');
+ const [tab,setTab]=useState<Tab>('Home'),[query,setQuery]=useState(''),[progress,setProgress]=useState<Progress>({bookmarks:[],completedQuizIds:[],quizResults:[]}),[selectedMcqSubject,setSelectedMcqSubject]=useState<string|null>(null),[englishCategory,setEnglishCategory]=useState<string|null>(null),[answers,setAnswers]=useState<Record<string,number>>({}),[quizFinished,setQuizFinished]=useState(false),[expanded,setExpanded]=useState(0),[mcqPage,setMcqPage]=useState(0),[gotoPage,setGotoPage]=useState('1'),[selectedCssSubject,setSelectedCssSubject]=useState<string|null>(null);
  useEffect(()=>{getProgress().then(setProgress)},[]);
  useEffect(()=>{
   const subscription=BackHandler.addEventListener('hardwareBackPress',()=>{
@@ -958,41 +958,101 @@ export default function App(){
   {title:'How to compare theories',body:'Compare theories using the same criteria: view of human nature; importance of biology and early childhood; role of interaction and culture; stage-based or lifelong development; individual agency; and limitations. Do not merely write separate biographies of theorists. Explain where their arguments agree, differ and complement one another.'},
   {title:'Revision and self-testing',body:'After each topic, close the notes and write a 150–200 word explanation from memory. Prepare one definition, three core arguments, two theorists or concepts, one Pakistan example, one criticism and a short conclusion. Then attempt one question in a timed outline before writing a full answer.'}
  ];
- const CSSPMS=()=> <><Header title="CSS Subjects" sub="Compulsory and optional papers"/><View style={s.content}><Card>
-  {[
-    'English Essay',
-    'English (Precis and Composition)',
-    'General Science & Ability',
-    'Current Affairs',
-    'Pakistan Affairs',
-    'Islamic Studies / Comparative Study of Major Religions',
-    'Sociology',
-    'Everyday Science',
-    'American Politics',
-    'International Relations (IR)'
-  ].map((subject,i)=><View key={subject} style={s.postRow}><Text style={s.postText}>{subject}</Text></View>)}
- </Card>
- <Text style={s.section}>Sociology · Detailed CSS Topics</Text>
- <Text style={s.muted}>Expanded CSS-oriented notes with definitions, explanations, major thinkers, critical evaluation and Pakistan-based applications.</Text>
- {sociologyTopics.map(group=><Card key={group.title}>
-  <Text style={s.rowTitle}>{group.title}</Text>
-  {group.items.map(topic=><View key={topic.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
-   <Text style={s.postText}>{topic.title}</Text>
-   {topic.details.map(detail=><Text key={detail} style={s.bodyText}>• {detail}</Text>)}
-  </View>)}
- </Card>)}
- <Text style={s.section}>Topic-wise CSS practice questions</Text>
- <Text style={s.muted}>Use these questions to test understanding and practise structured, analytical answers.</Text>
- {sociologyExamKit.map(item=><Card key={item.title}>
-  <Text style={s.rowTitle}>{item.title}</Text>
-  <Text style={s.bodyText}>Key terms: {item.terms}</Text>
-  {item.questions.map((q,i)=><Text key={q} style={s.bodyText}>{i+1}. {q}</Text>)}
-  <Text style={s.bodyText}>Suggested answer plan: {item.plan}</Text>
- </Card>)}
- <Text style={s.section}>CSS answer-writing and revision guide</Text>
- {sociologyAnswerGuide.map(item=><Card key={item.title}><Text style={s.rowTitle}>{item.title}</Text><Text style={s.bodyText}>{item.body}</Text></Card>)}
- <Text style={s.note}>These are original CSS-oriented study notes and practice prompts, not official past-paper questions or a verbatim reproduction of an official syllabus. Verify any current statistics or policy examples from reliable sources before using them in an exam answer.</Text>
- </View></>;
+ const CSSPMS=()=>{
+  const cssSubjects=[
+   {title:'English Essay',group:'Compulsory papers',icon:'✍️',description:'Essay planning, arguments, outlines and structured writing.'},
+   {title:'English (Precis and Composition)',group:'Compulsory papers',icon:'📘',description:'Precis, comprehension, grammar and composition practice.'},
+   {title:'General Science & Ability',group:'Compulsory papers',icon:'🔬',description:'General science, quantitative reasoning and analytical ability.'},
+   {title:'Current Affairs',group:'Compulsory papers',icon:'📰',description:'National, regional and international issues with analysis.'},
+   {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan movement, constitutional development and national issues.'},
+   {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Core concepts, history, ethics and comparative perspectives.'},
+   {title:'Sociology',group:'Detailed subject notes',icon:'👥',description:'Personality, socialization, social structure, institutions and social change.',count:sociologyTopics.length+' topic units'},
+   {title:'Everyday Science',group:'Detailed subject notes',icon:'🌱',description:'Everyday scientific concepts, environment, health and technology.'},
+   {title:'American Politics',group:'Detailed subject notes',icon:'🏛️',description:'Political institutions, federalism, elections and public policy.'},
+   {title:'International Relations (IR)',group:'Detailed subject notes',icon:'🌐',description:'IR theories, foreign policy, diplomacy and global institutions.'}
+  ];
+  const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
+  const openSubject=(name:string)=>setSelectedCssSubject(name);
+  return <>
+   <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
+   <View style={s.content}>
+    {selectedCssSubject===null?<>
+     <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
+      <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
+      <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:9}}>Choose a paper. Study with a clear plan.</Text>
+      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology has a complete detailed study section.</Text>
+      <View style={{flexDirection:'row',marginTop:16,gap:8}}>
+       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 compulsory papers</Text></View>
+       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>4 subject sections</Text></View>
+      </View>
+     </View>
+     <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
+     <Text style={s.muted}>Select a paper to open its preparation section.</Text>
+     <View style={{gap:9,marginTop:10}}>
+      {cssSubjects.filter(item=>item.group==='Compulsory papers').map((item,index)=><Pressable key={item.title} accessibilityRole="button" accessibilityLabel={'Open '+item.title} onPress={()=>openSubject(item.title)} style={{backgroundColor:'#FFFFFF',borderRadius:16,padding:14,borderWidth:1,borderColor:'#E5ECE7',flexDirection:'row',alignItems:'center'}}>
+       <View style={{width:46,height:46,borderRadius:14,backgroundColor:index%2===0?'#EAF4EE':'#EAF0FA',alignItems:'center',justifyContent:'center',marginRight:12}}><Text style={{fontSize:22}}>{item.icon}</Text></View>
+       <View style={{flex:1}}><Text style={{fontSize:14,fontWeight:'900',color:D}}>{item.title}</Text><Text style={{fontSize:11,lineHeight:16,color:'#68756D',marginTop:4}}>{item.description}</Text></View>
+       <Text style={{fontSize:24,color:G,fontWeight:'700',marginLeft:8}}>›</Text>
+      </Pressable>)}
+     </View>
+     <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:23,marginBottom:9}}>Subject-wise notes</Text>
+     <Text style={s.muted}>Detailed subject material is organised inside each subject instead of appearing separately below the list.</Text>
+     <View style={{gap:9,marginTop:10}}>
+      {cssSubjects.filter(item=>item.group==='Detailed subject notes').map((item,index)=><Pressable key={item.title} accessibilityRole="button" accessibilityLabel={'Open '+item.title} onPress={()=>openSubject(item.title)} style={{backgroundColor:'#FFFFFF',borderRadius:16,padding:14,borderWidth:1,borderColor:'#E5ECE7',flexDirection:'row',alignItems:'center'}}>
+       <View style={{width:46,height:46,borderRadius:14,backgroundColor:'#FFF4DE',alignItems:'center',justifyContent:'center',marginRight:12}}><Text style={{fontSize:22}}>{item.icon}</Text></View>
+       <View style={{flex:1}}><Text style={{fontSize:14,fontWeight:'900',color:D}}>{item.title}</Text><Text style={{fontSize:11,lineHeight:16,color:'#68756D',marginTop:4}}>{item.description}</Text>{item.count&&<Text style={{fontSize:10,fontWeight:'900',color:G,marginTop:6}}>{item.count}</Text>}</View>
+       <Text style={{fontSize:24,color:G,fontWeight:'700',marginLeft:8}}>›</Text>
+      </Pressable>)}
+     </View>
+     <Text style={s.note}>Subject descriptions are study guides. Always compare paper selection and syllabus details with the latest official FPSC CSS notice.</Text>
+    </>:<>
+     <Pressable accessibilityRole="button" onPress={()=>setSelectedCssSubject(null)} style={{alignSelf:'flex-start',flexDirection:'row',alignItems:'center',paddingVertical:9,paddingHorizontal:12,backgroundColor:'#EAF4EE',borderRadius:10,marginBottom:13}}>
+      <Text style={{fontSize:13,fontWeight:'900',color:G}}>‹  All CSS subjects</Text>
+     </Pressable>
+     <View style={{backgroundColor:'#123D72',borderRadius:20,padding:18,marginBottom:16}}>
+      <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.3,color:'#F2D58D'}}>{selected?.group.toUpperCase()}</Text>
+      <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:8}}>{selectedCssSubject}</Text>
+      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:7}}>{selected?.description}</Text>
+      {selectedCssSubject==='Sociology'&&<Text style={{fontSize:11,fontWeight:'900',color:'#FFFFFF',marginTop:12}}>{sociologyTopics.length} topic units · Detailed notes · CSS practice</Text>}
+     </View>
+     {selectedCssSubject==='Sociology'?<>
+      <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
+       <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
+       <Text style={s.bodyText}>Start with the basic concepts, understand each theory and thinker, then connect the topic with institutions and social realities in Pakistan. Each topic below includes definitions, explanation, examples and an exam-focused point.</Text>
+       <Text style={s.bodyText}>For revision, prepare a short definition, key arguments, relevant sociologists, one Pakistan-based example, a critical evaluation and a concise conclusion for every major question.</Text>
+      </View>
+      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed topic notes</Text>
+      <Text style={s.muted}>Read the explanations in order and use the answer focus to prepare CSS-style responses.</Text>
+      {sociologyTopics.map((group,index)=><Card key={group.title}>
+       <View style={{flexDirection:'row',alignItems:'center'}}>
+        <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF4EE',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:G}}>{index+1}</Text></View>
+        <View style={{flex:1}}><Text style={s.rowTitle}>{group.title}</Text><Text style={{fontSize:10,color:'#77837B',marginTop:3}}>{group.items.length} subtopics</Text></View>
+       </View>
+       {group.items.map((topic,topicIndex)=><View key={topic.title} style={{paddingTop:13,marginTop:12,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
+        <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{topic.title}</Text>
+        {topic.details.map((detail,detailIndex)=><Text key={detailIndex} style={s.bodyText}>• {detail}</Text>)}
+       </View>)}
+      </Card>)}
+      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>Topic-wise CSS practice questions</Text>
+      <Text style={s.muted}>Use these prompts to practise analytical and structured answers.</Text>
+      {sociologyExamKit.map(item=><Card key={item.title}>
+       <Text style={s.rowTitle}>{item.title}</Text>
+       <Text style={s.bodyText}>Key terms: {item.terms}</Text>
+       {item.questions.map((q,i)=><Text key={q} style={s.bodyText}>{i+1}. {q}</Text>)}
+       <Text style={s.bodyText}>Suggested answer plan: {item.plan}</Text>
+      </Card>)}
+      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>CSS answer-writing and revision guide</Text>
+      {sociologyAnswerGuide.map(item=><Card key={item.title}><Text style={s.rowTitle}>{item.title}</Text><Text style={s.bodyText}>{item.body}</Text></Card>)}
+      <Text style={s.note}>These are original CSS-oriented study notes and practice prompts, not official past-paper questions or a verbatim reproduction of an official syllabus. Verify current statistics and policy examples from reliable sources before using them in an exam answer.</Text>
+     </>:<Card>
+      <Text style={s.rowTitle}>{selectedCssSubject}</Text>
+      <Text style={s.bodyText}>This subject section is ready. Its topic-wise notes, explanations and practice questions are being organised. Sociology is currently the first subject with a complete detailed study module.</Text>
+      <Btn soft label="Back to all CSS subjects" onPress={()=>setSelectedCssSubject(null)}/>
+     </Card>}
+    </>}
+   </View>
+  </>;
+ };
  const JWT=()=> <><Header title="JWT Magazine Study Centre" sub="Jahangir’s World Times · English & Urdu magazine · CSS/PMS and competitive exams"/><View style={s.content}>
   <View style={s.hero}><Text style={s.heroEyebrow}>CURRENT AFFAIRS & COMPETITIVE EXAMS</Text><Text style={s.heroTitle}>Read the issue. Extract the argument. Prepare for the exam.</Text><Text style={s.heroBody}>Open the official World Times Institute magazine page and use each accessible issue as your reading source. Pak-Prep will keep its study notes and practice questions original.</Text></View>
   <Text style={s.section}>Official JWT / WTI magazine access</Text>
