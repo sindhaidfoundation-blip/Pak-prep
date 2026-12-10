@@ -1426,48 +1426,6 @@ const CSSPMS=()=>{
    <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
    <View style={s.content}>
     {selectedCssSubject===null?<>
-     <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
-      <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
-      <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:9}}>Choose a paper. Study with a clear plan.</Text>
-      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:8}}>Open a subject to view its notes, topic breakdown and practice material. Sociology, History of USA and Pakistan’s Foreign Policy have dedicated study sections.</Text>
-      <View style={{flexDirection:'row',marginTop:16,gap:8}}>
-       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 compulsory papers</Text></View>
-       <View style={{backgroundColor:'#FFFFFF20',paddingVertical:8,paddingHorizontal:11,borderRadius:10}}><Text style={{color:'#FFFFFF',fontSize:11,fontWeight:'800'}}>6 subject sections</Text></View>
-      </View>
-     </View>
-     <View style={{backgroundColor:'#FFF7E8',borderRadius:15,padding:15,marginBottom:17,borderWidth:1,borderColor:'#F0DFB8'}}>
-      <Text style={{fontSize:15,fontWeight:'900',color:'#76551D'}}>CSS-PMS content audit · Current library status</Text>
-      <Text style={s.bodyText}>The compulsory library has now been expanded: all 8 structured subject guides contain 6 chapters each, with 3 explanatory sections per chapter. This is a stronger study foundation, but it is not yet a verified, complete textbook set for every CSS or provincial PMS syllabus. Use this inventory to see what is available and where full syllabus mapping is still required.</Text>
-      <View style={{flexDirection:'row',flexWrap:'wrap',gap:8,marginTop:8}}>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.keys(cssSubjectBooks).length}</Text><Text style={s.muted}>Structured books</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.values(cssSubjectBooks).reduce((n,book)=>n+book.chapters.length,0)}</Text><Text style={s.muted}>Book chapters</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:18,fontWeight:'900',color:D}}>{Object.values(cssSubjectBooks).reduce((n,book)=>n+book.chapters.reduce((m,chapter)=>m+chapter.sections.length,0),0)}</Text><Text style={s.muted}>Core sections</Text></View>
-      </View>
-      <Text style={{fontSize:12,fontWeight:'900',color:'#76551D',marginTop:13,marginBottom:5}}>Structured textbook-style modules</Text>
-      {Object.entries(cssSubjectBooks).map(([name,book])=><View key={name} style={{paddingVertical:6,borderTopWidth:1,borderTopColor:'#F0E5CD',flexDirection:'row',alignItems:'center'}}>
-       <View style={{flex:1}}><Text style={{fontSize:12,fontWeight:'800',color:D}}>{name}</Text><Text style={{fontSize:10,color:'#68756D'}}>{book.chapters.length} chapters · {book.chapters.reduce((n,chapter)=>n+chapter.sections.length,0)} explanatory sections</Text></View>
-       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A'}}>Foundation</Text>
-      </View>)}
-      <Text style={{fontSize:12,fontWeight:'900',color:'#76551D',marginTop:12}}>Additional dedicated material</Text>
-      <Text style={s.bodyText}>English Essay: {englishEssayTopics.length} essays · Sociology: {sociologyTopics.length} topic groups · History of USA: {historyUsaTopics.length} chapters · Pakistan Foreign Policy: {pakistanForeignPolicyChapters.length} chapters.</Text>
-      <Text style={s.bodyText}>Next standard: map every CSS and relevant provincial PMS subject against its syllabus, identify missing topics, then expand each topic with full explanations, examples, critical analysis, revision notes and original practice questions. Do not treat a chapter count as proof of complete syllabus coverage.</Text>
-     </View>
-     <View style={{backgroundColor:'#EEF4FB',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#D9E4F1'}}>
-      <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>CSS compulsory-paper coverage checklist</Text>
-      <Text style={{fontSize:11,lineHeight:17,color:'#536477',marginTop:5}}>A working topic map to guide study and identify gaps. It is not a substitute for the latest official syllabus, and provincial PMS papers may use different subject combinations and topic boundaries.</Text>
-      {[
-       {name:'English Essay',topics:'Essay planning and thesis · argument and counterargument · paragraph unity and transitions · evidence and examples · introductions and conclusions · timed essay practice and editing'},
-       {name:'English (Precis and Composition)',topics:'Precis and title · reading comprehension · grammar and sentence correction · vocabulary in context · pair of words and idioms · expansion and translation practice where prescribed'},
-       {name:'General Science & Ability',topics:'Physical sciences · biological sciences and human health · environment and climate · information technology · quantitative reasoning · logical and analytical problem-solving'},
-       {name:'Current Affairs',topics:'Pakistan governance and economy · regional security and diplomacy · major-power relations · international organisations · climate, energy and water · global political and economic developments'},
-       {name:'Pakistan Affairs',topics:'Ideology and Pakistan Movement · constitutional and political development · geography and natural resources · society and culture · economy and development · foreign policy, security and contemporary challenges'},
-       {name:'Islamic Studies / Comparative Study of Major Religions',topics:'Core beliefs and sources · Seerah and the Madinah model · worship and moral development · social justice and human rights · governance and economic principles · contemporary issues and comparative understanding'}
-      ].map((paper,index)=><View key={paper.name} style={{paddingTop:10,marginTop:10,borderTopWidth:1,borderTopColor:'#D9E4F1'}}>
-       <Text style={{fontSize:12,fontWeight:'900',color:D}}>{index+1}. {paper.name}</Text>
-       <Text style={{fontSize:11,lineHeight:17,color:'#536477',marginTop:4}}>{paper.topics}</Text>
-      </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage rule: a topic should only be marked complete after its notes, examples, revision summary and original practice questions have been reviewed. This checklist does not claim every item is already fully covered.</Text>
-     </View>
      <View style={{backgroundColor:'#F3F0FA',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#E2D9F0'}}>
       <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>CSS optional papers · Complete subject outline</Text>
       <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>All 45 CSS optional subjects are connected to preparation material: 42 have dedicated textbook modules and International Relations, History of USA and Sociology have separate dedicated notes sections. These are original study resources, not official FPSC textbooks or verbatim syllabus text. Check current FPSC rules before selecting papers; provincial PMS combinations can differ.</Text>
