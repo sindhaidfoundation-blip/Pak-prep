@@ -1566,7 +1566,15 @@ const CSSPMS=()=>{
         {paper.topics.map((topic,topicIndex)=><Text key={topic} style={{fontSize:11,lineHeight:17,color:'#4F4A58',marginTop:4}}>{topicIndex+1}. {topic}</Text>)}
        </View>)}
        <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:10}}>SYLLABUS MAPPED · LESSON / MCQ / WRITTEN-PRACTICE QA PENDING</Text>
-      </> : <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · TOPIC AUDIT PENDING</Text>}
+      </> : cssOptionalSubjectBooks[selectedCssSubject||''] ? <>
+       <Text style={{fontSize:10,fontWeight:'900',color:'#17633F',marginTop:7}}>PAK-PREP STUDY MODULE · {cssOptionalSubjectBooks[selectedCssSubject||''].chapters.length} CHAPTERS</Text>
+       <Text style={{fontSize:10,lineHeight:15,color:'#5E536D',marginTop:5}}>Chapter index for this subject. This is an authored study structure, not a claim that every official FPSC subheading has passed a line-by-line audit.</Text>
+       {cssOptionalSubjectBooks[selectedCssSubject||''].chapters.map((chapter,chapterIndex)=><View key={chapter.title} style={{marginTop:8}}>
+        <Text style={{fontSize:11,lineHeight:16,fontWeight:'800',color:'#49336F'}}>{chapterIndex+1}. {chapter.title}</Text>
+        {chapter.sections.map((section)=><Text key={section.title} style={{fontSize:10,lineHeight:14,color:'#5E536D',marginLeft:10,marginTop:2}}>• {section.title}</Text>)}
+       </View>)}
+       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:10}}>LESSON INDEX AVAILABLE · OFFICIAL SUBHEADING AUDIT / MCQ / WRITTEN-PRACTICE QA STILL REQUIRED</Text>
+      </> : <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · DEDICATED STUDY MODULE PENDING</Text>}
       <Btn label="Open official optional syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
      </View>}
      {selectedCssSubject==='English Essay'?<>
