@@ -12,7 +12,8 @@ export type CSSBookChapter = {
   conclusion: string;
   answerFocus: string;
 };
-export type CSSSubjectBook = { introduction: string; chapters: CSSBookChapter[]; studyNote: string; pastPaperQuestions?: string[]; quickRevision?: string[] };
+export type CSSExamPrep = { coreAreas: string[]; answerFramework: string[]; factsDates: string[]; commonMistakes: string[] };
+export type CSSSubjectBook = { introduction: string; chapters: CSSBookChapter[]; studyNote: string; pastPaperQuestions?: string[]; quickRevision?: string[]; examPrep?: CSSExamPrep };
 
 export const cssSubjectBooks: Record<string, CSSSubjectBook> = {
   
@@ -346,3 +347,45 @@ for (const [subject, chapters] of Object.entries(compulsoryChapterExpansion)) {
   cssSubjectBooks[subject].chapters.push(...chapters);
 }
 
+
+
+/**
+ * CSS examination layer: syllabus priorities, answer construction, factual anchors
+ * and common marking weaknesses. Refresh current-affairs evidence before each attempt.
+ */
+cssSubjectBooks['English Essay'].examPrep = {
+  coreAreas: ['Governance, democracy, constitutionalism and rule of law','Economy, education, human development and inequality','Climate, water, energy, technology and global interdependence','Argumentation, evidence, counterargument and academic expression'],
+  answerFramework: ['Decode the exact command and scope of the topic','Write a one-sentence thesis that answers the question','Build 8–12 logical headings, each advancing one argument','Support claims with verified examples, qualify counterarguments and conclude with a direct judgement'],
+  factsDates: ['A CSS essay is assessed for relevance, organisation, argument, knowledge and language—not length alone','Use dated figures and identify the reporting institution and year','Distinguish correlation from causation and policy announcement from implementation','Avoid fabricated quotations, statistics and memorised material unrelated to the prompt'],
+  commonMistakes: ['Writing a generic introduction that does not define the topic','Narrating facts without explaining their significance','Using headings that do not form a logical argument','Making absolute claims or recommendations without feasibility and evidence']
+};
+cssSubjectBooks['English (Precis and Composition)'].examPrep = {
+  coreAreas: ['Precis: central idea, compression, title, tone and word limit','Comprehension: literal meaning, inference, tone and contextual vocabulary','Grammar: agreement, tense, pronouns, modifiers, clauses, parallelism and punctuation','Composition: translation, idioms, pairs of words, sentence correction and expansion'],
+  answerFramework: ['Read the complete passage before marking its controlling idea','Write a one-line summary of each paragraph and combine related points','Answer comprehension questions from textual evidence, not outside assumptions','For grammar, identify the rule; for composition, preserve meaning and edit for accuracy'],
+  factsDates: ['A precis preserves the original argument and tone while removing repetition and minor detail','Follow the exact word limit stated in the question; any general one-third guideline is secondary','A percentage change is calculated against the original base; grammar answers likewise depend on context','An independent clause can stand alone; a comma splice incorrectly joins two independent clauses without a suitable conjunction or punctuation'],
+  commonMistakes: ['Copying phrases from the passage instead of writing independently','Adding personal opinion or examples to a precis','Ignoring qualifiers such as may, some, generally and unless','Memorising isolated synonyms or idioms without learning their contextual use']
+};
+cssSubjectBooks['Current Affairs'].examPrep = {
+  coreAreas: ['Pakistan: governance, constitutional issues, economy and human security','South Asia, Afghanistan, China, the Gulf and major-power relations','Climate diplomacy, energy transition, water and food security','Global institutions, conflict, technology, trade and international law'],
+  answerFramework: ['Define the issue and give a concise, dated background','Identify stakeholders, interests and structural causes','Analyse political, economic, security and social consequences','Evaluate policy options, constraints, trade-offs and a realistic way forward'],
+  factsDates: ['UN Charter signed in 1945; the United Nations formally came into existence on 24 October 1945','Paris Agreement adopted in 2015; entered into force in 2016','Sustainable Development Goals were adopted in 2015 with a 2030 target horizon','For Pakistan’s current indicators, update GDP, inflation, fiscal balance, external account, population and climate data from the latest official releases before the exam'],
+  commonMistakes: ['Using undated statistics or confusing fiscal deficit, public debt and current-account deficit','Describing events without explaining Pakistan’s interests and policy choices','Treating a diplomatic statement as a binding agreement','Offering recommendations without institutions, financing, sequencing or implementation measures']
+};
+cssSubjectBooks['General Science & Ability'].examPrep = {
+  coreAreas: ['Scientific method, matter, energy, forces, electricity and basic chemistry','Cell biology, genetics, human physiology, nutrition and disease prevention','Environment, climate, ecosystems, water, agriculture and public health','Arithmetic, ratios, percentages, algebra, probability, averages, graphs and data interpretation'],
+  answerFramework: ['For theory: define the principle, explain the mechanism and give a daily-life example','For numerical questions: list known values, select a formula and convert units','Show each calculation step and retain units throughout','Interpret the final result and check whether its size is reasonable'],
+  factsDates: ['SI base units: metre, kilogram, second, ampere, kelvin, mole and candela','Newton’s second law: force equals mass multiplied by acceleration (F = ma)','Water freezes at 0°C and boils at 100°C at standard atmospheric pressure','Mean is sensitive to extreme values; median is the middle ordered value; mode is the most frequent value'],
+  commonMistakes: ['Memorising formulas without understanding the quantities and units','Confusing mass with weight, heat with temperature, or speed with velocity','Reading a graph without checking its axes, scale, time period and denominator','Treating correlation as proof of causation or writing calculations without working']
+};
+cssSubjectBooks['Pakistan Affairs'].examPrep = {
+  coreAreas: ['Ideological foundations, Pakistan Movement and pre-partition constitutional developments','Constitutional evolution, 1973 Constitution, federalism and provincial autonomy','Political institutions, civil-military relations, governance and national integration','Economy, human development, resources, internal security and foreign policy'],
+  answerFramework: ['Establish the historical or constitutional context with a precise date','Explain causes, actors, competing interests and consequences','Assess continuity and change, including institutional and regional dimensions','Conclude with evidence-based reforms linked to constitutional principles and implementation capacity'],
+  factsDates: ['Lahore Resolution: 23 March 1940','Pakistan established: 14 August 1947','Objectives Resolution adopted: 12 March 1949','First Constitution came into force: 23 March 1956; 1973 Constitution came into force: 14 August 1973','Eighteenth Constitutional Amendment: 2010; verify the relevant article and current constitutional text before quoting'],
+  commonMistakes: ['Reducing the Pakistan Movement to a single cause or personality','Confusing constitutional provisions with their political implementation','Listing historical events without explaining causation and significance','Using outdated economic or demographic figures without a source and year']
+};
+cssSubjectBooks['Islamic Studies / Comparative Study of Major Religions'].examPrep = {
+  coreAreas: ['Tawhid, Risalah, revelation, Qur’an, Sunnah and sources of Islamic law','Seerah, worship, moral character, family and community responsibilities','Justice, human dignity, rights, economic ethics, governance and social welfare','Comparative study of Abrahamic and other major traditions, pluralism and interfaith relations'],
+  answerFramework: ['Define the concept and establish its textual or historical basis','Explain the ethical and social significance in its proper context','Distinguish primary sources, scholarly interpretation and historical practice','Apply the principle to a contemporary issue with a balanced and respectful conclusion'],
+  factsDates: ['First Qur’anic revelation is traditionally dated to 610 CE','Hijrah from Makkah to Madinah: 622 CE; it marks the beginning of the Hijri calendar era','Treaty of Hudaybiyyah: 6 AH / 628 CE','Conquest of Makkah: 8 AH / 630 CE','For Qur’anic quotations and Hadith, verify surah/verse references and authenticity or grading from recognised sources'],
+  commonMistakes: ['Quoting religious texts without checking wording, context or reference','Presenting one juristic interpretation as the only uncontested position','Confusing normative teachings with every historical political practice','Misrepresenting another religion or ignoring diversity within its traditions']
+};
