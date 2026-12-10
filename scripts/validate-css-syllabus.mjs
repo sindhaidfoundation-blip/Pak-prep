@@ -32,6 +32,16 @@ if (optionalEntries.length !== 45) errors.push('Expected 45 optional source-page
 if (optionalEntries.some(entry => !entry[1].trim() || !entry[2].trim())) errors.push('Optional source-page map contains a blank name or page range');
 if (new Set(optionalEntries.map(entry => entry[1])).size !== optionalEntries.length) errors.push('Optional source-page map contains duplicate subject names');
 
+const groupI = fs.readFileSync('src/data/cssOptionalGroupIMap.ts', 'utf8');
+const groupISubjects = ['Accountancy & Auditing', 'Economics', 'Computer Science', 'Political Science', 'International Relations'];
+for (const name of groupISubjects) {
+  if (!groupI.includes("'" + name + "'")) errors.push('Missing Group I topic map: ' + name);
+}
+const groupIMapCount = [...groupI.matchAll(/sourcePages:\s*'[^']+'/g)].length;
+const groupITopicCount = [...groupI.matchAll(/^\s*'[^']+',?$/gm)].length;
+if (groupIMapCount !== 5) errors.push('Expected 5 Group I topic maps, found ' + groupIMapCount);
+if (groupITopicCount < 100) errors.push('Expected at least 100 Group I topic labels, found ' + groupITopicCount);
+
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
