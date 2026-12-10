@@ -31,7 +31,7 @@ jobs:
       - name: Verify resolved dependency versions
         run: npm ls glob minimatch image-size tar postcss --all
       - name: Enforce high-severity security gate
-        run: npm audit --audit-level=high
+        run: npm audit --audit-level=low
       - name: Commit lockfile
         run: |
           git add -f package-lock.json
