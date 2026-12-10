@@ -2,6 +2,7 @@ import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert,BackHandler} from 'react-native';
 import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
+import {cssOptionalPracticeQuestions} from './src/data/cssOptionalPracticeQuestions';
 import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
 import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
@@ -39,7 +40,7 @@ export default function App(){
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
  const subjectAliases:Record<string,string[]>={'Pakistan Affairs':['Pakistan Affairs','Pakistan Studies'],'Pakistan Studies':['Pakistan Studies','Pakistan Affairs'],'Computer':['Computer','Computer Science'],'Computer Science':['Computer Science','Computer'],'Islamiat':['Islamiat','Islamic Studies'],'Islamic Studies':['Islamic Studies','Islamiat'],'G.K':['G.K','General Knowledge'],'General Knowledge':['General Knowledge','G.K']};
- const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||selectedMcqSubject==='All subjects'||(subjectAliases[selectedMcqSubject]||[selectedMcqSubject]).includes(q.subject))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
+ const activeQuestions=useMemo(() => [...practiceQuestions,...cssOptionalPracticeQuestions].filter(q=>(!selectedMcqSubject||selectedMcqSubject==='All subjects'||(subjectAliases[selectedMcqSubject]||[selectedMcqSubject]).includes(q.subject))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
  const englishCategories=useMemo(()=>Array.from(new Set(practiceQuestions.filter(q=>q.subject==='English'&&q.category).map(q=>q.category as string))).sort(),[]);
  const quizQuestions=useMemo(()=>activeQuestions.slice(0,20),[activeQuestions]);
  const startQuiz=(subject:string|null=null,category:string|null=null)=>{setSelectedMcqSubject(subject);setEnglishCategory(category);setAnswers({});setQuizFinished(false);setMcqPage(0);setTab('Quiz')};
@@ -1736,6 +1737,7 @@ const CSSPMS=()=>{
        <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>{selectedOptionalSubject.name} · {selectedOptionalSubject.marks}</Text>
        <Text style={s.bodyText}>Selection rule: {selectedOptionalSubject.selection}. The outline below is a study roadmap, not a claim that the full official syllabus or a complete textbook is reproduced here.</Text>
        <Text style={s.bodyText}>For every topic, prepare: definition and context, key concepts or thinkers, a structured explanation, a relevant example, critical evaluation and a concise conclusion. Add verified evidence and practise timed answers.</Text>
+       <Btn label="Attempt optional-subject starter MCQs" onPress={()=>startQuiz(selectedCssSubject)} />
       </View>
       {cssOptionalSubjectBooks[selectedCssSubject]?<>
        <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed textbook chapters</Text>
