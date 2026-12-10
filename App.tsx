@@ -1470,11 +1470,12 @@ const CSSPMS=()=>{
      </View>
      <View style={{backgroundColor:'#F3F0FA',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#E2D9F0'}}>
       <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>CSS optional papers · Complete subject outline</Text>
-      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>All optional subjects are now listed group-wise with topic outlines to guide preparation. These are original study-planning clusters, not verbatim official syllabus text. Check the applicable FPSC rules before selecting papers. Provincial PMS combinations can differ.</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>All 45 CSS optional subjects are connected to preparation material: 42 have dedicated textbook modules and International Relations, History of USA and Sociology have separate dedicated notes sections. These are original study resources, not official FPSC textbooks or verbatim syllabus text. Check current FPSC rules before selecting papers; provincial PMS combinations can differ.</Text>
       <View style={{flexDirection:'row',flexWrap:'wrap',gap:7,marginTop:10}}>
        <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.length}</Text><Text style={{fontSize:10,color:'#5E536D'}}>CSS groups</Text></View>
        <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.length,0)}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Optional subjects</Text></View>
-       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.reduce((m,sb)=>m+sb.topics.length,0),0)}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Topic clusters</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{Object.keys(cssOptionalSubjectBooks).length}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Textbook modules</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>3</Text><Text style={{fontSize:10,color:'#5E536D'}}>Separate notes</Text></View>
       </View>
       {cssOptionalGroups.map((group,index)=><View key={group.group} style={{paddingTop:12,marginTop:12,borderTopWidth:1,borderTopColor:'#E2D9F0'}}>
        <Text style={{fontSize:13,fontWeight:'900',color:'#49336F'}}>{group.group} · {group.marks}</Text>
@@ -1482,13 +1483,13 @@ const CSSPMS=()=>{
        {group.subjects.map((subject,subjectIndex)=><Pressable key={subject.name} accessibilityRole="button" accessibilityLabel={'Open '+subject.name+' topic guide'} onPress={()=>openSubject(subject.name)} style={{backgroundColor:'#FFFFFF',borderRadius:11,padding:11,marginTop:8}}>
         <View style={{flexDirection:'row',alignItems:'center'}}>
          <Text style={{flex:1,fontSize:12,fontWeight:'900',color:D}}>{subject.name}</Text>
-         <Text style={{fontSize:9,fontWeight:'900',color:cssOptionalSubjectBooks[subject.name]?'#075B32':'#8A651E'}}>{cssOptionalSubjectBooks[subject.name]?'TEXTBOOK':'OPEN OUTLINE'}</Text>
+         <Text style={{fontSize:9,fontWeight:'900',color:cssOptionalSubjectBooks[subject.name]?'#075B32':'#8A651E'}}>{cssOptionalSubjectBooks[subject.name]?'TEXTBOOK':(['International Relations','History of USA','Sociology'].includes(subject.name)?'DEDICATED NOTES':'OPEN OUTLINE')}</Text>
          <Text style={{fontSize:18,color:G,marginLeft:6}}>›</Text>
         </View>
         {subject.topics.map((topic,topicIndex)=><Text key={topicIndex} style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:5}}>• {topic}</Text>)}
        </Pressable>)}
       </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Preparation status: every subject now has a topic outline. Only subjects marked RELATED NOTES have a connected dedicated notes section in the current library; the remaining subjects still need full textbook chapters, examples, revision notes and original practice questions. An outline is not the same as a completed textbook.</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects now open connected study material. 42 have dedicated four-chapter textbook modules; International Relations, History of USA and Sociology open their separate dedicated notes sections. The modules are original preparation material and should be supplemented with the latest official syllabus, prescribed readings, current examples and timed past-paper practice.</Text>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
