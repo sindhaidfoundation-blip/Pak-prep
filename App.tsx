@@ -1409,7 +1409,7 @@ const CSSPMS=()=>{
    {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan movement, constitutional development and national issues.'},
    {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Core concepts, history, ethics and comparative perspectives.'},
    {title:'Sociology',group:'Detailed subject notes',icon:'👥',description:'Personality, socialization, social structure, institutions and social change.',count:sociologyTopics.length+' topic units'},
-   {title:'History of USA',group:'Detailed subject notes',icon:'🇺🇸',description:'From colonial foundations and independence to the Constitution, Civil War and modern global role.',count:'10 study chapters'},
+   {title:'History of USA',group:'Detailed subject notes',icon:'🇺🇸',description:'From colonial foundations and independence to the Constitution, Civil War and modern global role.',count:historyUsaTopics.length+' study chapters'},
    {title:'Everyday Science',group:'Detailed subject notes',icon:'🌱',description:'Everyday scientific concepts, environment, health and technology.'},
    {title:'American Politics',group:'Detailed subject notes',icon:'🏛️',description:'Political institutions, federalism, elections and public policy.'},
    {title:'International Relations (IR)',group:'Detailed subject notes',icon:'🌐',description:'IR theories, foreign policy, diplomacy and global institutions.'},
