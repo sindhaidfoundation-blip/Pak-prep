@@ -13,7 +13,8 @@
     "audit:dependencies": "npm audit --audit-level=low",
     "lock:dependencies": "npm install --package-lock-only --legacy-peer-deps",
     "fix:dependencies": "npm audit fix --legacy-peer-deps",
-    "audit:full": "npm audit --audit-level=low"
+    "audit:full": "npm audit --audit-level=low",
+    "audit:resolved": "npm ls glob minimatch image-size tar postcss --all"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
