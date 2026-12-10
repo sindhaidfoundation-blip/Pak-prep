@@ -2,10 +2,15 @@ import React, {useEffect,useMemo,useState} from 'react';
 import {SafeAreaView,StatusBar,ScrollView,View,Text,Pressable,TextInput,StyleSheet,Linking,Alert,BackHandler} from 'react-native';
 import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
+import {cssOptionalPracticeQuestions} from './src/data/cssOptionalPracticeQuestions';
 import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
 import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
 import {cssOptionalSubjectBooks} from './src/data/cssOptionalSubjectBooks';
+import {CSS_OFFICIAL_SYLLABUS_URL,CSS_COMPULSORY_PAPERS,CSS_SELECTION_RULES} from './src/data/cssSyllabusReference';
+import {CSS_COMPULSORY_SYLLABUS_MAP} from './src/data/cssCompulsorySyllabusMap';
+import {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES} from './src/data/cssOptionalSyllabusSources';
+import {CSS_OPTIONAL_GROUP_I_MAP} from './src/data/cssOptionalGroupIMap';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -35,7 +40,7 @@ export default function App(){
  const persist=async(next:Progress)=>{setProgress(next);await saveProgress(next)};
  const toggle=async(id:string)=>{const bookmarks=progress.bookmarks.includes(id)?progress.bookmarks.filter(x=>x!==id):[...progress.bookmarks,id];await persist({...progress,bookmarks});};
  const subjectAliases:Record<string,string[]>={'Pakistan Affairs':['Pakistan Affairs','Pakistan Studies'],'Pakistan Studies':['Pakistan Studies','Pakistan Affairs'],'Computer':['Computer','Computer Science'],'Computer Science':['Computer Science','Computer'],'Islamiat':['Islamiat','Islamic Studies'],'Islamic Studies':['Islamic Studies','Islamiat'],'G.K':['G.K','General Knowledge'],'General Knowledge':['General Knowledge','G.K']};
- const activeQuestions=useMemo(()=>practiceQuestions.filter(q=>(!selectedMcqSubject||selectedMcqSubject==='All subjects'||(subjectAliases[selectedMcqSubject]||[selectedMcqSubject]).includes(q.subject))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
+ const activeQuestions=useMemo(() => [...practiceQuestions,...cssOptionalPracticeQuestions].filter(q=>(!selectedMcqSubject||selectedMcqSubject==='All subjects'||(subjectAliases[selectedMcqSubject]||[selectedMcqSubject]).includes(q.subject))&&(!englishCategory||q.category===englishCategory)),[selectedMcqSubject,englishCategory]);
  const englishCategories=useMemo(()=>Array.from(new Set(practiceQuestions.filter(q=>q.subject==='English'&&q.category).map(q=>q.category as string))).sort(),[]);
  const quizQuestions=useMemo(()=>activeQuestions.slice(0,20),[activeQuestions]);
  const startQuiz=(subject:string|null=null,category:string|null=null)=>{setSelectedMcqSubject(subject);setEnglishCategory(category);setAnswers({});setQuizFinished(false);setMcqPage(0);setTab('Quiz')};
@@ -1422,9 +1427,25 @@ const CSSPMS=()=>{
   const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
   const selectedOptionalSubject=cssOptionalGroups.flatMap(group=>group.subjects.map(subject=>({...subject,group:group.group,marks:group.marks,selection:group.selection}))).find(subject=>subject.name===selectedCssSubject);
   const openSubject=(name:string)=>setSelectedCssSubject(name);
+  const activeCompulsoryMaps=CSS_COMPULSORY_SYLLABUS_MAP.filter(paper=>paper.aliases.includes(selectedCssSubject||''));
   return <>
    <Header title="CSS Subjects" sub="Compulsory papers and subject-wise preparation"/>
    <View style={s.content}>
+    {selectedCssSubject===null&&<View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:16,borderWidth:1,borderColor:'#CFE2D5'}}>
+     <Text style={{fontSize:15,fontWeight:'900',color:'#075B32'}}>Official FPSC CSS syllabus · 1,200 marks</Text>
+     <Text style={{fontSize:11,lineHeight:17,color:'#43564A',marginTop:5}}>Use the FPSC PDF as the final authority. This reference panel records the exam scheme; it does not mark study content as fully audited.</Text>
+     <View style={{flexDirection:'row',flexWrap:'wrap',gap:7,marginTop:9}}>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>600</Text><Text style={s.muted}>Compulsory marks</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>600</Text><Text style={s.muted}>Optional marks</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>{CSS_COMPULSORY_PAPERS.length}</Text><Text style={s.muted}>Compulsory slots</Text></View>
+      <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:D}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.length,0)}</Text><Text style={s.muted}>Optional subjects</Text></View>
+     </View>
+     <Text style={{fontSize:12,fontWeight:'900',color:D,marginTop:12}}>Compulsory papers</Text>
+     {CSS_COMPULSORY_PAPERS.map(paper=><Text key={paper.name} style={{fontSize:11,lineHeight:17,color:'#43564A',marginTop:3}}>• {paper.name} — {paper.marks} marks</Text>)}
+     <Text style={{fontSize:12,fontWeight:'900',color:D,marginTop:11}}>Optional selection rules</Text>
+     {CSS_SELECTION_RULES.slice(3).map((rule,index)=><Text key={index} style={{fontSize:10,lineHeight:15,color:'#43564A',marginTop:3}}>• {rule}</Text>)}
+     <Btn label="Open official FPSC syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+    </View>}
     {selectedCssSubject===null?<>
      <View style={{backgroundColor:'#123D72',borderRadius:22,padding:19,marginBottom:18}}>
       <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.5,color:'#F2D58D'}}>CSS / PMS PREPARATION</Text>
@@ -1520,6 +1541,43 @@ const CSSPMS=()=>{
       <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:7}}>{selected?.description||selectedOptionalSubject?.topics.join(' · ')}</Text>
       {selectedCssSubject==='Sociology'&&<Text style={{fontSize:11,fontWeight:'900',color:'#FFFFFF',marginTop:12}}>{sociologyTopics.length} topic units · Detailed notes · CSS practice</Text>}
      </View>
+     {activeCompulsoryMaps.length>0&&<View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:16,borderWidth:1,borderColor:'#D9E3F2'}}>
+      <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>Official FPSC syllabus checklist</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:4}}>Mapped from FPSC CE-2016-and-onwards syllabus · {activeCompulsoryMaps.map(p=>p.sourcePages).join(' / ')}. These points are now visible for audit; this does not mean every lesson has passed content review.</Text>
+      {activeCompulsoryMaps.map(paper=><View key={paper.name} style={{marginTop:12}}>
+       <Text style={{fontSize:12,fontWeight:'900',color:D}}>{paper.name} · {paper.topics.length} syllabus points</Text>
+       {paper.topics.map((topic,index)=><View key={paper.name+'-'+index} style={{flexDirection:'row',alignItems:'flex-start',paddingVertical:5,borderTopWidth:index===0?0:1,borderTopColor:'#DCE5F0'}}>
+        <Text style={{fontSize:10,fontWeight:'900',color:'#23466F',width:22}}>{index+1}.</Text>
+        <View style={{flex:1}}>
+         <Text style={{fontSize:10,lineHeight:15,color:D}}>{topic}</Text>
+         <Text style={{fontSize:9,fontWeight:'800',color:'#94651A',marginTop:2}}>MAPPED · LESSON / PRACTICE QA PENDING</Text>
+        </View>
+       </View>)}
+      </View>)}
+      {selectedCssSubject==='Islamic Studies / Comparative Study of Major Religions'&&<Text style={{fontSize:10,lineHeight:15,color:'#76551D',marginTop:8}}>The official scheme offers Comparative Study of Major Religions as an alternative for non-Muslim candidates. Check the current FPSC rules and your eligibility before choosing the paper.</Text>}
+      <Btn label="View official syllabus source" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+     </View>}
+     {selectedOptionalSubject&&CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']&&<View style={{backgroundColor:'#F3F0FA',borderRadius:14,padding:14,marginBottom:15,borderWidth:1,borderColor:'#E2D9F0'}}>
+      <Text style={{fontSize:14,fontWeight:'900',color:'#49336F'}}>Official FPSC optional-paper reference</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:4}}>Official syllabus PDF pages {CSS_OPTIONAL_SYLLABUS_SOURCE_PAGES[selectedCssSubject||'']}.</Text>
+      {CSS_OPTIONAL_GROUP_I_MAP[selectedCssSubject||''] ? <>
+       <Text style={{fontSize:10,fontWeight:'900',color:'#17633F',marginTop:7}}>GROUP I · TOPIC-BY-TOPIC MAP ADDED</Text>
+       {CSS_OPTIONAL_GROUP_I_MAP[selectedCssSubject||''].papers.map((paper,paperIndex)=><View key={paper.name} style={{marginTop:12}}>
+        <Text style={{fontSize:12,fontWeight:'900',color:'#49336F'}}>{paper.name}</Text>
+        {paper.topics.map((topic,topicIndex)=><Text key={topic} style={{fontSize:11,lineHeight:17,color:'#4F4A58',marginTop:4}}>{topicIndex+1}. {topic}</Text>)}
+       </View>)}
+       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:10}}>SYLLABUS MAPPED · LESSON / MCQ / WRITTEN-PRACTICE QA PENDING</Text>
+      </> : cssOptionalSubjectBooks[selectedCssSubject||''] ? <>
+       <Text style={{fontSize:10,fontWeight:'900',color:'#17633F',marginTop:7}}>PAK-PREP STUDY MODULE · {cssOptionalSubjectBooks[selectedCssSubject||''].chapters.length} CHAPTERS</Text>
+       <Text style={{fontSize:10,lineHeight:15,color:'#5E536D',marginTop:5}}>Chapter index for this subject. This is an authored study structure, not a claim that every official FPSC subheading has passed a line-by-line audit.</Text>
+       {cssOptionalSubjectBooks[selectedCssSubject||''].chapters.map((chapter,chapterIndex)=><View key={chapter.title} style={{marginTop:8}}>
+        <Text style={{fontSize:11,lineHeight:16,fontWeight:'800',color:'#49336F'}}>{chapterIndex+1}. {chapter.title}</Text>
+        {chapter.sections.map((section)=><Text key={section.title} style={{fontSize:10,lineHeight:14,color:'#5E536D',marginLeft:10,marginTop:2}}>• {section.title}</Text>)}
+       </View>)}
+       <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:10}}>LESSON INDEX AVAILABLE · OFFICIAL SUBHEADING AUDIT / MCQ / WRITTEN-PRACTICE QA STILL REQUIRED</Text>
+      </> : <Text style={{fontSize:10,fontWeight:'900',color:'#94651A',marginTop:6}}>SOURCE LOCATED · DEDICATED STUDY MODULE PENDING</Text>}
+      <Btn label="Open official optional syllabus PDF" onPress={()=>open(CSS_OFFICIAL_SYLLABUS_URL)} soft/>
+     </View>}
      {selectedCssSubject==='English Essay'?<>
       <View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#D9E3F2'}}>
        <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>CSS English Essay Writing Guide</Text>
@@ -1679,6 +1737,7 @@ const CSSPMS=()=>{
        <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>{selectedOptionalSubject.name} · {selectedOptionalSubject.marks}</Text>
        <Text style={s.bodyText}>Selection rule: {selectedOptionalSubject.selection}. The outline below is a study roadmap, not a claim that the full official syllabus or a complete textbook is reproduced here.</Text>
        <Text style={s.bodyText}>For every topic, prepare: definition and context, key concepts or thinkers, a structured explanation, a relevant example, critical evaluation and a concise conclusion. Add verified evidence and practise timed answers.</Text>
+       <Btn label="Attempt optional-subject starter MCQs" onPress={()=>startQuiz(selectedCssSubject)} />
       </View>
       {cssOptionalSubjectBooks[selectedCssSubject]?<>
        <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed textbook chapters</Text>
@@ -1699,6 +1758,13 @@ const CSSPMS=()=>{
         <Text style={s.bodyText}>{chapter.answerFocus}</Text>
        </Card>)}
        <Text style={s.note}>{cssOptionalSubjectBooks[selectedCssSubject].studyNote} Original study material; check the current FPSC syllabus and recommended readings.</Text>
+       <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Written-answer practice · original prompts</Text>
+       {selectedOptionalSubject.topics.slice(0,2).map((topic,index)=><Card key={topic}>
+        <Text style={s.muted}>PRACTICE PROMPT {index+1} · NOT AN OFFICIAL PAST-PAPER QUESTION</Text>
+        <Text style={s.rowTitle}>Critically examine {topic.toLowerCase()}.</Text>
+        <Text style={s.bodyText}>Develop a clear thesis, explain the major concepts and debates, support your argument with reliable evidence and a relevant example, evaluate limitations or counterarguments, and conclude with a direct judgement.</Text>
+        <Text style={s.note}>Self-review rubric (indicative, not FPSC-issued): relevance and coverage 25% · conceptual accuracy 25% · analysis 25% · evidence and examples 15% · structure and conclusion 10%.</Text>
+       </Card>)}
       </>:<>
        <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Subject topic outline</Text>
        {selectedOptionalSubject.topics.map((topic,index)=><Card key={topic}>
