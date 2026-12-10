@@ -281,8 +281,7 @@ const CSSPMS=()=>{
      <View style={{backgroundColor:'#123D72',borderRadius:20,padding:18,marginBottom:16}}>
       <Text style={{fontSize:10,fontWeight:'900',letterSpacing:1.3,color:'#F2D58D'}}>{(selected?.group||'CSS SUBJECT').toUpperCase()}</Text>
       <Text style={{fontSize:23,lineHeight:29,fontWeight:'900',color:'#FFFFFF',marginTop:8}}>{selectedCssSubject}</Text>
-      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:7}}>{selected?.description||selectedOptionalSubject?.topics.join(' · ')}</Text>
-      {selectedCssSubject==='Sociology'&&<Text style={{fontSize:11,fontWeight:'900',color:'#FFFFFF',marginTop:12}}>{sociologyTopics.length} topic units · Detailed notes · CSS practice</Text>}
+      <Text style={{fontSize:12,lineHeight:19,color:'#E2EAF5',marginTop:7}}>{selected?.description||''}</Text>
      </View>
      {selectedCssSubject==='English Essay'?<>
       <View style={{backgroundColor:'#F0F4FB',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#D9E3F2'}}>
