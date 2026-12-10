@@ -223,6 +223,7 @@ export const cssSubjectBooks: Record<string, CSSSubjectBook> = {
     ],
     studyNote: 'Use primary treaty texts, UN documents and current institutional reports. Distinguish legal obligations from political declarations and verify the status of treaties and resolutions.'
   }
+};
 
 /**
  * Second-stage expansion: additional subject-specific chapters for all compulsory guides.
