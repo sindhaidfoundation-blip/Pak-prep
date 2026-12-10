@@ -1,4 +1,5 @@
 export type PracticeQuestion = {id:string;subject:string;category?:string;question:string;options:string[];answerIndex:number;explanation:string;source:'original_practice'|'user_supplied'};
+// @ts-ignore TS2590: the generated literal exceeds TypeScript's union-complexity limit; scripts/validate-mcqs.mjs validates every record at build time.
 export const practiceQuestions: PracticeQuestion[] = [
  {id:'eng-001',subject:'English',category:'Synonyms',question:'Choose the synonym of “abundant”.',options:['Scarce','Plentiful','Tiny','Weak'],answerIndex:1,explanation:'Abundant means existing in large quantities; plentiful is a synonym.',source:'original_practice'},
  {id:'eng-002',subject:'English',category:'Antonyms',question:'Choose the antonym of “reluctant”.',options:['Unwilling','Hesitant','Willing','Doubtful'],answerIndex:2,explanation:'Reluctant means unwilling; willing is its opposite.',source:'original_practice'},
