@@ -188,7 +188,6 @@ export const cssOptionalSubjectBooks: Record<string, CSSSubjectBook> = {
    ],analysis:'Psychological services should be accessible, evidence-informed and respectful of dignity. Social determinants such as poverty, violence, isolation and discrimination can shape mental health and should not be ignored.',conclusion:'Psychology contributes to healthier individuals and institutions when scientific knowledge is applied ethically and within professional competence.',answerFocus:'Distinguish symptoms, assessment and diagnosis; compare intervention approaches and discuss prevention and access barriers without attempting lay diagnosis.'}
   ]
  },
-,
 
  'Business Administration': {
   introduction:'Business Administration studies how organisations create value, coordinate people and resources, compete in markets and remain accountable to stakeholders. Examination answers should connect management concepts with practical organisational decisions and evaluate both performance and social consequences.',
@@ -268,7 +267,6 @@ export const cssOptionalSubjectBooks: Record<string, CSSSubjectBook> = {
    ],analysis:'Geospatial technology supports decisions only when data are accurate, institutions can act on findings and affected communities participate. Maps should not create false precision or conceal uncertainty.',conclusion:'Geography provides an integrated framework for understanding Pakistan’s diverse regions and planning resilient development.',answerFocus:'Combine a map or spatial example with physical and human explanations, then propose a feasible planning response.'}
   ]
  },
-,
 
  'Constitutional Law': {
   introduction:'Constitutional Law studies the organisation and limits of public power, the protection of rights and the interpretation of constitutional texts and conventions. Comparative analysis should explain institutional context rather than assume that one country’s model can be transplanted unchanged.',
