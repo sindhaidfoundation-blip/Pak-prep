@@ -242,6 +242,8 @@ export default function App(){
 const CSSPMS=()=>{
   const cssSubjects=[
    {title:'English Essay',group:'Compulsory papers',icon:'✍️',description:'31 detailed CSS essays with outlines, arguments, analysis and conclusions.',count:englishEssayTopics.length+' complete essays'},
+   {title:'English (Precis and Composition)',group:'Compulsory papers',icon:'📘',description:'Precis, comprehension, grammar, sentence correction and composition.',count:cssSubjectBooks['English (Precis and Composition)'].chapters.length+' textbook chapters'},
+   {title:'Current Affairs',group:'Compulsory papers',icon:'📰',description:'Pakistan governance and economy, regional diplomacy, climate and emerging global issues.',count:cssSubjectBooks['Current Affairs'].chapters.length+' textbook chapters'},
    {title:'General Science & Ability',group:'Compulsory papers',icon:'🔬',description:'Scientific method, physical and life sciences, environment, technology and quantitative reasoning.',count:cssSubjectBooks['General Science & Ability'].chapters.length+' textbook chapters'},
    {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan Movement, constitutional history, federalism, economy, society and security.',count:cssSubjectBooks['Pakistan Affairs'].chapters.length+' textbook chapters'},
    {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Foundations, Seerah, worship, ethics, social justice and comparative religion.',count:cssSubjectBooks['Islamic Studies / Comparative Study of Major Religions'].chapters.length+' textbook chapters'},
