@@ -32,4 +32,14 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
 }
-console.log('CSS syllabus map validation passed: ' + blocks.length + ' compulsory/alternative paper maps.');
+const optionalSourceFile = 'src/data/cssOptionalSyllabusSources.ts';
+const optionalSource = fs.readFileSync(optionalSourceFile, 'utf8');
+const optionalEntries = [...optionalSource.matchAll(/^\\s*'([^']+)':\\s*'([^']+)'/gm)];
+if (optionalEntries.length !== 45) errors.push('Expected 45 optional source-page references, found ' + optionalEntries.length);
+if (optionalEntries.some(entry => !entry[1].trim() || !entry[2].trim())) errors.push('Optional source-page map contains a blank name or page range');
+if (new Set(optionalEntries.map(entry => entry[1])).size !== optionalEntries.length) errors.push('Optional source-page map contains duplicate subject names');
+if (errors.length) {
+  console.error(errors.join('\\n'));
+  process.exit(1);
+}
+console.log('CSS syllabus validation passed: ' + blocks.length + ' compulsory/alternative paper maps and ' + optionalEntries.length + ' optional source-page references.');
