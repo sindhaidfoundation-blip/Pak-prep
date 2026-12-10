@@ -1489,7 +1489,7 @@ const CSSPMS=()=>{
         {subject.topics.map((topic,topicIndex)=><Text key={topicIndex} style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:5}}>• {topic}</Text>)}
        </Pressable>)}
       </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects open connected study material. 42 have dedicated four-chapter textbook modules; International Relations, History of USA and Sociology open their separate dedicated notes sections. The compulsory guides have separately been expanded to six chapters each. Optional modules still need deeper chapter-by-chapter expansion and all modules should be checked against the latest official syllabus, prescribed readings, current examples and timed past-paper practice.</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: all 45 optional subjects open connected study material. 42 have dedicated six-chapter textbook modules (252 chapters total); International Relations, History of USA and Sociology open their separate dedicated notes sections. The eight structured compulsory guides have six chapters each (48 chapters). These are expanded original study guides, not a guarantee of complete official syllabus coverage; every module still needs point-by-point checking against the latest FPSC syllabus, recommended readings, current examples and timed past-paper practice.</Text>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
