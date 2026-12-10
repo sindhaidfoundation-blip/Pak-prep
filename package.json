@@ -11,7 +11,8 @@
     "validate": "node scripts/validate-papers.mjs",
     "validate:mcqs": "node scripts/validate-mcqs.mjs",
     "audit:dependencies": "npm audit --audit-level=low",
-    "lock:dependencies": "npm install --package-lock-only --legacy-peer-deps"
+    "lock:dependencies": "npm install --package-lock-only --legacy-peer-deps",
+    "fix:dependencies": "npm audit fix --legacy-peer-deps"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
