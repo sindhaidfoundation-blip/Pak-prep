@@ -1,0 +1,47 @@
+# CSS syllabus completion audit
+
+## Authoritative baseline
+
+Use the Federal Public Service Commission's **Revised Scheme and Syllabus for CSS Competitive Examination (CE-2016 and onwards)** as the baseline. The official FPSC syllabus page was listed as updated on 29 December 2025 when checked for this work.
+
+- Official FPSC syllabus page: https://www.fpsc.gov.pk/Syllabuses?section=CSS+Syllabi
+- Official syllabus PDF: https://www.fpsc.gov.pk/assets/media/2024-10-22-01-45-26-Syllabus_for_CE-2016_and_onwards.pdf
+
+The published scheme is a 1,200-mark written examination: 600 compulsory marks and 600 optional marks. There are six compulsory papers. The optional selection must obey the group restrictions in the official PDF; a list of subjects alone is not enough to validate a candidate's combination.
+
+## Existing Pak-Prep inventory (baseline, not a completion claim)
+
+- Six compulsory paper slots are represented in the CSS library, with an additional comparative-religions alternative for eligible non-Muslim candidates.
+- The app currently reports 45 optional subjects across seven groups.
+- The app has 42 eight-chapter optional textbook modules; International Relations, History of USA and Sociology have separate dedicated notes sections.
+- The eight compulsory subject-guide entries are not eight separate FPSC compulsory papers; the inventory includes overlapping/alternate and supplementary guide material.
+- Existing outlines and chapter counts do not prove exact official syllabus-point coverage.
+
+## Required completion gates
+
+A paper must not be labelled **100% syllabus covered** until all of these gates pass:
+
+1. **Point-by-point mapping:** transcribe and map every applicable official syllabus heading/subheading to a lesson identifier. Preserve the official wording in the internal audit map and link each item to its source page/section.
+2. **Content depth:** every point has accurate explanations, key terms, relevant theories/concepts, examples and critical analysis appropriate to the paper.
+3. **Current affairs integrity:** time-sensitive facts carry dates and reliable primary/authoritative sources; old examples are not presented as current.
+4. **Practice:** each topic is linked to original MCQs and written questions; answers/explanations are checked. Do not label generated questions as official past-paper questions.
+5. **Past papers:** import only lawfully reusable material or link to the original source. Record year, paper, question, source URL and syllabus mapping.
+6. **Exam simulation:** provide timed full-paper practice, word/time guidance, answer review rubrics and progress analytics.
+7. **Revision:** provide topic summaries, spaced revision prompts and a visible learner completion record.
+8. **Quality assurance:** run TypeScript checks, content validators, screen-flow checks and a human subject-expert review before marking a paper complete.
+
+## Subject inventory
+
+The live app's `cssOptionalGroups` array is the canonical optional-paper inventory for the UI. The six compulsory slots and optional-group selection rules are defined in `src/data/cssSyllabusReference.ts`. Keep this inventory aligned with the official FPSC PDF whenever FPSC issues a revised scheme.
+
+## Status policy
+
+Use these labels consistently:
+
+- **Not audited:** no point-by-point comparison has been completed.
+- **Mapped:** every official point has a lesson mapping, but lesson quality may still be under review.
+- **Content complete:** mapped points have complete notes and required examples.
+- **Practice complete:** topic practice, verified explanations and past-paper mapping are present.
+- **QA passed:** automated checks and a documented human review are complete.
+
+Do not infer any of these statuses from chapter counts. Do not promise exam success; the product can promise transparent syllabus coverage and preparation tools, not a result.
