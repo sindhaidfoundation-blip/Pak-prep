@@ -32,6 +32,22 @@ if (optionalEntries.length !== 45) errors.push('Expected 45 optional source-page
 if (optionalEntries.some(entry => !entry[1].trim() || !entry[2].trim())) errors.push('Optional source-page map contains a blank name or page range');
 if (new Set(optionalEntries.map(entry => entry[1])).size !== optionalEntries.length) errors.push('Optional source-page map contains duplicate subject names');
 
+const optionalGroups = fs.readFileSync('src/data/cssOptionalSubjects.ts', 'utf8');
+const expectedSubjects = [...optionalGroups.matchAll(/\{name:'([^']+)'/g)].map(match => match[1]);
+if (expectedSubjects.length !== 45) errors.push('Expected 45 optional subject entries in app inventory, found ' + expectedSubjects.length);
+const optionalBooks = fs.readFileSync('src/data/cssOptionalSubjectBooks.ts', 'utf8');
+const bookNames = new Set([
+  ...[...optionalBooks.matchAll(/^ '([^']+)': \{/gm)].map(match => match[1]),
+  ...[...optionalBooks.matchAll(/^cssOptionalSubjectBooks\['([^']+)'\] = \{/gm)].map(match => match[1])
+]);
+for (const name of expectedSubjects) {
+  if (!bookNames.has(name)) errors.push('Missing dedicated optional subject study module: ' + name);
+}
+if (bookNames.size !== 45) errors.push('Expected 45 optional subject study modules, found ' + bookNames.size);
+for (const name of ['International Relations', 'History of USA', 'Sociology']) {
+  if (!optionalBooks.includes("cssOptionalSubjectBooks['" + name + "'] = {")) errors.push('Missing newly added optional study module: ' + name);
+}
+
 const groupI = fs.readFileSync('src/data/cssOptionalGroupIMap.ts', 'utf8');
 const groupISubjects = ['Accountancy & Auditing', 'Economics', 'Computer Science', 'Political Science', 'International Relations'];
 for (const name of groupISubjects) {
@@ -46,4 +62,4 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
 }
-console.log('CSS syllabus validation passed: ' + blocks.length + ' compulsory/alternative paper maps and ' + optionalEntries.length + ' optional source-page references.');
+console.log('CSS syllabus validation passed: ' + blocks.length + ' compulsory/alternative paper maps, ' + optionalEntries.length + ' optional source-page references and ' + bookNames.size + ' optional study modules.');
