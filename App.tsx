@@ -1408,11 +1408,8 @@ const CSSPMS=()=>{
    {title:'General Science & Ability',group:'Compulsory papers',icon:'🔬',description:'Scientific method, physical and life sciences, environment, technology and quantitative reasoning.',count:cssSubjectBooks['General Science & Ability'].chapters.length+' textbook chapters'},
    {title:'Pakistan Affairs',group:'Compulsory papers',icon:'🇵🇰',description:'Pakistan Movement, constitutional history, federalism, economy, society and security.',count:cssSubjectBooks['Pakistan Affairs'].chapters.length+' textbook chapters'},
    {title:'Islamic Studies / Comparative Study of Major Religions',group:'Compulsory papers',icon:'☪️',description:'Foundations, Seerah, worship, ethics, social justice and comparative religion.',count:cssSubjectBooks['Islamic Studies / Comparative Study of Major Religions'].chapters.length+' textbook chapters'},
-   {title:'Sociology',group:'Detailed subject notes',icon:'👥',description:'Personality, socialization, social structure, institutions and social change.',count:sociologyTopics.length+' topic units'},
-   {title:'History of USA',group:'Detailed subject notes',icon:'🇺🇸',description:'From colonial foundations and independence to the Constitution, Civil War and modern global role.',count:historyUsaTopics.length+' study chapters'},
    {title:'Everyday Science',group:'Detailed subject notes',icon:'🌱',description:'Physics, chemistry, biology, nutrition, environment and everyday technology.',count:cssSubjectBooks['Everyday Science'].chapters.length+' textbook chapters'},
    {title:'American Politics',group:'Detailed subject notes',icon:'🏛️',description:'US Constitution, federalism, branches, elections, civil rights and foreign policy.',count:cssSubjectBooks['American Politics'].chapters.length+' textbook chapters'},
-   {title:'International Relations (IR)',group:'Detailed subject notes',icon:'🌐',description:'IR theories, power and security, diplomacy, political economy and global governance.',count:cssSubjectBooks['International Relations (IR)'].chapters.length+' textbook chapters'},
    {title:'Pakistan\'s Foreign Policy 1947–2026',group:'Detailed subject notes',icon:'🇵🇰',description:'Historical evolution, strategic alignments, bilateral relations and contemporary challenges.',count:pakistanForeignPolicyChapters.length+' study chapters'}
   ];
   const selected=cssSubjects.find(item=>item.title===selectedCssSubject);
@@ -1514,97 +1511,7 @@ const CSSPMS=()=>{
        <Text style={s.bodyText}>Explain the historical background and national interests involved; identify Pakistan’s policy choices and the positions of relevant states; assess diplomatic, security, political and economic consequences; present competing interpretations where relevant; and conclude with evidence-based lessons for Pakistan’s foreign policy.</Text>
       </Card>)}
       <Text style={s.note}>All 28 chapters now include original explanatory sections, critical analysis, conclusions and further-reading guidance. The supplied chapter and subtopic sequence is retained as a study structure. Verify historical claims against primary documents and the latest FPSC syllabus. This is original study material, not a verbatim reproduction of a copyrighted book.</Text>
-     </>:selectedCssSubject==='Sociology'?<>
-      <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
-       <Text style={{fontSize:15,fontWeight:'900',color:G}}>How to study Sociology</Text>
-       <Text style={s.bodyText}>Start with the basic concepts, understand each theory and thinker, then connect the topic with institutions and social realities in Pakistan. Each topic below includes definitions, explanation, examples and an exam-focused point.</Text>
-       <Text style={s.bodyText}>For revision, prepare a short definition, key arguments, relevant sociologists, one Pakistan-based example, a critical evaluation and a concise conclusion for every major question.</Text>
-      </View>
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed topic notes</Text>
-      <Text style={s.muted}>Read the explanations in order and use the answer focus to prepare CSS-style responses.</Text>
-      {sociologyTopics.map((group,index)=><Card key={group.title}>
-       <View style={{flexDirection:'row',alignItems:'center'}}>
-        <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF4EE',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:G}}>{index+1}</Text></View>
-        <View style={{flex:1}}><Text style={s.rowTitle}>{group.title}</Text><Text style={{fontSize:10,color:'#77837B',marginTop:3}}>{group.items.length} subtopics</Text></View>
-       </View>
-       {group.items.map((topic,topicIndex)=><View key={topic.title} style={{paddingTop:13,marginTop:12,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
-        <Text style={{fontSize:14,fontWeight:'900',color:'#213B2D'}}>{topic.title}</Text>
-        {topic.details.map((detail,detailIndex)=><Text key={detailIndex} style={s.bodyText}>• {detail}</Text>)}
-       </View>)}
-      </Card>)}
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>Topic-wise CSS practice questions</Text>
-      <Text style={s.muted}>Use these prompts to practise analytical and structured answers.</Text>
-      {sociologyExamKit.map(item=><Card key={item.title}>
-       <Text style={s.rowTitle}>{item.title}</Text>
-       <Text style={s.bodyText}>Key terms: {item.terms}</Text>
-       {item.questions.map((q,i)=><Text key={q} style={s.bodyText}>{i+1}. {q}</Text>)}
-       <Text style={s.bodyText}>Suggested answer plan: {item.plan}</Text>
-      </Card>)}
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>CSS answer-writing and revision guide</Text>
-      {sociologyAnswerGuide.map(item=><Card key={item.title}><Text style={s.rowTitle}>{item.title}</Text><Text style={s.bodyText}>{item.body}</Text></Card>)}
-      <Text style={s.note}>These are original CSS-oriented study notes and practice prompts, not official past-paper questions or a verbatim reproduction of an official syllabus. Verify current statistics and policy examples from reliable sources before using them in an exam answer.</Text>
-     </>:selectedCssSubject==='History of USA'?<>
-      <View style={{backgroundColor:'#EEF3FA',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#D7E2F1'}}>
-       <Text style={{fontSize:15,fontWeight:'900',color:'#23466F'}}>How to prepare History of USA</Text>
-       <Text style={s.bodyText}>Study events in chronological order, but explain their causes and consequences rather than memorising dates alone. Connect domestic developments—constitutional debates, slavery, industrialisation and civil rights—with changes in US foreign policy.</Text>
-       <Text style={s.bodyText}>For a CSS answer, use a brief context, a clear argument, relevant events and personalities, evidence, historical significance and a balanced conclusion. Distinguish long-term causes from immediate triggers.</Text>
-      </View>
-      <View style={{backgroundColor:'#FFF7E8',borderRadius:14,padding:14,marginBottom:14}}>
-       <Text style={{fontSize:14,fontWeight:'900',color:'#76551D'}}>Quick historical timeline</Text>
-       <Text style={s.bodyText}>1607 — Jamestown settlement · 1776 — Declaration of Independence · 1787 — Constitution drafted · 1861–1865 — Civil War · 1865 — Slavery abolished by the Thirteenth Amendment · 1929 — Great Depression begins · 1941 — US enters World War II · 1945 — United Nations founded · 1947 — Cold War containment policy articulated · 1964 — Civil Rights Act · 1991 — Cold War ends.</Text>
-      </View>
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:5}}>Detailed topic-wise notes</Text>
-      <Text style={s.muted}>Ten chapters covering the major political, constitutional, economic, social and foreign-policy developments in US history.</Text>
-      {historyUsaTopics.map((chapter,index)=><Card key={chapter.title}>
-       <View style={{flexDirection:'row',alignItems:'center'}}>
-        <View style={{width:32,height:32,borderRadius:10,backgroundColor:'#EAF0FA',alignItems:'center',justifyContent:'center',marginRight:9}}><Text style={{fontSize:13,fontWeight:'900',color:'#23466F'}}>{index+1}</Text></View>
-        <View style={{flex:1}}><Text style={s.rowTitle}>{chapter.title}</Text><Text style={{fontSize:10,color:'#77837B',marginTop:3}}>{chapter.period}</Text></View>
-       </View>
-       <Text style={s.bodyText}>{chapter.intro}</Text>
-       {chapter.sections?chapter.sections.map((section,i)=><View key={section.title} style={{paddingTop:12,marginTop:10,borderTopWidth:1,borderTopColor:'#EDF1EE'}}>
-        <Text style={{fontSize:14,fontWeight:'900',color:'#23466F'}}>{i+1}. {section.title}</Text>
-        <Text style={s.bodyText}>{section.body}</Text>
-       </View>):chapter.points.map((point,i)=><Text key={i} style={s.bodyText}>• {point}</Text>)}
-       <View style={{backgroundColor:'#F3F6FA',padding:11,borderRadius:10,marginTop:12}}>
-        <Text style={{fontSize:11,fontWeight:'900',color:'#23466F'}}>CSS answer focus</Text>
-        <Text style={s.bodyText}>{chapter.focus}</Text>
-       </View>
-      </Card>)}
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>Important personalities and ideas</Text>
-      <Card>
-       <Text style={s.rowTitle}>Founding and constitutional era</Text>
-       <Text style={s.bodyText}>George Washington — first President and precedent-setting executive leadership; Thomas Jefferson — principal author of the Declaration of Independence; James Madison — major architect of the Constitution and contributor to the Federalist Papers; Alexander Hamilton — advocate of a strong federal fiscal system.</Text>
-       <Text style={s.rowTitle}>Civil War and reform</Text>
-       <Text style={s.bodyText}>Abraham Lincoln — preservation of the Union and emancipation; Frederick Douglass — abolitionist and advocate of equal citizenship; Theodore Roosevelt — progressive reform and a more assertive foreign policy; Franklin D. Roosevelt — New Deal and wartime leadership.</Text>
-       <Text style={s.rowTitle}>Civil rights and foreign affairs</Text>
-       <Text style={s.bodyText}>Martin Luther King Jr. — non-violent civil-rights leadership; W. E. B. Du Bois — influential scholar and civil-rights advocate; Woodrow Wilson — Fourteen Points and the League of Nations debate; George Kennan — influential formulation of Cold War containment.</Text>
-      </Card>
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>CSS practice questions</Text>
-      <Card>
-       {[
-        'Examine the causes of the American Revolution and assess the significance of the Declaration of Independence.',
-        'Discuss the main features of the US Constitution and the system of checks and balances.',
-        'Was the American Civil War inevitable? Analyse its political, economic and social causes.',
-        'Evaluate the impact of Reconstruction on African-American citizenship and political rights.',
-        'Discuss the causes and consequences of the Great Depression and the significance of the New Deal.',
-        'Trace the evolution of US foreign policy from isolationism to global leadership after 1945.',
-        'Assess the origins, major strategies and consequences of the Cold War.',
-        'Evaluate the achievements and limitations of the African-American Civil Rights Movement.'
-       ].map((q,i)=><Text key={i} style={s.bodyText}>{i+1}. {q}</Text>)}
-      </Card>
-      <Text style={{fontSize:18,fontWeight:'900',color:D,marginTop:14,marginBottom:5}}>Answer-writing and revision method</Text>
-      <Card>
-       <Text style={s.rowTitle}>Build a historical argument</Text>
-       <Text style={s.bodyText}>Open with the historical context and directly answer the question. Organise the body around 3–5 analytical themes; support each theme with relevant events, constitutional provisions, policies or personalities. End by weighing the historical significance.</Text>
-       <Text style={s.rowTitle}>Use dates selectively</Text>
-       <Text style={s.bodyText}>Memorise anchor dates and explain why they matter. Avoid listing dates without showing cause, change or consequence.</Text>
-       <Text style={s.rowTitle}>Revise through comparison</Text>
-       <Text style={s.bodyText}>Compare Articles of Confederation with the Constitution, Federalists with Anti-Federalists, pre-Civil War with Reconstruction, isolationism with internationalism, and containment with détente.</Text>
-       <Text style={s.rowTitle}>Check evidence</Text>
-       <Text style={s.bodyText}>When adding statistics, quotations or interpretations, verify them against reliable historical books, primary documents and academic sources. Separate established facts from historians’ differing interpretations.</Text>
-      </Card>
-      <Text style={s.note}>These are original CSS-oriented introductory study notes, not official FPSC material or a complete substitute for the prescribed syllabus. Check the latest FPSC syllabus and recommended readings, and expand each theme with primary-source evidence and scholarly interpretations.</Text>
-     </>:cssSubjectBooks[selectedCssSubject]?<>
+     </>:<>
        <View style={{backgroundColor:'#EAF4EE',borderRadius:15,padding:15,marginBottom:14,borderWidth:1,borderColor:'#CFE5D6'}}>
         <Text style={{fontSize:15,fontWeight:'900',color:G}}>Textbook-style subject guide</Text>
         <Text style={s.bodyText}>{cssSubjectBooks[selectedCssSubject].introduction}</Text>
