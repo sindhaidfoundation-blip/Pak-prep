@@ -40,7 +40,7 @@ jobs:
           npm run validate
           npm run validate:mcqs
       - name: Enforce high-severity security gate
-        run: npm audit --audit-level=low
+        run: npm audit --audit-level=high
       - name: Commit lockfile
         run: |
           git add -f package-lock.json
