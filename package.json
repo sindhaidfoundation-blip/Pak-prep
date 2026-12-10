@@ -18,7 +18,8 @@
     "verify:deps": "npx expo config --type public && npm audit --audit-level=low",
     "refresh:lock": "npm install --package-lock-only --legacy-peer-deps",
     "security:check": "npm audit --audit-level=high",
-    "security:audit": "npm audit --audit-level=low"
+    "security:audit": "npm audit --audit-level=low",
+    "security:all": "npm audit --audit-level=low"
   },
   "dependencies": {
     "@react-native-async-storage/async-storage": "2.2.0",
