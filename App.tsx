@@ -4,6 +4,7 @@ import {subjects} from './src/data/catalog';
 import {practiceQuestions} from './src/data/practiceQuestions';
 import {pakistanForeignPolicyBook} from './src/data/pakistanForeignPolicyBook';
 import {cssSubjectBooks} from './src/data/cssSubjectBooks';
+import {cssOptionalGroups} from './src/data/cssOptionalSubjects';
 import {getProgress,saveProgress,Progress} from './src/lib/progress';
 
 type Tab='Home'|'Papers'|'MCQs'|'Quiz'|'Dawn'|'CSS-PMS'|'Saved'|'Dashboard';
@@ -1466,22 +1467,25 @@ const CSSPMS=()=>{
       <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage rule: a topic should only be marked complete after its notes, examples, revision summary and original practice questions have been reviewed. This checklist does not claim every item is already fully covered.</Text>
      </View>
      <View style={{backgroundColor:'#F3F0FA',borderRadius:15,padding:15,marginBottom:18,borderWidth:1,borderColor:'#E2D9F0'}}>
-      <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>CSS optional subjects · Group-wise coverage map</Text>
-      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>Use this map to plan optional-paper selection and identify preparation gaps. Subject combinations and marks must be checked against the applicable examination rules. Provincial PMS optional papers are not assumed to follow this CSS grouping.</Text>
-      {[
-       {group:'Group I · Select one (200 marks)',subjects:'Accountancy & Auditing · Economics · Computer Science · Political Science · International Relations'},
-       {group:'Group II · Select subject(s) totalling 200 marks',subjects:'Physics · Chemistry · Applied Mathematics · Pure Mathematics · Statistics · Geology'},
-       {group:'Group III · Select one (100 marks)',subjects:'Business Administration · Public Administration · Governance & Public Policies · Town Planning & Urban Management'},
-       {group:'Group IV · Select one (100 marks)',subjects:'History of Pakistan & India · Islamic History & Culture · British History · European History · History of USA'},
-       {group:'Group V · Select one (100 marks)',subjects:'Gender Studies · Environmental Sciences · Agriculture & Forestry · Botany · Zoology · English Literature · Urdu Literature'},
-       {group:'Group VI · Select one (100 marks)',subjects:'Law · Constitutional Law · International Law · Muslim Law & Jurisprudence · Mercantile Law · Criminology · Philosophy'},
-       {group:'Group VII · Select one (100 marks)',subjects:'Journalism & Mass Communication · Psychology · Geography · Sociology · Anthropology · Punjabi · Sindhi · Pashto · Balochi · Persian · Arabic'}
-      ].map((group,index)=><View key={group.group} style={{paddingTop:10,marginTop:10,borderTopWidth:1,borderTopColor:'#E2D9F0'}}>
-       <Text style={{fontSize:12,fontWeight:'900',color:'#49336F'}}>{group.group}</Text>
-       <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:4}}>{group.subjects}</Text>
-       <Text style={{fontSize:10,fontWeight:'900',color:index===6?'#8A651E':'#68756D',marginTop:4}}>{['Available related material: International Relations','No dedicated full optional-paper module verified','No dedicated full optional-paper module verified','Available related material: History of USA','No dedicated full optional-paper module verified','No dedicated full optional-paper module verified','Available related material: Sociology'][index]}</Text>
+      <Text style={{fontSize:15,fontWeight:'900',color:'#49336F'}}>CSS optional papers · Complete subject outline</Text>
+      <Text style={{fontSize:11,lineHeight:17,color:'#5E536D',marginTop:5}}>All optional subjects are now listed group-wise with topic outlines to guide preparation. These are original study-planning clusters, not verbatim official syllabus text. Check the applicable FPSC rules before selecting papers. Provincial PMS combinations can differ.</Text>
+      <View style={{flexDirection:'row',flexWrap:'wrap',gap:7,marginTop:10}}>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.length}</Text><Text style={{fontSize:10,color:'#5E536D'}}>CSS groups</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.length,0)}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Optional subjects</Text></View>
+       <View style={{backgroundColor:'#FFFFFF',padding:9,borderRadius:9}}><Text style={{fontSize:17,fontWeight:'900',color:'#49336F'}}>{cssOptionalGroups.reduce((n,g)=>n+g.subjects.reduce((m,sb)=>m+sb.topics.length,0),0)}</Text><Text style={{fontSize:10,color:'#5E536D'}}>Topic clusters</Text></View>
+      </View>
+      {cssOptionalGroups.map((group,index)=><View key={group.group} style={{paddingTop:12,marginTop:12,borderTopWidth:1,borderTopColor:'#E2D9F0'}}>
+       <Text style={{fontSize:13,fontWeight:'900',color:'#49336F'}}>{group.group} · {group.marks}</Text>
+       <Text style={{fontSize:10,fontWeight:'800',color:'#76638E',marginTop:3}}>{group.selection}</Text>
+       {group.subjects.map((subject,subjectIndex)=><View key={subject.name} style={{backgroundColor:'#FFFFFF',borderRadius:11,padding:11,marginTop:8}}>
+        <View style={{flexDirection:'row',alignItems:'center'}}>
+         <Text style={{flex:1,fontSize:12,fontWeight:'900',color:D}}>{subject.name}</Text>
+         <Text style={{fontSize:9,fontWeight:'900',color:subject.status==='related-notes'?'#075B32':'#8A651E'}}>{subject.status==='related-notes'?'RELATED NOTES':'OUTLINE'}</Text>
+        </View>
+        {subject.topics.map((topic,topicIndex)=><Text key={topicIndex} style={{fontSize:10,lineHeight:15,color:'#536477',marginTop:5}}>• {topic}</Text>)}
+       </View>)}
       </View>)}
-      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Coverage status: this is a planning inventory, not a claim that all listed optional subjects already have complete notes. The next step is to build and audit each subject against its full syllabus, with chapters, examples, diagrams or case studies where relevant, revision notes and original practice questions.</Text>
+      <Text style={{fontSize:10,lineHeight:15,color:'#76551D',fontWeight:'800',marginTop:12}}>Preparation status: every subject now has a topic outline. Only subjects marked RELATED NOTES have a connected dedicated notes section in the current library; the remaining subjects still need full textbook chapters, examples, revision notes and original practice questions. An outline is not the same as a completed textbook.</Text>
      </View>
      <Text style={{fontSize:18,fontWeight:'900',color:D,marginBottom:9}}>Compulsory papers</Text>
      <Text style={s.muted}>Select a paper to open its preparation section.</Text>
