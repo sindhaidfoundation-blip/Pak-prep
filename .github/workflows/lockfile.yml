@@ -2,7 +2,7 @@ name: Refresh npm lockfile
 
 on:
   push:
-    branches: [css-textbook-expansion]
+    branches: [main]
     paths:
       - package.json
   workflow_dispatch:
@@ -17,7 +17,7 @@ jobs:
       - name: Check out dependency branch
         uses: actions/checkout@v4
         with:
-          ref: css-textbook-expansion
+          ref: main
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
